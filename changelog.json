@@ -1,5 +1,30 @@
 [
   {
+    "version": "2.2.3",
+    "date": "2026-12-16",
+    "vault": 78,
+    "new": {
+      "de": [
+        "Gewähren: Charakter › Merkmale, an jeder Stufe und unten „＋ Gewähren …“. Geschenke der Spielleitung und Ereignisse mit Stufe, Grund und Datum: ein Talent, ein Volksmerkmal jedes Volks, ein Klassenmerkmal jeder Klasse oder etwas Eigenes mit Boni. Es belegt keinen Platz einer Stufe, bleibt bei „Stufe zurücknehmen“ stehen und steht im Werdegang unter „Gewährt ab Stufe …“.",
+        "Ein gewährtes Klassenmerkmal zählt als Stufe seiner Klasse (wählbar, sonst wie die Charakterstufe): Hinterhältiger Angriff als Schurke 1 gibt einem Kämpfer +1W6 im Wurfblatt, Energie fokussieren bringt seinen Vorrat in Bereit mit.",
+        "Bonuszauber je Tag lesen jetzt den Attributswert des Bogens: Volksmodifikator, gewährtes +2 und ein getragenes Stirnreif öffnen ihre Zauberplätze, nicht mehr nur der eingetragene Grundwert.",
+        "Werdegang: das Bonustalent eines Volks steht auf der Stufe, auf der das Volk dazukam (Reinkarnation auf Stufe 5), und ein späteres +2 IN gibt den Stufen davor keine Fertigkeitsränge.",
+        "Werdegang: ein neuer Talent-Platz steht auch dann als „offen“ da, wenn die Figur Bonustalente hat."
+      ],
+      "en": [
+        "Granting: Character › Features, at every level and below “＋ Grant …”. Gifts of the game master and events with level, reason and date: a feat, a racial trait of any race, a class feature of any class or something of your own with bonuses. It fills no place of a level, stays when you take the level back and stands in the history under “Granted from level …”.",
+        "A granted class feature counts as a level of its class (your choice, otherwise the character level): Sneak Attack as rogue 1 gives a fighter +1d6 in the roll sheet, Channel Energy brings its pool to Ready.",
+        "Bonus spells per day now read the score of the sheet: a racial modifier, a granted +2 and a worn headband open their slots, no longer only the typed base score.",
+        "History: a race's bonus feat stands at the level the race came (reincarnated at 5th), and a later +2 Int gives no skill ranks to the levels before it.",
+        "History: a new feat place is marked open even when the character holds bonus feats."
+      ]
+    },
+    "characters": {
+      "de": ["Tresor v78: ein Merkmal kann als gewährt markiert sein. Ältere Figuren haben noch keins; im Blatt eines Merkmals lässt es sich mit „Gewährt“ nachtragen, sein Platz wird dann wieder frei."],
+      "en": ["Vault v78: a feature can be marked as granted. Older characters have none; “Granted” in a feature's sheet marks it afterwards, its place is then open again."]
+    }
+  },
+  {
     "version": "2.2.2",
     "date": "2026-12-16",
     "vault": 77,
