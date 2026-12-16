@@ -1,5 +1,20 @@
 [
   {
+    "version": "2.2.4",
+    "date": "2026-12-16",
+    "vault": 78,
+    "new": {
+      "de": [
+        "Neue App-Version: Gibt es eine, steht das beim Start vor der Animation, mit Änderungsliste und Knopf zum Installieren. „Später“ startet normal, eine Zeile unter dem Kopf erinnert daran.",
+        "Figur aktualisieren (⚙): Claude Opus 5.5 liest mit deinem eigenen Anthropic-API-Schlüssel eine ältere Figur und schlägt vor, was fehlt: Werdegang je Stufe, Regel-Einträge, Geschenke der Spielleitung, Gesinnung, Gottheit, Sprachen. Du wählst aus; die App prüft jeden Vorschlag, zeigt vorher, welche Zahlen sich ändern, und legt eine Momentaufnahme an. Der Schlüssel bleibt auf dem Gerät und steht in keinem Export."
+      ],
+      "en": [
+        "New app version: if there is one, the start says so before the animation, with the list of changes and a button to install it. “Later” starts as usual, a line under the header keeps reminding you.",
+        "Update character (⚙): Claude Opus 5.5 reads an older character with your own Anthropic API key and proposes what is missing: the history level by level, rules entries, gifts of the game master, alignment, deity, languages. You choose; the app checks every proposal, shows first which numbers change and takes a snapshot. The key stays on the device and is in no export."
+      ]
+    }
+  },
+  {
     "version": "2.2.3",
     "date": "2026-12-16",
     "vault": 78,
