@@ -6,6 +6,16 @@
     "Eine eigene Liste sammelt Talente, die nur als Hinweis dastehen, obwohl sie eine angezeigte Zahl ändern.",
     "Ein Test hält fest, dass die Zahl der reinen Listeneinträge nur sinkt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "526 Talente fehlten und sind jetzt da, rund ein Drittel aus dem Wildnisband und dem Handbuch der Kampfkünste. Die App hat damit 3.659 Talente.",
+    "Alle neuen Talente gibt es auf Deutsch und Englisch. 272 Namen stammen aus deutschen Büchern und dem PRD, der Rest ist maschinell übersetzt und so markiert.",
+    "Je Talent steht fest, wie es wirkt: 915 rechnen, 223 stehen als Text an ihrer Stelle, 2.521 stehen nur in der Liste.",
+    "60 Talente sind nur ein Hinweis, obwohl sie eine angezeigte Zahl ändern. Sie stehen auf einer eigenen Liste.",
+    "Ein Test sorgt dafür, dass kein Talent mehr fehlt und die Zahl der reinen Listeneinträge nur sinkt."
+  ],
+  "rueckschluesse": [
+    "Die Liste der 60 Talente wird im nächsten Paket abgearbeitet.",
+    "Die neuen Talente lassen sich wählen und nachlesen, rechnen aber noch nicht, bis auf wenige Ausnahmen.",
+    "Der Wildnisband und das Handbuch der Kampfkünste brauchen später ein eigenes Paket."
+  ]
 }
