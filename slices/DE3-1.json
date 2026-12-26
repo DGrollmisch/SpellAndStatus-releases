@@ -1,8 +1,8 @@
 {
   "titel": "Deutsch: Klassenmerkmale, Klassen der Runde zuerst",
   "geplant": [
-    "Insgesamt fehlen rund 2.200 deutsche Texte zu Klassenmerkmalen, dazu sind 551 Namen zu prüfen. Dieser Teil beginnt mit den Klassen der Runde.",
-    "Zuerst werden gedruckte deutsche Texte zugeordnet, nur der Rest wird maschinell übersetzt und so gekennzeichnet.",
+    "Gedruckte deutsche Texte werden für alle Klassen in einem Durchgang zugeordnet.",
+    "Der Rest wird maschinell übersetzt und so gekennzeichnet, zuerst für die Klassen der Runde.",
     "Fertig, wenn der Wächter für diese Klassen keine englische Zeile mehr meldet."
   ],
   "ergebnis": [],

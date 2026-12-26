@@ -1,7 +1,8 @@
 {
-  "titel": "Archetypen von Arkanist, Hexenmeister und Kampfmagus",
+  "titel": "Arkanist, Hexenmeister und Kampfmagus komplett",
   "geplant": [
-    "Die Archetypen rechnen, wo ihre Merkmale zählen."
+    "Klasse und Archetypen in einem Durchgang.",
+    "Fehlendes wird gebaut und im selben Durchgang geprüft, von Stufe 1 bis 20, mit allen wählbaren Kräften."
   ],
   "ergebnis": [],
   "rueckschluesse": []

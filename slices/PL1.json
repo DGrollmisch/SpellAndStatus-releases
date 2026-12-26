@@ -2,7 +2,8 @@
   "titel": "Plan aufräumen",
   "geplant": [
     "Der Plan enthält nur noch den heutigen Stand, die Geschichte wandert ins Archiv.",
-    "Offene alte Punkte gehen dabei nicht verloren."
+    "Offene alte Punkte gehen dabei nicht verloren.",
+    "Die langsamen Tests laufen danach ohne Wiederholung durch. Beides spart Zeit in jedem weiteren Fenster."
   ],
   "ergebnis": [],
   "rueckschluesse": []
