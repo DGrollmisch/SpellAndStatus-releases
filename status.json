@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T22:04:53Z",
+  "stand": "2026-12-26T22:26:41Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "LG2 Teil 2 Legende: Hierophant",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -23,7 +23,8 @@
     "LG1 Teil 1 Legende: Legendenstufe",
     "LG1 Teil 2 Legende: Erzmagier",
     "LG1 Teil 3 Legende: Trickster",
-    "LG2 Teil 1 Legende: Wächter"
+    "LG2 Teil 1 Legende: Wächter",
+    "LG2 Teil 2 Legende: Hierophant"
   ],
   "kommend": [
     "PL1 Plan aufräumen",
