@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T22:03:21Z",
+  "stand": "2026-12-26T22:04:53Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "LG2 Teil 2 Legende: Hierophant",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -26,7 +26,6 @@
     "LG2 Teil 1 Legende: Wächter"
   ],
   "kommend": [
-    "LG2 Teil 2 Legende: Hierophant",
     "PL1 Plan aufräumen",
     "DE3 Teil 1 Deutsch: Klassenmerkmale",
     "NP2 Teil 1 Klassen der Runde komplett",
