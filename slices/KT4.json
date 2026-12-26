@@ -6,6 +6,15 @@
     "Dazu wird ein Ablauf aus Sicht der Spieler durchgegangen und die Zahl der Tipps gezählt.",
     "Fertig, wenn der Prüfer in den Tests läuft und die Funde behoben sind."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "600 zufällige Figuren mit neuem Startwert ergaben keinen Fund. Danach wurde der Prüfer erweitert: Er würfelt jetzt auch gebaute Waffen und Rüstungen und getragene magische Gegenstände.",
+    "Zwei neue Regeln gelten für jede Figur: Die Sprache ändert keine Zahl, und Abgelegtes wirkt nicht. Weitere 370 Figuren zeigten keine falsche Zahl.",
+    "Von Hand gerechnet fielen vier Waffeneigenschaften auf, die nur als Name dastanden. Behände, Einschlagend, Gelenkt und Zornig rechnen jetzt.",
+    "Alle Tests sind grün. Drei der vier Eigenschaften sind im Browser geprüft, Zornig nur im Test."
+  ],
+  "rueckschluesse": [
+    "Der Zufall findet keine Regel, die ganz fehlt. Künftige Rechenprüfungen rechnen mehr Lagen von Hand.",
+    "Rund 140 weitere Waffeneigenschaften nennen Zahlen im Text und rechnen noch nicht. Das übernimmt NP6.",
+    "Der Ablauf aus Sicht der Spieler mit gezählten Tipps wurde nicht durchgegangen. Das holt KT5 nach."
+  ]
 }
