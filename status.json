@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T16:27:48Z",
+  "stand": "2026-12-26T17:00:11Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "DE2 Deutsch: Volksmerkmale",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -13,7 +13,8 @@
     "ID3 Alles Übrige bestimmen",
     "TV1 Talente vollständig",
     "NP1 Teil 1 Prüfung: Talente",
-    "NP1 Teil 2 Prüfung: Talente"
+    "NP1 Teil 2 Prüfung: Talente",
+    "DE2 Deutsch: Volksmerkmale"
   ],
   "kommend": [
     "NP1 Teil 3 Prüfung: Talente",

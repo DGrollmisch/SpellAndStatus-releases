@@ -5,6 +5,15 @@
     "Zuerst werden gedruckte deutsche Texte zugeordnet, nur der Rest wird maschinell übersetzt und so gekennzeichnet.",
     "Fertig, wenn der Wächter für diese Inhalte keine englische Zeile mehr meldet."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle Volksmerkmale, alle Boni der bevorzugten Klasse und alle Völker haben jetzt einen deutschen Text.",
+    "Rund 1.340 Texte stammen aus gedruckten Büchern oder der deutschen Community, rund 760 sind maschinell übersetzt und so gekennzeichnet.",
+    "Listen und Filter nennen das Volk auf Deutsch, zum Beispiel Zwerg statt Dwarf.",
+    "Wo der deutsche Druck eine andere Zahl nennt, gilt der englische Wert, und die Abweichung steht dabei.",
+    "Der Wächter meldet für diese Inhalte keine englische Zeile mehr. Im Browser geprüft."
+  ],
+  "rueckschluesse": [
+    "Etwa 60 Volksmerkmale stehen auch in deutschen Büchern, dort aber unter anderem Namen. Sie werden später von Hand zugeordnet.",
+    "Vor dem Übersetzen muss man künftig zuerst in alle Bände sehen, auch in die späteren."
+  ]
 }
