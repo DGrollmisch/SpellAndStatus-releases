@@ -1,8 +1,9 @@
 {
-  "titel": "Deutsch: übrige Klassenmerkmale",
+  "titel": "Deutsch: Klassenmerkmale aus den Büchern, Schurke, Inquisitor und Magier",
   "geplant": [
-    "Die übrigen Klassenmerkmale werden maschinell übersetzt und so gekennzeichnet.",
-    "Fertig, wenn der Wächter für diese Inhalte keine englische Zeile mehr meldet."
+    "Gedruckte Texte aus den deutschen Büchern werden zugeordnet und auf ganze Sätze geprüft.",
+    "Was danach für Schurke, Inquisitor und Magier noch englisch ist, wird maschinell übersetzt und so gekennzeichnet.",
+    "Fertig, wenn der Wächter für diese Klassen keine englische Zeile mehr meldet."
   ],
   "ergebnis": [],
   "rueckschluesse": []

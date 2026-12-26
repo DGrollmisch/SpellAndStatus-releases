@@ -1,10 +1,16 @@
 {
-  "titel": "Deutsch: Klassenmerkmale aus den Büchern und der Rest der Klassen der Runde",
+  "titel": "Deutsch: Klassenmerkmale des Kriegspriesters",
   "geplant": [
-    "Gedruckte Texte aus den deutschen Büchern werden zugeordnet und auf ganze Sätze geprüft.",
-    "Was danach für Schurke, Inquisitor, Magier und Kriegspriester noch englisch ist, wird maschinell übersetzt und so gekennzeichnet.",
-    "Fertig, wenn der Wächter für diese Klassen keine englische Zeile mehr meldet."
+    "Die Segnungen und übrigen Merkmale des Kriegspriesters, die noch englisch waren, bekommen ihren deutschen Text.",
+    "Gedruckte Texte aus den deutschen Büchern gehen vor, der Rest wird maschinell übersetzt und so gekennzeichnet."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "34 Merkmale des Kriegspriesters haben jetzt deutschen Text: 25 aus dem Druck, 9 maschinell übersetzt und so gekennzeichnet.",
+    "Alle Segnungen haben einen deutschen Namen, 12 davon aus dem Druck, 12 maschinell.",
+    "Merkmale mit englischer Zeile: 1 909 statt 1 943."
+  ],
+  "rueckschluesse": [
+    "Die Segnungen der Katastrophen stehen doch im deutschen Wildnisband, eine frühere Suche hatte sie übersehen.",
+    "Beim Kriegspriester bleiben zwei englische Wörter in Texten der Gemeinschaft, sie stehen auf der Resteliste."
+  ]
 }

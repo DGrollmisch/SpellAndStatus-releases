@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T23:03:00Z",
+  "stand": "2026-12-26T23:17:12Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "DE3 Teil 2 Deutsch: Merkmale (Bücher)",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -26,9 +26,11 @@
     "LG2 Teil 1 Legende: Wächter",
     "LG2 Teil 2 Legende: Hierophant",
     "PL1 Plan aufräumen",
-    "DE3 Teil 1 Deutsch: Merkmale (PRD)"
+    "DE3 Teil 1 Deutsch: Merkmale (PRD)",
+    "DE3 Teil 2 Deutsch: Kriegspriester"
   ],
   "kommend": [
+    "DE3 Teil 3 Deutsch: Merkmale (Bücher)",
     "NP2 Teil 1 Klassen der Runde komplett",
     "NP2 Teil 2 Klassen der Runde komplett",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
@@ -38,7 +40,7 @@
     "LG3 Legende: Talente und Zauber",
     "LG4 Legende: übrige Pfade",
     "NP1 Teil 7 Prüfung: Talente",
-    "DE3 Teil 3 Deutsch: übrige Klassen",
+    "DE3 Teil 4 Deutsch: übrige Klassen",
     "FK7 Teil 4 Klassen komplett",
     "FK7 Teil 5 Klassen komplett",
     "KT6 Rechenprüfung",
@@ -86,6 +88,7 @@
     "DE3-1",
     "DE3-2",
     "DE3-3",
+    "DE3-4",
     "DE4",
     "DE5",
     "DE6-1",
