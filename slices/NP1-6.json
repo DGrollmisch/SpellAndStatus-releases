@@ -4,6 +4,17 @@
     "Die eigene Schadensreduzierung steht als Zahl am Bogen und wird beim Treffer abgezogen.",
     "Verstärkte Widerstandskraft verdoppelt sie gegen einen Angriff."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die eigene Schadensreduzierung steht als Zahl unter „Abwehr“, zum Beispiel SR 10/Adamant.",
+    "Trifft eine Kreatur eine Figur der Runde, zieht die App die Schadensreduzierung ab und zeigt die Rechnung.",
+    "Am eigenen Trefferpunkte-Blatt genügt ein Tipp auf „Waffentreffer“, dann rechnet die App genauso.",
+    "Steinhaut und 28 weitere Zauber geben ihre Schadensreduzierung jetzt an den Bogen. Vorher stand dort nichts.",
+    "Verstärkte Widerstandskraft verdoppelt sie gegen einen Angriff, höchstens auf 20.",
+    "18 neue Tests, dazu eine Probefigur gegen einen Oger im Browser am Handyformat."
+  ],
+  "rueckschluesse": [
+    "Es zählt immer nur die beste Schadensreduzierung, außer eine Regel sagt ausdrücklich, dass sie sich addiert.",
+    "Hängt sie an einer Bedingung, die die App nicht sehen kann, fragt sie danach.",
+    "Schadensreduzierung aus einigen Talenten und Gegenständen steht weiter nur als Satz da."
+  ]
 }
