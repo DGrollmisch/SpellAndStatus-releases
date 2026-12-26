@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T22:44:49Z",
+  "stand": "2026-12-26T22:45:28Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "DE3 Teil 1 Deutsch: Klassenmerkmale",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -28,7 +28,6 @@
     "PL1 Plan aufräumen"
   ],
   "kommend": [
-    "DE3 Teil 1 Deutsch: Klassenmerkmale",
     "NP2 Teil 1 Klassen der Runde komplett",
     "NP2 Teil 2 Klassen der Runde komplett",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
