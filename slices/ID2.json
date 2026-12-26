@@ -6,6 +6,15 @@
     "Ist kein Wurf nötig, steht das ausdrücklich da. Nach einem Fehlschlag nennt die App die Folge.",
     "Fertig, wenn alle drei Stellen für die Figuren der Runde dasselbe sagen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Schriftrolle, Zauberstab, Zauberstecken, Trank und getragene magische Gegenstände sagen jetzt, ob zum Benutzen ein Wurf nötig ist, welcher und gegen welche Schwelle.",
+    "Der Grund steht dabei: Zauberliste, Art der Schriftrolle, Attribut und Zauberstufe. Nach dem Wurf nennt die App die Folge, auch den Zauberpatzer.",
+    "Inventar, Bereit und Zauberblatt sagen dasselbe. Die Art einer Schriftrolle lässt sich eintragen.",
+    "Nebenbei behoben: Alchemisten und Ermittler durften Schriftrollen ohne Wurf benutzen, und ein zu niedriges Attribut fiel nicht auf."
+  ],
+  "rueckschluesse": [
+    "Einige Gegenstände und Merkmale, die beim Benutzen helfen, stehen noch nur im Text.",
+    "Der Name eines magischen Gegenstands in beiden Sprachen braucht ein eigenes Paket.",
+    "ID3 kann den neuen gemeinsamen Baustein für Würfe übernehmen."
+  ]
 }

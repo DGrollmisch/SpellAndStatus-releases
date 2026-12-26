@@ -1,14 +1,15 @@
 {
-  "stand": "2026-12-26T13:35:10Z",
+  "stand": "2026-12-26T14:01:16Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "ID2 Gegenstände benutzen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
     "ID1 Identifizieren",
-    "KT4 Rechenprüfung"
+    "KT4 Rechenprüfung",
+    "ID2 Gegenstände benutzen"
   ],
   "kommend": [
     "ID3 Alles Übrige bestimmen",
