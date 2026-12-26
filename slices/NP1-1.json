@@ -1,0 +1,21 @@
+{
+  "titel": "Nachprüfung der Talente: Haken und zweimal würfeln am Wurf",
+  "geplant": [
+    "Die Liste aus TV1 wird für das Grundregelwerk, Advanced Player's Guide, Ultimate Combat, Ultimate Magic und Advanced Class Guide abgearbeitet.",
+    "Ein Talent, das eine angezeigte Zahl ändert, muss diese Zahl auch wirklich ändern.",
+    "Jeder Eintrag wird am vollen Regeltext geprüft: Ist er da, ist sein Sinn erfasst, steht er am richtigen Ort, ist er erklärt, rechnet er richtig, ist er in wenigen Tipps nutzbar, gibt es ihn auf Deutsch und Englisch?",
+    "Kleine Fehler werden sofort behoben, Größeres wird ein eigenes Paket. Ein Eintrag gilt erst mit Test oder Browserprüfung als fertig."
+  ],
+  "ergebnis": [
+    "21 Talente standen nur als Hinweis da und ändern jetzt die Zahl, zum Beispiel Ausdauer, Überraschungsmanöver, Im Liegen schießen und Eberwildheit.",
+    "Am Wurf gibt es einen Haken je Talent. Die App rechnet den Bonus ein, niemand muss ihn mehr selbst dazuzählen.",
+    "Talente, mit denen man zweimal würfelt, haben einen Knopf mit ihrer Bedingung.",
+    "Demoralisieren zählt jetzt auch Boni, die nur beim Demoralisieren gelten.",
+    "Behoben: Mit eigenen Würfeln zählte beim zweimal Würfeln immer der zweite Wurf statt des höheren.",
+    "16 neue Tests, dazu eine Probefigur im Browser am Handyformat."
+  ],
+  "rueckschluesse": [
+    "39 Talente der Liste sind noch offen und kommen in Teil 2: Schaden, Vorrat, Trefferpunkte, Schadensreduzierung, Begleiter und Werkstatt.",
+    "Einige Talente brauchen erst einen eigenen Wurf in der App, etwa Tierempathie und gezielte Angriffe."
+  ]
+}
