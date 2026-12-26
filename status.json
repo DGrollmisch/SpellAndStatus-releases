@@ -1,16 +1,15 @@
 {
-  "stand": "2026-12-26T12:54:49Z",
+  "stand": "2026-12-26T12:55:48Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "KT4 Rechenprüfung mit zufälligen Figure…",
   "fertig": [
     "DE1 Wächter gegen englische Reste in de…",
     "EG1 Eigener SG und eigene Zauberstufe a…",
     "ID1 Identifizieren: Gegenstand, Trank,…"
   ],
   "kommend": [
-    "KT4 Rechenprüfung mit zufälligen Figure…",
     "ID2 Block „Benutzen“ am Gegenstand, mit…",
     "ID3 Identifizieren von allem Übrigen, P…",
     "TV1 Talente vollständig; Liste „Hinweis…",
