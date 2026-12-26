@@ -5,6 +5,15 @@
     "Offene alte Punkte gehen dabei nicht verloren.",
     "Die langsamen Tests laufen danach ohne Wiederholung durch. Beides spart Zeit in jedem weiteren Fenster."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Der Plan zeigt nur noch den heutigen Stand, die feste Reihenfolge und die Regeln für jedes Fenster.",
+    "Rund 4.000 Zeilen Geschichte stehen wörtlich im Archiv, nichts wurde gelöscht.",
+    "Alte Wünsche, die noch offen sind, stehen jetzt als vier eigene Pakete in der Reihenfolge.",
+    "Die Tests bekommen mehr Zeit, damit langsame Tests nicht mehr fälschlich als Fehler zählen.",
+    "An der App selbst hat sich nichts geändert."
+  ],
+  "rueckschluesse": [
+    "Bei den alten Wünschen ist oft unklar, was davon schon gebaut ist. Jedes der vier Pakete prüft das zuerst an der App.",
+    "Jedes weitere Fenster liest beim Start deutlich weniger."
+  ]
 }

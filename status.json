@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T22:27:54Z",
+  "stand": "2026-12-26T22:44:49Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "PL1 Plan aufräumen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -24,7 +24,8 @@
     "LG1 Teil 2 Legende: Erzmagier",
     "LG1 Teil 3 Legende: Trickster",
     "LG2 Teil 1 Legende: Wächter",
-    "LG2 Teil 2 Legende: Hierophant"
+    "LG2 Teil 2 Legende: Hierophant",
+    "PL1 Plan aufräumen"
   ],
   "kommend": [
     "DE3 Teil 1 Deutsch: Klassenmerkmale",
@@ -71,6 +72,10 @@
     "MO6 Teil 2 Figuren der Abenteuerpfade",
     "SL7b Fallen als Text",
     "RS9 Reste abarbeiten",
+    "UW1 Wünsche: Bogen, Inventar",
+    "UW2 Geführter Aufstieg",
+    "UW3 Startanimation",
+    "UW4 Ausrüstung, Links, Regeln",
     "SL9 Laden"
   ],
   "details": [
@@ -146,6 +151,10 @@
     "TT8",
     "TT9",
     "TV1",
-    "UB1"
+    "UB1",
+    "UW1",
+    "UW2",
+    "UW3",
+    "UW4"
   ]
 }
