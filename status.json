@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T20:10:46Z",
+  "stand": "2026-12-26T20:28:23Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "LG1 Legende: Stufe, zwei Pfade",
+  "aktuell": "LG1 Teil 1 Legende: Legendenstufe",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -22,6 +22,8 @@
     "NP1 Teil 6 Eigene SR"
   ],
   "kommend": [
+    "LG1 Teil 2 Legende: Erzmagier",
+    "LG1 Teil 3 Legende: Trickster",
     "LG2 Legende: Hüter, Hierophant",
     "KT5 Rechenprüfung",
     "NP2 Teil 1 Prüfung: Klassen der Runde",
@@ -100,6 +102,9 @@
     "KT7",
     "KT8",
     "LG1",
+    "LG1-1",
+    "LG1-2",
+    "LG1-3",
     "LG2",
     "LG3",
     "LG4",
