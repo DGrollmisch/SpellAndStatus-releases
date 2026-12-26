@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T20:28:27Z",
+  "stand": "2026-12-26T20:29:49Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "LG1 Teil 2 Legende: Erzmagier",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -23,7 +23,6 @@
     "LG1 Teil 1 Legende: Legendenstufe"
   ],
   "kommend": [
-    "LG1 Teil 2 Legende: Erzmagier",
     "LG1 Teil 3 Legende: Trickster",
     "LG2 Legende: Hüter, Hierophant",
     "KT5 Rechenprüfung",
