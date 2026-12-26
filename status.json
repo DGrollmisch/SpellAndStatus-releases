@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T23:17:12Z",
+  "stand": "2026-12-26T23:40:56Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "DE3 Teil 3 Deutsch: Merkmale (Bücher)",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -30,7 +30,6 @@
     "DE3 Teil 2 Deutsch: Kriegspriester"
   ],
   "kommend": [
-    "DE3 Teil 3 Deutsch: Merkmale (Bücher)",
     "NP2 Teil 1 Klassen der Runde komplett",
     "NP2 Teil 2 Klassen der Runde komplett",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
