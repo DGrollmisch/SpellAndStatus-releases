@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T19:29:27Z",
+  "stand": "2026-12-26T19:30:11Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "UB1 Übersicht je Buch",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -20,7 +20,6 @@
     "NP1 Teil 5 Prüfung: Talente"
   ],
   "kommend": [
-    "UB1 Übersicht je Buch",
     "NP1 Teil 6 Eigene SR",
     "LG1 Legende: Stufe, zwei Pfade",
     "LG2 Legende: Hüter, Hierophant",
