@@ -4,6 +4,18 @@
     "Pfadmerkmal und alle Pfadfähigkeiten des Tricksters werden am vollen Text gelesen, auch die der Stufe 6.",
     "Was rechnen muss, rechnet danach."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Pfadmerkmal, alle 63 Pfadfähigkeiten und die Fähigkeit der Stufe 10 sind am Regeltext gelesen und mit der App verglichen.",
+    "Begabter Amateur gibt jetzt den Bonus auf jede ungeübte Fertigkeit, und alle sind nutzbar.",
+    "Sicheres Können hat einen Knopf am Fertigkeitswurf: zweiter Würfel, der bessere zählt, plus Legendenstufe.",
+    "Der Schaden rechnet drei Fähigkeiten mit: Launischer Angriff, Präzise Kritische Treffer und Blutige Serie.",
+    "Aufs Auge zielen: Hinterhältiger Angriff mit dem Bogen bis 18 Meter und weniger Abzug für Entfernung.",
+    "Einfallsreich schlägt vor dem Wurf eine bessere Klassenfertigkeit vor.",
+    "Pfadfähigkeiten stehen jetzt bei jedem Pfad offen am Wurf, nicht mehr eingeklappt.",
+    "Neue Tests und eine Probe im Browser am Handyformat, auf Deutsch und Englisch."
+  ],
+  "rueckschluesse": [
+    "Die Einsätze der Legendenkraft stimmten schon. Es fehlte, was dauernd wirkt und bisher nur als Text da stand.",
+    "Langwirkender Trunk und der Sturz ohne Schaden stehen in der Liste der offenen Punkte."
+  ]
 }
