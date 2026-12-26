@@ -4,6 +4,15 @@
     "Eine Tabelle zeigt je Buch und Inhaltsart, was übernommen ist, was rechnet und was nach seinem Sinn geprüft wurde.",
     "Sie wird aus den Daten erzeugt und nach jedem Paket erneuert."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Eine erzeugte Übersicht zeigt je Buch und Inhaltsart, was aufgenommen ist, was nur Text ist, was rechnet und was nach seinem Sinn gelesen wurde.",
+    "Ohne die Kreaturen sind es 24 545 Einträge: 10 330 rechnen, 6 451 sind gelesen, 348 sind mit Beleg fertig.",
+    "Für jede der vier Figuren steht einzeln da, was bis Stufe 16 noch niemand gelesen hat.",
+    "Ein Test hält die Übersicht aktuell und meldet, wenn Fertiges verloren geht."
+  ],
+  "rueckschluesse": [
+    "5 470 Einträge rechnen, ohne dass sie je nach Sinn gelesen wurden, vor allem Zauber und magische Gegenstände. Dort sind Fehler am ehesten zu erwarten.",
+    "Rund 315 alte Urteile sagen noch „fehlt“, obwohl inzwischen etwas rechnet. Sie werden mit ihrer Klasse neu gelesen.",
+    "Die Listen je Figur geben die Auswahl für die nächsten Prüfpakete vor."
+  ]
 }

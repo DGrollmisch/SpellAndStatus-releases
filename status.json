@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T19:30:11Z",
+  "stand": "2026-12-26T19:50:42Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "UB1 Übersicht je Buch",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -17,7 +17,8 @@
     "DE2 Deutsch: Volksmerkmale",
     "NP1 Teil 3 Prüfung: Talente",
     "NP1 Teil 4 Prüfung: Talente",
-    "NP1 Teil 5 Prüfung: Talente"
+    "NP1 Teil 5 Prüfung: Talente",
+    "UB1 Übersicht je Buch"
   ],
   "kommend": [
     "NP1 Teil 6 Eigene SR",
