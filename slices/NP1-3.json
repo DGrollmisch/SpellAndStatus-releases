@@ -1,10 +1,16 @@
 {
-  "titel": "Nachprüfung der Talente, Rest: Vorrat, Begleiter, Werkstatt, Zerreißen",
+  "titel": "Nachprüfung der Talente: bekannte Zauber und verbotene Schulen",
   "geplant": [
-    "Die übrigen 18 Talente der Liste ändern die Zahl, die die App zeigt.",
-    "Fünf Talente der fertigen Bände, die noch gar nicht wirken, bekommen ihre Wirkung.",
+    "Drei Talente, die ändern, wie viele Zauber man kennt oder wie viele Plätze ein Zauber braucht, rechnen beim Vorbereiten mit.",
     "Jeder Eintrag wird am vollen Regeltext geprüft und gilt erst mit Test oder Browserprüfung als fertig."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Zusätzliche Zaubertricks oder Stoßgebete erhöht die Zahl der bekannten Zauber um zwei je Talent.",
+    "Erweitertes Zauberwissen zählt einen Zauber des höchsten Grades oder zwei darunter, und die App sagt, was noch frei ist.",
+    "Verbotene Forschungen: Zauber der gewählten Schule brauchen beim Vorbereiten nur noch einen Platz."
+  ],
+  "rueckschluesse": [
+    "15 Talente sind noch offen: Vorräte und Zauberplätze, Begleiter, Werkstatt und Zerreißen. Sie kommen in Teil 4.",
+    "Bei zwei passenden Klassen zählt die App das Talent bei der mit den meisten Stufen."
+  ]
 }

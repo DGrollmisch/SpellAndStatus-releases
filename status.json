@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T17:02:09Z",
+  "stand": "2026-12-26T17:20:35Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "NP1 Teil 3 Prüfung: Talente",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -14,9 +14,11 @@
     "TV1 Talente vollständig",
     "NP1 Teil 1 Prüfung: Talente",
     "NP1 Teil 2 Prüfung: Talente",
-    "DE2 Deutsch: Volksmerkmale"
+    "DE2 Deutsch: Volksmerkmale",
+    "NP1 Teil 3 Prüfung: Talente"
   ],
   "kommend": [
+    "NP1 Teil 4 Prüfung: Talente",
     "KT5 Rechenprüfung",
     "TT6 Teil 1 Talente der Völker",
     "DE3 Teil 1 Deutsch: Klassenmerkmale",
@@ -61,6 +63,7 @@
     "NP1-1",
     "NP1-2",
     "NP1-3",
+    "NP1-4",
     "NP2",
     "NP3",
     "NP4",
