@@ -1,10 +1,18 @@
 {
-  "titel": "Nachprüfung der Talente: Schaden, Vorrat, Trefferpunkte, Begleiter, Werkstatt",
+  "titel": "Nachprüfung der Talente: Schaden, Angriff, Ringkampf, Schadensreduzierung, Heilung",
   "geplant": [
-    "Die übrigen 39 Talente der Liste ändern die Zahl, die die App zeigt.",
-    "Fünf Talente der fertigen Bände, die noch gar nicht wirken, bekommen ihre Wirkung.",
+    "Talente, die eine Zahl ändern, ändern sie auch in der App.",
     "Jeder Eintrag wird am vollen Regeltext geprüft und gilt erst mit Test oder Browserprüfung als fertig."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "21 weitere Talente rechnen jetzt selbst mit.",
+    "Im vollen Angriff steigt der Schaden mit jedem Treffer in Folge, und alle Pfeiltreffer werden für die Schadensreduzierung zusammengezählt.",
+    "Nach einem gelungenen Ringkampfwurf steht der Schaden mit Haltegriff, Blutung und Würgen direkt da.",
+    "Beharrlichkeit tauscht den Ausweichbonus gegen Schadensreduzierung, und die App zeigt beide Zahlen.",
+    "Behoben: Ein Bonus auf alle Bewegungsraten gab auch Figuren ohne Flügel eine Flugrate."
+  ],
+  "rueckschluesse": [
+    "18 Talente sind noch offen: Vorräte und Zauberplätze, Begleiter, Werkstatt und Zerreißen. Sie kommen in Teil 3.",
+    "Die eigene Schadensreduzierung ist meist nur Text; sie braucht zuerst eine eigene Zahl."
+  ]
 }
