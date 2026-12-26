@@ -1,12 +1,13 @@
 {
-  "stand": "2026-12-26T12:50:14Z",
+  "stand": "2026-12-26T12:54:49Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "ID1 Identifizieren: Gegenstand, Trank,…",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen englische Reste in de…",
-    "EG1 Eigener SG und eigene Zauberstufe a…"
+    "EG1 Eigener SG und eigene Zauberstufe a…",
+    "ID1 Identifizieren: Gegenstand, Trank,…"
   ],
   "kommend": [
     "KT4 Rechenprüfung mit zufälligen Figure…",
