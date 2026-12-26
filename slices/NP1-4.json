@@ -1,10 +1,19 @@
 {
-  "titel": "Nachprüfung der Talente, Rest: Vorrat, Begleiter, Werkstatt, Zerreißen",
+  "titel": "Nachprüfung der Talente: Begleiter, Zauberplätze und Werkstatt",
   "geplant": [
-    "Die übrigen 15 Talente der Liste ändern die Zahl, die die App zeigt.",
-    "Fünf Talente der fertigen Bände, die noch gar nicht wirken, bekommen ihre Wirkung.",
+    "Talente, die Begleiter, Zauberplätze oder die Werkstatt verändern, ändern die Zahl, die die App zeigt.",
+    "Zwei Talente, die noch gar nicht wirkten, bekommen ihre Wirkung.",
     "Jeder Eintrag wird am vollen Regeltext geprüft und gilt erst mit Test oder Browserprüfung als fertig."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Elf weitere Talente rechnen mit.",
+    "Tiergefährte und Vertrauter können eine Evolution bekommen, etwa einen Hieb oder mehr Rüstung. Der legendäre Vertraute wird mit der Legendenstufe stärker.",
+    "Der Schild des Reiters schützt das Reittier, und das Eidolon bekommt nach dem Herbeirufen seinen Bonus mit einem Tipp.",
+    "Der Magier teilt beim Vorbereiten einen Zauberplatz in zwei kleinere.",
+    "Die Werkstatt kennt Hilfe beim Handwerk, Reliquien und den Meisterhandwerker."
+  ],
+  "rueckschluesse": [
+    "Die Offenbarungen des Orakels haben noch keine Einsätze am Tag. Das braucht zuerst einen eigenen Bau.",
+    "Neun Talente bleiben für Teil 5, darunter Zerreißen, Tierempathie und gezielte Angriffe. Fast alle brauchen erst einen neuen Wurf oder eine neue Zahl."
+  ]
 }
