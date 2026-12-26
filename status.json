@@ -1,0 +1,40 @@
+{
+  "stand": "2026-12-26T12:50:14Z",
+  "rechner": "Rechner 1",
+  "zustand": "laeuft",
+  "eingriff": "",
+  "aktuell": "ID1 Identifizieren: Gegenstand, Trank,…",
+  "fertig": [
+    "DE1 Wächter gegen englische Reste in de…",
+    "EG1 Eigener SG und eigene Zauberstufe a…"
+  ],
+  "kommend": [
+    "KT4 Rechenprüfung mit zufälligen Figure…",
+    "ID2 Block „Benutzen“ am Gegenstand, mit…",
+    "ID3 Identifizieren von allem Übrigen, P…",
+    "TV1 Talente vollständig; Liste „Hinweis…",
+    "NP1 Nachprüfung: Talente der fünf ferti…",
+    "DE2 Deutsch: Volksmerkmale, Bonus der b…",
+    "KT5 Rechenprüfung",
+    "TT6 Teil 1 Talente Advanced Race Guide",
+    "DE3 Teil 1 Deutsch: Klassenmerkmale, Kl…",
+    "NP2 Nachprüfung: Klassenmerkmale und wä…",
+    "TT6 Teil 2 Rest Advanced Race Guide",
+    "DE3 Teil 2 Deutsch: übrige Klassenmerkm…",
+    "KT6 Rechenprüfung",
+    "TT7 Teil 1 Talente Mythic Adventures",
+    "DE4 Deutsch: Wesenszüge",
+    "NP4 Nachprüfung: Völker, Volksmerkmale,…",
+    "TT7 Teil 2 Rest Mythic Adventures",
+    "NP5 Nachprüfung: Zauber",
+    "KT7 Rechenprüfung",
+    "DE5 Deutsch: Ausrüstung, Eigenschaften,…",
+    "NP6 Nachprüfung: Gegenstände, Eigenscha…",
+    "TT8 Talente Ultimate Intrigue",
+    "NP3 Nachprüfung: Archetypen und Prestig…",
+    "DE6 Teil 1 Deutsch: Namen der Kreaturen",
+    "KT8 Rechenprüfung",
+    "DE6 Teil 2 Deutsch: Angriffe und Fähigk…",
+    "NP8 Nachprüfung: Kreaturen, Begleiter,…"
+  ]
+}
