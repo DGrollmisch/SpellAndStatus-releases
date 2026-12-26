@@ -4,6 +4,18 @@
     "Pfadmerkmal und alle Pfadfähigkeiten des Erzmagiers werden nach dem neuen Maßstab nachgeprüft.",
     "Was rechnen muss, rechnet danach."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Pfadmerkmal, alle 56 Pfadfähigkeiten und die Fähigkeit der Stufe 10 sind am Regeltext gelesen und mit der App verglichen.",
+    "Elementarpakt gibt jetzt die Resistenz gegen die Energie der gewählten Ebene: 10, später 20 und 30. Die Ebene wählt man mit einem Tipp.",
+    "Legendäre Schule, Flexible Magierschule und Ausgeglichene Magierschulen rechnen jetzt. Vorher waren sie nur gespeichert.",
+    "Magischer Flug: Ab Legendenstufe 6 steht die Flugrate am Bogen.",
+    "Wahrer Erzmagier (Stufe 10) steht bei der Abwehr und beim Wirken und gibt Legendenkraft zurück.",
+    "Zehn weitere Fähigkeiten haben einen Knopf in Bereit, darunter Viele Gestalten und Sternenwanderer.",
+    "Mystische Wechselwirkung nennt jetzt die richtige Schwelle: 25 Schadenspunkte.",
+    "Neue Tests und eine Probe im Browser am Handyformat, auf Deutsch und Englisch."
+  ],
+  "rueckschluesse": [
+    "Die Fähigkeiten, die schon rechneten, stimmten. Es fehlte vor allem, was bisher nur als Text gespeichert war.",
+    "Göttliches Wissen und Zauber, die man beliebig oft wirken darf, brauchen eigene Bausteine und stehen in der Liste der offenen Punkte."
+  ]
 }
