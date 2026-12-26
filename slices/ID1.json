@@ -1,0 +1,19 @@
+{
+  "titel": "Identifizieren: Gegenstand, Trank, Schriftrolle; Kachel beim Spieler",
+  "geplant": [
+    "Eine Kachel führt vom unbekannten Gegenstand zum richtigen Wurf: Was ist es, welcher Weg, Wurf, Ergebnis.",
+    "Oben steht, was die Figur kann, darunter, was ihr fehlt und warum.",
+    "Fertig, wenn alle vier Figuren der Runde damit einen Gegenstand, einen Trank und eine Schriftrolle bestimmen können."
+  ],
+  "ergebnis": [
+    "Die Kachel Identifizieren kennt 18 Wege mit Bonus und Schwelle. Das Blatt öffnet sich auch aus den Kampfaktionen und der Suche.",
+    "Ist nichts bekannt, sagt die App, bis zu welcher Zauberstufe das Ergebnis reicht und ob ein Fluch aufgefallen wäre.",
+    "Fehlende Boni von Talenten, Wesenszügen, Klassenmerkmalen und der Elfenbrille rechnen jetzt mit.",
+    "Alle Tests sind grün. Im Browser mit allen vier Figuren geprüft, zum Teil auch auf Englisch."
+  ],
+  "rueckschluesse": [
+    "Covetous Curse gab zu viel Zauberkunde. Das ist behoben.",
+    "Die Magiekunde des Archivars rechnet bisher nur in diesem Blatt, nicht am Bogen.",
+    "ID2 baut später das Benutzen von Gegenständen, ID3 den Platz des Spielleiters."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "titel": "Rechenprüfung mit zufälligen Figuren, neuer Startwert",
+  "geplant": [
+    "Hunderte zufällig gewürfelte Figuren mit einem neuen Startwert, damit andere Kombinationen entstehen als bisher.",
+    "Geprüft wird, was immer gelten muss: Jede Summe stimmt mit ihrem Rechenweg überein, gleichartige Boni zählen nicht doppelt, und Ein- und Ausschalten ändert nichts auf Dauer.",
+    "Dazu wird ein Ablauf aus Sicht der Spieler durchgegangen und die Zahl der Tipps gezählt.",
+    "Fertig, wenn der Prüfer in den Tests läuft und die Funde behoben sind."
+  ],
+  "ergebnis": [],
+  "rueckschluesse": []
+}

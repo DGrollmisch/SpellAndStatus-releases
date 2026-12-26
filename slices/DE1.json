@@ -1,0 +1,19 @@
+{
+  "titel": "Wächter gegen englische Reste in der deutschen Ansicht",
+  "geplant": [
+    "Ein Test setzt je Inhaltsart zusammen, was die App auf Deutsch zeigt, und meldet englische Reste.",
+    "Englische Einzelheiten bei Zaubern, Talenten, magischen Gegenständen und Fertigkeiten werden behoben.",
+    "Fertig, wenn diese vier Arten bei null stehen."
+  ],
+  "ergebnis": [
+    "Der Wächter läuft bei jedem Testlauf mit. Seine Höchstzahl je Inhaltsart darf nur sinken.",
+    "Zauber, Talente, magische Gegenstände, Fertigkeiten und Worte der Macht stehen bei null.",
+    "Rund 1.400 Voraussetzungen von Talenten und Gegenständen sind jetzt deutsch, ebenso die Kopfzeilen von Zaubern ohne gedruckte deutsche Fassung.",
+    "Im Browser bei Handybreite geprüft."
+  ],
+  "rueckschluesse": [
+    "Volksmerkmale, Wesenszüge, viele Klassenmerkmale und Teile der Ausrüstung sind noch englisch. Dafür gibt es die Pakete DE2 bis DE5.",
+    "Kreaturen und die Eigenschaften magischer Waffen und Rüstungen prüft der Wächter noch nicht.",
+    "Einzelne englische Hauptwörter im deutschen Text fallen ihm nicht auf."
+  ]
+}

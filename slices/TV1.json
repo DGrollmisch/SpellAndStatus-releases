@@ -1,0 +1,11 @@
+{
+  "titel": "Talente vollständig; Liste „Hinweis, aber ändert eine Zahl“",
+  "geplant": [
+    "Die rund 3.100 Talente der App werden mit einem vollständigen englischen Verzeichnis verglichen, Fehlendes kommt dazu.",
+    "Je Talent wird festgehalten, ob es rechnet, als Text an seiner Stelle steht oder nur in der Liste.",
+    "Eine eigene Liste sammelt Talente, die nur als Hinweis dastehen, obwohl sie eine angezeigte Zahl ändern.",
+    "Ein Test hält fest, dass die Zahl der reinen Listeneinträge nur sinkt."
+  ],
+  "ergebnis": [],
+  "rueckschluesse": []
+}

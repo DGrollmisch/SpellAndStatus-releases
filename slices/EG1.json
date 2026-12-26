@@ -1,0 +1,16 @@
+{
+  "titel": "Eigener SG und eigene Zauberstufe an Gegenständen",
+  "geplant": [
+    "Manche Figuren wirken Schriftrollen, Zauberstäbe und Tränke mit eigenem SG oder eigener Zauberstufe. Die App soll dann diese Zahl zeigen.",
+    "Bereit, Zauberblatt und das Blatt des Gegenstands sagen dieselbe Zahl und nennen den Grund."
+  ],
+  "ergebnis": [
+    "Fünf dauerhafte Fähigkeiten rechnen jetzt immer mit, zum Beispiel Stäbe wie Stecken und Zauberstabmeisterschaft.",
+    "Drei weitere wählt man beim Wirken, zum Beispiel Schriftrollenmeisterschaft. Der Einsatz wird abgezogen, Rückgängig gibt ihn zurück.",
+    "Im Browser mit drei Figuren auf Deutsch und Englisch geprüft."
+  ],
+  "rueckschluesse": [
+    "Einige Fähigkeiten fehlen noch, etwa die des Kryptomagiers. Dafür muss die App erst die gewählte Kunde kennen.",
+    "Unter Volllast überschreiten einige Tests ihre Zeitgrenze, einzeln sind sie grün."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "titel": "Block „Benutzen“ am Gegenstand, mit Wurf und Schwelle",
+  "geplant": [
+    "Am Gegenstand, in Bereit und am Zauberblatt steht, ob man für das Benutzen würfeln muss, womit und gegen welche Schwelle.",
+    "Die App prüft selbst, was die Figur braucht: Zauberliste, Art der Schriftrolle, Attribut und Zauberstufe.",
+    "Ist kein Wurf nötig, steht das ausdrücklich da. Nach einem Fehlschlag nennt die App die Folge.",
+    "Fertig, wenn alle drei Stellen für die Figuren der Runde dasselbe sagen."
+  ],
+  "ergebnis": [],
+  "rueckschluesse": []
+}
