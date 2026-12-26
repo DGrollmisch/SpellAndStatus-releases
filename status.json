@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T21:20:08Z",
+  "stand": "2026-12-26T21:21:12Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "LG2 Teil 1 Legende: Hüter",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -25,7 +25,7 @@
     "LG1 Teil 3 Legende: Trickster"
   ],
   "kommend": [
-    "LG2 Legende: Hüter, Hierophant",
+    "LG2 Teil 2 Legende: Hierophant",
     "KT5 Rechenprüfung",
     "NP2 Teil 1 Prüfung: Klassen der Runde",
     "NP2 Teil 2 Prüfung: Klassen der Runde",
@@ -107,6 +107,8 @@
     "LG1-2",
     "LG1-3",
     "LG2",
+    "LG2-1",
+    "LG2-2",
     "LG3",
     "LG4",
     "MO6-2",
