@@ -1,0 +1,9 @@
+{
+  "titel": "Übersicht je Buch: was ist übernommen, was rechnet, was ist geprüft",
+  "geplant": [
+    "Eine Tabelle zeigt je Buch und Inhaltsart, was übernommen ist, was rechnet und was nach seinem Sinn geprüft wurde.",
+    "Sie wird aus den Daten erzeugt und nach jedem Paket erneuert."
+  ],
+  "ergebnis": [],
+  "rueckschluesse": []
+}

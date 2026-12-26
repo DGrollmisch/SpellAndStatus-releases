@@ -1,11 +1,17 @@
 {
-  "titel": "Nachprüfung der Talente, Rest: Zerreißen, Tierempathie, gezielte Angriffe",
+  "titel": "Nachprüfung der Talente: Zerreißen und Tierempathie",
   "geplant": [
-    "Zerreißen, Tierempathie und gezielte Angriffe bekommen einen eigenen Wurf, danach rechnen ihre Talente.",
-    "Die eigene Schadensreduzierung wird beim Eintragen von Schaden abgezogen.",
-    "Die Offenbarungen des Orakels bekommen ihre Einsätze am Tag.",
-    "Der Verbesserte Vertraute bietet seine Kreaturen zur Auswahl an."
+    "Zerreißen und Tierempathie bekommen einen eigenen Wurf, danach rechnen ihre Talente.",
+    "Jeder Eintrag wird am vollen Regeltext geprüft und gilt erst mit Test oder Browserprüfung als fertig."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Tierempathie hat einen eigenen Wurf bei Diplomatie: Bonus, Einstellung des Tieres vorher und nachher.",
+    "Mit den passenden Talenten kann man Tiere damit auch einschüchtern oder besänftigen.",
+    "Zerreißen steht beim natürlichen Angriff mit eigenem Schadenswurf, die drei Talente dazu rechnen mit.",
+    "Fünf weitere Talente sind damit benutzbar."
+  ],
+  "rueckschluesse": [
+    "Der neue Knopf war zuerst unsichtbar, weil die Fertigkeit sofort würfelt. Aufgefallen ist das erst im Browser.",
+    "Fünf Talente bleiben für Teil 6. Jedes braucht zuerst einen neuen Baustein, etwa die eigene Schadensreduzierung als Zahl."
+  ]
 }
