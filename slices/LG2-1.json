@@ -1,9 +1,19 @@
 {
-  "titel": "Legende: der Pfad Hüter",
+  "titel": "Legende: der Pfad Wächter",
   "geplant": [
-    "Pfadmerkmal und alle Pfadfähigkeiten des Hüters werden am vollen Text gelesen, auch die der Stufen 6 und 10.",
+    "Pfadmerkmal und alle Pfadfähigkeiten des Wächters werden am vollen Text gelesen, auch die der Stufen 6 und 10.",
     "Was rechnen muss, rechnet danach."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Pfadmerkmal, alle 60 Pfadfähigkeiten und die Fähigkeit der Stufe 10 sind am Regeltext gelesen und mit der App verglichen.",
+    "Schlag absorbieren sitzt jetzt dort, wo der Schaden eingetragen wird: ein Tipp zieht ihn ab, bezahlt die Legendenkraft und gibt Schadensreduzierung und Resistenz für eine Minute.",
+    "34 neue Einsätze der Legendenkraft sind da, dazu Schalter für Rettungswürfe, Manöver und Gelegenheitsangriffe.",
+    "Rüstungsmeister, Gepanzerte Kraft, Unbeweglich, Unbesiegbare Pose und Schutz der Erde rechnen am Bogen.",
+    "Rasende Wildheit hält die Figur unter 0 Trefferpunkten bei Bewusstsein, Wahrer Verteidiger halbiert den Schaden.",
+    "Neue Tests und eine Probe im Browser am Handyformat, die meisten Wege auf Deutsch, einer auch auf Englisch."
+  ],
+  "rueckschluesse": [
+    "Vorher war beim Wächter fast nichts gebaut: Nur die Wächterrufe, Schnelle Heilung und zwei weitere Fähigkeiten zählten.",
+    "Fähigkeiten, die dem Gefährten etwas geben, brauchen eine eigene Lösung und stehen in der Liste der offenen Punkte."
+  ]
 }
