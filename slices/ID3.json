@@ -5,6 +5,15 @@
     "Der Spielleiter wählt einen Gegenstand aus dem Katalog und sieht alle Wege mit ihren Schwellen und den Boni der Figuren.",
     "Fertig, wenn es für jede dieser Sachen einen Wurf gibt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die Kachel „Identifizieren“ hilft jetzt auch bei Zaubern, Auren, Kreaturen, Giften, Krankheiten, Gefahren, Pflanzen, Tieren, Gestein und Symbolen, dazu beim Schätzen.",
+    "Jeder Weg nennt den Wurf, den eigenen Bonus, die Schwelle und was man danach weiß. Ohne Angabe sagt die App, wie weit das Ergebnis reicht.",
+    "Der Spielleiter hat dieselbe Kachel: Er wählt Gegenstand oder Zauber und sieht jeden Weg mit Schwelle und was jede Figur dafür würfeln muss.",
+    "Neu gerechnet werden der Schulbonus des Magiers und mehrere Wesenszüge, Talente und Gegenstände, die beim Erkennen helfen."
+  ],
+  "rueckschluesse": [
+    "Für Spuk und alchemistische Gegenstände wurde in den Regeln kein allgemeiner Wurf gefunden.",
+    "Einige Talente, die beim Erkennen helfen oder es anderen erschweren, stehen noch nur im Text.",
+    "Das Thema Identifizieren und Benutzen ist damit fertig und kann an den Spieltisch."
+  ]
 }

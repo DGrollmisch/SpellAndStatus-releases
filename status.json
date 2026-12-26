@@ -1,15 +1,16 @@
 {
-  "stand": "2026-12-26T14:02:01Z",
+  "stand": "2026-12-26T14:24:06Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "ID3 Alles Übrige bestimmen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
     "ID1 Identifizieren",
     "KT4 Rechenprüfung",
-    "ID2 Gegenstände benutzen"
+    "ID2 Gegenstände benutzen",
+    "ID3 Alles Übrige bestimmen"
   ],
   "kommend": [
     "TV1 Talente vollständig",
