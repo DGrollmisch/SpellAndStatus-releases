@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T13:34:25Z",
+  "stand": "2026-12-26T13:35:10Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "ID2 Gegenstände benutzen",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -11,7 +11,6 @@
     "KT4 Rechenprüfung"
   ],
   "kommend": [
-    "ID2 Gegenstände benutzen",
     "ID3 Alles Übrige bestimmen",
     "TV1 Talente vollständig",
     "NP1 Prüfung: Talente",
