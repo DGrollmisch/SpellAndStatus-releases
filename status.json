@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T20:28:23Z",
+  "stand": "2026-12-26T20:28:27Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "LG1 Teil 1 Legende: Legendenstufe",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -19,7 +19,8 @@
     "NP1 Teil 4 Prüfung: Talente",
     "NP1 Teil 5 Prüfung: Talente",
     "UB1 Übersicht je Buch",
-    "NP1 Teil 6 Eigene SR"
+    "NP1 Teil 6 Eigene SR",
+    "LG1 Teil 1 Legende: Legendenstufe"
   ],
   "kommend": [
     "LG1 Teil 2 Legende: Erzmagier",
