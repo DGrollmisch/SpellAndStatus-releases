@@ -1,8 +1,17 @@
 {
-  "titel": "Inquisitor: Domänen",
+  "titel": "Inquisitor: Domänenangriffe",
   "geplant": [
-    "Domänen und Unterdomänen werden gelesen und gebaut, wo etwas fehlt."
+    "Domänen und Unterdomänen werden gezählt, die Kräfte, die selbst ein Angriff sind, kommen an den Wurf."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle 140 Domänenkräfte sind gezählt: 45 sind fertig, 95 noch offen.",
+    "Zwölf Kräfte, die selbst ein Angriff sind, haben jetzt eine eigene Angriffszeile mit Wirkung, Dauer und Einsatz.",
+    "Zehn Unterdomänen konnten dem Inquisitor ihre Kräfte schuldig bleiben. Das ist behoben.",
+    "Eine Waffe, die von selbst zurückfliegt, verlangt keine Munition mehr.",
+    "Am Handyformat gespielt, auf Deutsch und Englisch, dazu neue Tests."
+  ],
+  "rueckschluesse": [
+    "Die offenen Domänenkräfte sind zu viele für ein Fenster. Sie kommen in zwei weiteren Teilen.",
+    "Kleriker und Druide haben von derselben Arbeit gleich mit etwas."
+  ]
 }
