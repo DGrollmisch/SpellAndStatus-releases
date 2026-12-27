@@ -4,6 +4,15 @@
     "Zufällig gebaute Inquisitoren mit Inquisitionen und Domänen werden gegen eine zweite Rechnung geprüft.",
     "Dazu wird ein Ablauf aus Sicht der Spieler durchgegangen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Über 3.000 zufällig gebaute Inquisitoren wurden gegen eine zweite Rechnung gehalten, die nur aus den Regeltexten stammt.",
+    "Fünf Fehler sind behoben. Henker und Erwähltes Opfer zählten doppelt neben anderen heiligen Boni, und Henker fehlte in der Kampfmanöververteidigung.",
+    "Verderben zählte neben Zorn des Abyss zu viel, und Gerechtigkeit wurde beim Bestätigen eines kritischen Treffers neben einem besseren Bonus zu hoch gerechnet.",
+    "Vier Unterdomänen gaben dem Inquisitor eine Kraft zu viel. Die Anwendungen je Tag aller Domänen- und Inquisitionskräfte stimmen mit dem gedruckten Text überein.",
+    "Ein ganzer Zug wurde am Handyformat gespielt; Erwähltes Opfer und der Bestätigungswurf sind nur im Test geprüft."
+  ],
+  "rueckschluesse": [
+    "Boni müssen immer mit ihrer Art gerechnet werden, nie als Unterschied obendrauf. Die nächste Prüfung achtet bei jeder Klasse darauf.",
+    "Ein voller Zug des Inquisitors kostet acht Tipps. Das ist für die Wünsche an den Bogen notiert."
+  ]
 }
