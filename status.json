@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T18:43:15Z",
+  "stand": "2026-12-27T18:45:09Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "KT5 Teil 4 Rechenprüfung: Legende",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -74,7 +74,6 @@
     "LG3 Teil 4 Legende: Zauberzustände"
   ],
   "kommend": [
-    "KT5 Teil 4 Rechenprüfung: Legende",
     "LG3 Teil 5 Legende: Reichweite, Dauer",
     "LG3 Teil 3 Legende: Talente",
     "HR1 Hausregeln an jeder Kraft",
