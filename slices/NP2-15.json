@@ -3,6 +3,15 @@
   "geplant": [
     "Die Prestigeklasse Verkünder wird ganz gebaut und geprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Segen der Gottheit, die ein Zauber sind, wirkt man jetzt direkt aus Bereit, mit richtiger Zauberstufe und richtigem SG. Das gilt für den ersten Segen aller 35 Gottheiten.",
+    "Bei „einer von dreien am Tag“ bietet die App nach dem ersten Wirken nur noch den gewählten Zauber an.",
+    "Milanis Inspirierende Ausstrahlung und Widerstand anspornen lassen sich auf Verbündete legen und zählen in deren Würfen.",
+    "Für die Spirituelle Gestalt wählt man Attribut und Verwandlung einmal an der Klasse, danach rechnet der Bogen mit, auch der natürliche Angriff.",
+    "Die Sprachbegabung zählt bei den Sprachen mit. Am Handyformat geprüft."
+  ],
+  "rueckschluesse": [
+    "Damit sind alle Klassen der Runde fertig, als Nächstes kommen ihre Zauber.",
+    "Beim Prüfen fiel auf, dass manche Zauber den Schaden natürlicher Angriffe nicht erhöhen. Das wird mit den Zaubern der Runde geklärt."
+  ]
 }
