@@ -3,6 +3,16 @@
   "geplant": [
     "Alle Stufenmerkmale des Kriegspriesters werden am Text geprüft und mit einer zweiten Rechnung verglichen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle Stufenmerkmale des Kriegspriesters sind am Text geprüft und mit über 7 000 zufälligen Figuren nachgerechnet.",
+    "Geweihte Waffe und Geweihte Rüstung zählen jetzt zu Magischer Waffe und Magischem Gewand dazu, bis höchstens +5. Vorher ging der Zauber verloren.",
+    "Eifer bietet nur noch Zauber an, die höchstens eine Runde dauern.",
+    "Zauber gegen die eigene Gesinnung oder die der Gottheit sind beim Vorbereiten und am Zauberblatt markiert.",
+    "Die Sprachen der Klasse lassen sich antippen.",
+    "Am Handyformat gespielt, dazu neue Tests."
+  ],
+  "rueckschluesse": [
+    "Der Göttliche Bund des Paladins hat an der Waffe dieselbe Lücke und ist für später eingetragen.",
+    "Als Nächstes kommt der Magier: zuerst zählen, bei Bedarf teilen."
+  ]
 }
