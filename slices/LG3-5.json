@@ -4,6 +4,13 @@
     "Reichweite, Fläche, Ziele und Dauer der legendären Fassung stehen am Zauberblatt.",
     "Beim Wilden Arkanum wählt man die legendäre Fassung direkt am Zauberblatt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "42 legendäre Zauber zeigen am Zauberblatt ihre eigene Reichweite, Fläche, Ziele oder Dauer, jeweils neben dem normalen Wert.",
+    "Das Bild der Fläche, die Wahl der Ziele und der Nebel am Kampfbrett richten sich danach.",
+    "Beim Wilden Arkanum wählt man die legendäre Fassung jetzt mit einem Tipp am Zauberblatt; Würfel und Fläche stimmen schon vor dem Wirken.",
+    "Die legendäre Dimensionstür bleibt als Portal mit ihrer Dauer in der Liste der Effekte stehen."
+  ],
+  "rueckschluesse": [
+    "Was nur im Moment des Wirkens geschieht, etwa die Heilung beim Gebet, braucht einen eigenen Durchgang. Das ist jetzt Teil 6."
+  ]
 }
