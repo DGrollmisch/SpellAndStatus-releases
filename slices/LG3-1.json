@@ -1,0 +1,16 @@
+{
+  "titel": "Legende: Schaden und Heilung legendärer Zauber",
+  "geplant": [
+    "Die legendäre Fassung eines Zaubers rechnet am Zauberblatt mit ihren eigenen Würfeln."
+  ],
+  "ergebnis": [
+    "Am Zauberblatt wählt ein Tipp die legendäre Fassung; Schaden und Heilung rechnen sofort mit ihren Würfeln, die Legendenkraft geht beim Wirken ab.",
+    "Das gilt für 61 Zauber aus den Klassen der Runde, vom Feuerball bis zu den Heilzaubern.",
+    "Schaden, den nur die legendäre Fassung macht, steht als eigener Wurf dabei, zum Beispiel das Weiterbrennen nach dem Feuerball.",
+    "Der gedruckte Text der legendären Fassung lässt sich gleich dort aufklappen."
+  ],
+  "rueckschluesse": [
+    "203 legendäre Zauber gehören zu den Klassen der Runde, zu viel für einen Durchgang. Das Paket hat jetzt drei Teile.",
+    "Zauber, deren Wirkung auf der Figur liegen bleibt, rechnen noch mit den normalen Zahlen. Das ist der nächste Teil."
+  ]
+}
