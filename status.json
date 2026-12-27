@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T13:34:23Z",
+  "stand": "2026-12-27T13:52:11Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "RL8 Teil 1 Probe: Rudgar",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -58,7 +58,8 @@
     "NP5 Teil 3 Zauber: Aelarion bis Grad 1",
     "NP5 Teil 4 Zauber: Aelarion ab Grad 2",
     "KT5 Teil 1 Rechnen: vier Figuren",
-    "KT5 Teil 2 Rechnen: Einzelfälle"
+    "KT5 Teil 2 Rechnen: Einzelfälle",
+    "RL8 Teil 1 Probe: Rudgar"
   ],
   "kommend": [
     "RL8 Teil 2 Probe: Tyana",

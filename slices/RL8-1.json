@@ -4,6 +4,14 @@
     "Rudgar steigt in der App auf und spielt Kämpfe gegen Dämonen auf Stufe 6, 10 und 16.",
     "Je Zug werden die Tipps gezählt, Funde werden behoben und bekommen einen Test."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Rudgar ist in der App von Stufe 6 auf 10 und 16 aufgestiegen und hat drei Dämonen angegriffen. Alle verglichenen Zahlen stimmten auf jeder Stufe mit der Rechnung von Hand.",
+    "Wer am Wurf „In die Zange nehmen“ antippt, bekommt den Hinterhältigen Angriff jetzt gleich mit. Das spart einen Tipp und wird nicht mehr vergessen.",
+    "Die Schwächende Verletzung darf zusätzlich zu einem Schurkentrick wirken. Die App sagte bisher, es gehe nur eins von beiden."
+  ],
+  "rueckschluesse": [
+    "Ein Zug auf Stufe 6 braucht 6 Tipps, ein voller Zug auf Stufe 16 braucht 11.",
+    "Der Zug der Dämonen, Heilung und Rast auf den hohen Stufen sind noch nicht gespielt und kommen im letzten Teil.",
+    "Die Probe ist auf fünf Teile verteilt: je Figur einer, danach Reste und Update."
+  ]
 }
