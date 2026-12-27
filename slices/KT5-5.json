@@ -4,6 +4,13 @@
     "Schaden, Zustände und Wände der legendären Zauber in zufälligen Kombinationen ein zweites Mal rechnen.",
     "Einen Ablauf aus Sicht der Spieler durchgehen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Verschärfter Zauber hebt jetzt auch Zauber an, die alle zwei Stufen einen Würfel bekommen. Ohrenbetäubender Schrei macht damit 7W6 statt 5W6.",
+    "Feste Boni wie bei Leichte Wunden heilen (höchstens +5) steigen durch Verschärfter Zauber nicht mehr. Vorher war das falsch.",
+    "Würfel, Zustände und Wände der legendären Zauber stimmen in 6000 zufälligen Fällen mit einer zweiten, unabhängigen Rechnung überein."
+  ],
+  "rueckschluesse": [
+    "Der Fehler betraf auch normale Zauber, nicht nur die legendären.",
+    "Der Ablauf aus Sicht der Spieler fehlt noch und kommt im nächsten Paket."
+  ]
 }

@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T19:02:11Z",
+  "stand": "2026-12-27T19:20:40Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT5 Teil 5 Rechnen: Legende",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -72,7 +72,8 @@
     "LG3 Teil 1 Legende: Zauberschaden",
     "LG3 Teil 2 Legende: Zauberwirkungen",
     "LG3 Teil 4 Legende: Zauberzustände",
-    "KT5 Teil 4 Rechnen: Zauber"
+    "KT5 Teil 4 Rechnen: Zauber",
+    "KT5 Teil 5 Rechnen: Legende"
   ],
   "kommend": [
     "LG3 Teil 5 Legende: Reichweite, Dauer",
