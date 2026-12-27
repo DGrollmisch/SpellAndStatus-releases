@@ -3,6 +3,16 @@
   "geplant": [
     "Die Elementarmagieschulen und ihre Kräfte werden gebaut und geprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die acht Elementarmagieschulen lassen sich jetzt wählen, vorher standen sie gar nicht zur Auswahl.",
+    "Der Schulplatz nimmt nur Zauber der eigenen Liste, Zauber des gegensätzlichen Elements belegen zwei Plätze.",
+    "Eis, Magma, Schlamm und Rauch sind als Unterschulen wählbar und tauschen die richtigen Kräfte.",
+    "Die dauerhaften Kräfte rechnen: Überlegenheiten, Feuerresistenz, Schwimmen, Flexible Verbesserung, Metall zerreißen.",
+    "Metall, Holz, Leere und Aether setzen ihre Zusatzzauber auf die Magierliste.",
+    "Behoben: Eisenhaut gab es erst ab Stufe 20 und mit dem Text einer anderen Klasse."
+  ],
+  "rueckschluesse": [
+    "Die Kräfte mit Tagesvorrat zeigen Zahl und SG, sagen aber noch nicht, was sie tun. Das ist ein eigenes Paket geworden.",
+    "Danach folgt eine Rechenprüfung für den Magier."
+  ]
 }

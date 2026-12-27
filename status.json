@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T08:08:00Z",
+  "stand": "2026-12-27T08:31:30Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "NP2 Teil 17 Magier: Elementarschulen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -45,9 +45,12 @@
     "NP2 Teil 5 Kriegspriester: Segnungen",
     "NP2 Teil 13 Kriegspriester 1 bis 20",
     "NP2 Teil 14 Magier: neun Schulen",
-    "NP2 Teil 16 Magier: Unterschulen"
+    "NP2 Teil 16 Magier: Unterschulen",
+    "NP2 Teil 17 Magier: Elementarschulen"
   ],
   "kommend": [
+    "NP2 Teil 19 Magier: Elementarkräfte",
+    "KT4 Teil 4 Rechnen: Magier",
     "NP2 Teil 18 Magier: Entdeckungen",
     "NP2 Teil 15 Verkünder 1 bis 10",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
@@ -124,6 +127,7 @@
     "KT4",
     "KT4-2",
     "KT4-3",
+    "KT4-4",
     "KT5",
     "KT6",
     "KT7",
@@ -157,6 +161,7 @@
     "NP2-16",
     "NP2-17",
     "NP2-18",
+    "NP2-19",
     "NP2-2",
     "NP2-3",
     "NP2-4",
