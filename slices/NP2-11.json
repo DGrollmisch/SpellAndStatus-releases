@@ -3,6 +3,16 @@
   "geplant": [
     "Domänenkräfte, die den eigenen Wurf oder Wert ändern, rechnen in der App."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "24 Domänenkräfte rechnen jetzt am eigenen Wurf oder Wert, 23 davon sind ganz fertig.",
+    "Schalter am Tagesvorrat setzen die Zahlen und laufen auf dem Kampfbrett von selbst ab.",
+    "Klingenkräfte geben der Waffe auf Zeit ihre Eigenschaft, mit Zusatzschaden am Wurf.",
+    "Welle und Windstoß haben ihren eigenen Kampfmanöverwurf.",
+    "Adleraugen fehlte Inquisitor und Kleriker ganz und zählt jetzt.",
+    "Am Handyformat gespielt, auf Deutsch und Englisch, dazu neue Tests."
+  ],
+  "rueckschluesse": [
+    "Kleriker und Druide haben von derselben Arbeit gleich mit etwas.",
+    "Der letzte Teil sind Kräfte für Verbündete und Auren."
+  ]
 }
