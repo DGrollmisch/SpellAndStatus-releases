@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T14:04:30Z",
+  "stand": "2026-12-27T14:09:16Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "RL8 Teil 7 Bonus für einen Wurf",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -221,6 +221,7 @@
     "RL8-4",
     "RL8-5",
     "RL8-6",
+    "RL8-7",
     "RL9",
     "RS9",
     "SL7b",
