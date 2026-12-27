@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T15:05:01Z",
+  "stand": "2026-12-27T15:06:05Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "RL8 Teil 3 Probe: Aelarion",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -65,7 +65,6 @@
     "RL8 Teil 2 Probe: Tyana"
   ],
   "kommend": [
-    "RL8 Teil 3 Probe: Aelarion",
     "RL8 Teil 4 Probe: Arisaya",
     "RL8 Teil 5 Probe: Update",
     "NT1 Notiz am Tisch",
