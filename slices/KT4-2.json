@@ -1,0 +1,17 @@
+{
+  "titel": "Rechenprüfung: Schurke und Kämpfer",
+  "geplant": [
+    "Zufällig gebaute Schurken und Kämpfer werden gegen eine zweite Rechnung geprüft.",
+    "Dazu wird ein Ablauf aus Sicht der Spieler durchgegangen."
+  ],
+  "ergebnis": [
+    "Über 2.000 zufällig gebaute Schurken und Kämpfer wurden gegen eine zweite Rechnung gehalten, die nur aus den Regeltexten stammt.",
+    "Drei Fehler sind behoben. Beim Waffenfinessetraining stimmte der Schaden der Zweithand und zweihändiger Waffen nicht.",
+    "Der Waffenspezialist zählte Waffenfokus und Mächtigen Waffenfokus nur einmal, und Geist des Kriegers lag auf zwei gleichen Waffen statt auf einer.",
+    "Die ersten beiden sind am Handyformat nachgerechnet, der dritte nur im Test."
+  ],
+  "rueckschluesse": [
+    "Eine zweite Rechnung findet, was der reine Zufall nicht sieht. Sie wird mit jeder Klasse der Runde erweitert.",
+    "Eine offene Waffenwahl kostet sechs Tipps. Das ist für die Wünsche an den Bogen notiert."
+  ]
+}
