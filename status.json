@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T11:11:36Z",
+  "stand": "2026-12-27T11:12:21Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "NP5 Teil 1 Prüfung: Zauber der Runde",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -56,7 +56,6 @@
     "NP2 Teil 15 Verkünder 1 bis 10"
   ],
   "kommend": [
-    "NP5 Teil 1 Prüfung: Zauber der Runde",
     "KT5 Rechenprüfung",
     "RL8 Probe-Spielabend",
     "RL9 Release 2.3.0",
