@@ -2,8 +2,16 @@
   "titel": "Legende: legendäre Talente",
   "geplant": [
     "Legendäre Talente, die die vier Figuren haben oder nehmen können, rechnen dort, wo man sie benutzt.",
-    "Die offenen Punkte zur Legende sind erledigt oder begründet."
+    "Die offenen Punkte zu den legendären Talenten sind erledigt oder begründet."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Der Kraftschub kennt seine drei Talente: +1 auf das Ergebnis, zweimal würfeln, Höchstwert für zwei Anwendungen.",
+    "Legendäres Vorbild hebt die Legendenstufe überall um 2, wo sie eine Stärke bestimmt, nicht aber die Zahl der Anwendungen.",
+    "Kampf mit zwei Waffen, Fernschuss und Konzentrierter Zorn nehmen ihren Malus am Wurf jetzt selbst weg, solange der Einsatz läuft.",
+    "Rund fünfzehn weitere Talente rechnen oder melden sich an der richtigen Stelle, etwa Gemeinschaftsarbeit, Arkaner Schild und Tödlicher Höhenvorteil."
+  ],
+  "rueckschluesse": [
+    "Die verbesserten Fassungen der Zauber, die mehr Legendenkraft kosten, brauchen einen eigenen Durchgang. Das ist Teil 9.",
+    "Legendäre Talente, die niemand in der Runde nehmen kann, kommen mit dem Band der Legenden nach dem Release."
+  ]
 }
