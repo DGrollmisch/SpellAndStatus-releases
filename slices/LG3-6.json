@@ -4,6 +4,13 @@
     "Temporäre Trefferpunkte, Heilung und Schaden, die ein legendärer Zauber beim Wirken bringt, lassen sich mit einem Tipp buchen.",
     "Reste der legendären Zauber sind erledigt oder begründet."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Am Zauberblatt steht ein Block Beim Wirken: temporäre Trefferpunkte, Heilung und geheilter Attributsschaden landen mit einem Tipp auf der eigenen Figur und lassen sich zurücknehmen.",
+    "Das gilt für Falsches Leben, Beistand, Kampftrance, Umwandlung, Gebet, Magie bannen und die vier Heilzauber.",
+    "Irrgarten und Sturzflut würfeln ihren legendären Schaden.",
+    "Unsichtbarkeit und Schweben wählen nur noch ein Ziel, Sechster Sinn gibt anderen den Bonus nur in der legendären Fassung."
+  ],
+  "rueckschluesse": [
+    "Zustände stehender Zauber, mehrere Einsätze und das Ende temporärer Trefferpunkte brauchen einen eigenen Durchgang. Das ist Teil 7."
+  ]
 }

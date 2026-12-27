@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T20:02:52Z",
+  "stand": "2026-12-27T20:20:25Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "LG3 Teil 6 Legende: beim Wirken",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -74,9 +74,11 @@
     "LG3 Teil 4 Legende: Zauberzustände",
     "KT5 Teil 4 Rechnen: Zauber",
     "KT5 Teil 5 Rechnen: Legende",
-    "LG3 Teil 5 Legende: Reichweite, Dauer"
+    "LG3 Teil 5 Legende: Reichweite, Dauer",
+    "LG3 Teil 6 Legende: beim Wirken"
   ],
   "kommend": [
+    "LG3 Teil 7 Legende: Reste der Zauber",
     "LG3 Teil 3 Legende: Talente",
     "HR1 Hausregeln an jeder Kraft",
     "RL9 Release 2.3.0",
@@ -188,6 +190,7 @@
     "LG3-4",
     "LG3-5",
     "LG3-6",
+    "LG3-7",
     "LG4",
     "MO6-2",
     "NP1",
