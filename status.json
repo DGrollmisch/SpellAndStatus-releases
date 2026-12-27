@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T21:48:55Z",
+  "stand": "2026-12-27T21:50:06Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "LG3",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
