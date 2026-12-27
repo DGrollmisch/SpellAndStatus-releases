@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T10:48:07Z",
+  "stand": "2026-12-27T10:49:07Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "NP2 Teil 15 Verkünder 1 bis 10",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -55,7 +55,6 @@
     "NP2 Teil 20 Magier: Fokus und Werkstatt"
   ],
   "kommend": [
-    "NP2 Teil 15 Verkünder 1 bis 10",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
     "KT5 Rechenprüfung",
     "RL8 Probe-Spielabend",
