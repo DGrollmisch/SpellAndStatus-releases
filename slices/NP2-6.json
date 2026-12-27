@@ -3,6 +3,15 @@
   "geplant": [
     "Die übrigen 95 Tricks, die der Schurke der Alternativregeln wählen kann, werden gelesen, gebaut und geprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "78 Schurkentricks der kleineren Bücher sind gelesen, 75 wirken jetzt an der passenden Stelle.",
+    "Tricks am Hinterhältigen Angriff stehen am Wurf, mit Rettungswurf, Einsätzen und Wirkung am Gegner.",
+    "Sechs Tricks bringen ihren Zauber mit einem Tipp nach Bereit, sieben bringen ihr Talent mit.",
+    "17 Ninjatricks standen fälschlich in der Schurkenliste, vier echte Schurkentricks fehlten. Beides stimmt jetzt.",
+    "Am Handyformat gespielt, dazu 17 neue Tests."
+  ],
+  "rueckschluesse": [
+    "Das Spielen im Browser hat zwei Fehler gezeigt, die kein Test sah: Die App startete nicht, und ein Gegner verlor keine Rüstung.",
+    "Die 17 Ninjatricks und der Ki-Vorrat kommen mit der Klasse Ninja."
+  ]
 }
