@@ -1,9 +1,15 @@
 {
-  "titel": "Rechenprüfung: legendäre Zauber",
+  "titel": "Rechenprüfung: Zauber auf einer Figur",
   "geplant": [
-    "Legendäre Zauber in zufälligen Kombinationen ein zweites Mal rechnen und mit der App vergleichen.",
-    "Einen Ablauf aus Sicht der Spieler durchgehen."
+    "Normale und legendäre Zauber, die zugleich auf einer Figur liegen, ein zweites Mal rechnen und mit der App vergleichen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Sechster Sinn erhöht jetzt sofort RK und Reflexwurf. Vorher änderte sich nach dem Wirken keine Zahl.",
+    "Der Bonus fällt weg, sobald die Figur ihren Geschicklichkeitsbonus verliert, zum Beispiel wenn sie betäubt ist.",
+    "3000 zufällige Figuren mit bis zu acht Zaubern zugleich stimmen mit einer zweiten, unabhängigen Rechnung überein."
+  ],
+  "rueckschluesse": [
+    "Bonusarten, Größe und Bewegung stimmen auch dann, wenn normale und legendäre Zauber zusammenkommen.",
+    "Das Paket war kleiner als geplant. Würfel, Zustände und Wände der legendären Zauber werden im nächsten Teil geprüft."
+  ]
 }
