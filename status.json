@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T12:13:51Z",
+  "stand": "2026-12-27T12:15:03Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "NP5 Teil 4 Zauber: Aelarion ab Grad 2",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -58,7 +58,6 @@
     "NP5 Teil 3 Zauber: Aelarion bis Grad 1"
   ],
   "kommend": [
-    "NP5 Teil 4 Zauber: Aelarion ab Grad 2",
     "KT5 Rechenprüfung",
     "RL8 Probe-Spielabend",
     "NT1 Notiz am Tisch",
