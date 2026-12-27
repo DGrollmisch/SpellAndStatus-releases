@@ -4,6 +4,14 @@
     "Der gebundene Gegenstand wird am Zauberblatt eine eigene Art, einen Zauber aus dem Buch zu wirken.",
     "Zwei Arkane Entdeckungen ändern in der Werkstatt Wurf und Zeit."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Der gebundene Gegenstand ist jetzt eine eigene Art, einen Zauber zu wirken: In Bereit steht unter dem Fokus die Liste der möglichen Zauber, ein Tipp öffnet das Zauberblatt mit den richtigen Zahlen.",
+    "Beim Magier stehen dort alle Zauber aus dem Buch außer denen seiner verbotenen Schulen, beim Hexenmeister die bekannten. Der Einsatz wird mitgezählt und lässt sich zurücknehmen.",
+    "In der Werkstatt rechnet der Arkane Erschaffer mit: +4 auf den Wurf und drei Viertel der Zeit für die gewählte Gegenstandsart.",
+    "Den Malus für Zauber aus verbotenen Schulen erkennt die Werkstatt jetzt selbst und lässt ihn weg, wo eine Fähigkeit ihn aufhebt. Am Handyformat geprüft."
+  ],
+  "rueckschluesse": [
+    "Nach dem Regeltext verändern weder Metamagie noch andere Fähigkeiten einen Zauber aus dem gebundenen Gegenstand. So rechnet es die App jetzt.",
+    "Damit ist der Magier fertig, als Nächstes kommt die Prestigeklasse Verkünder."
+  ]
 }
