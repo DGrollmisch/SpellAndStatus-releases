@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T09:09:06Z",
+  "stand": "2026-12-27T09:26:21Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT4 Teil 5 Rechnen: Magier, Bogen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -48,9 +48,11 @@
     "NP2 Teil 16 Magier: Unterschulen",
     "NP2 Teil 17 Magier: Elementarschulen",
     "NP2 Teil 19 Magier: Elementarkräfte",
-    "KT4 Teil 4 Rechnen: Magier, Vorräte"
+    "KT4 Teil 4 Rechnen: Magier, Vorräte",
+    "KT4 Teil 5 Rechnen: Magier, Bogen"
   ],
   "kommend": [
+    "KT4 Teil 6 Rechnen: Magier, Rest",
     "NP2 Teil 18 Magier: Entdeckungen",
     "NP2 Teil 15 Verkünder 1 bis 10",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
@@ -129,6 +131,7 @@
     "KT4-3",
     "KT4-4",
     "KT4-5",
+    "KT4-6",
     "KT5",
     "KT6",
     "KT7",

@@ -1,9 +1,14 @@
 {
-  "titel": "Rechenprüfung: Magier, Zahlen am Bogen",
+  "titel": "Rechenprüfung: Magier, was den ganzen Tag gilt",
   "geplant": [
-    "Zufällige Magier mit Schule, Unterschule und Elementarschule werden ein zweites Mal aus den Regeltexten gerechnet und mit der App verglichen.",
-    "Dazu wird ein Ablauf aus Sicht der Spieler durchgegangen."
+    "Zufällige Magier mit Schule, Unterschule und Elementarschule werden ein zweites Mal aus den Regeltexten gerechnet und mit der App verglichen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "3000 zufällige Magier wurden aus den gedruckten Sätzen nachgerechnet, mit allen Schulen, einem Teil mit Kämpferstufen und bis zu drei Zaubern dazu.",
+    "Kein einziger Unterschied: Attribute, Initiative, Rüstungsklasse, Rettungswürfe, Fertigkeiten und Resistenzen stimmen."
+  ],
+  "rueckschluesse": [
+    "Boni gleicher Art werden beim Magier richtig verrechnet, und Schulkräfte zählen nur Magierstufen.",
+    "Kräfte, die man auf jemanden legt, und die Zahlen am Zauber selbst kommen im nächsten Teil."
+  ]
 }
