@@ -4,6 +4,15 @@
     "Tyana steigt in der App auf und spielt Kämpfe gegen Dämonen auf Stufe 6, 10 und 16.",
     "Je Zug werden die Tipps gezählt, Funde werden behoben und bekommen einen Test."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Tyana ist in der App von Stufe 6 auf 10 und 16 aufgestiegen und hat drei Dämonen angegriffen. Alle verglichenen Zahlen stimmten auf jeder Stufe mit der Rechnung von Hand.",
+    "Die Seite „Merkmale“ stürzte bei Tyana ab und nahm die ganze App mit. Das ist behoben, und ein Fehler auf einer Seite legt die anderen Seiten nicht mehr lahm.",
+    "Zauber mit Eifer und schnelle Zauber wie Federfall provozieren laut App keine Gelegenheitsangriffe mehr. Eifer fragt auch nicht mehr nach dem Ziel.",
+    "Mächtiger Waffenfokus übernimmt die Waffe von selbst, und die Stufen als Verkünderin zählen bei Bonustalenten und Voraussetzungen richtig mit."
+  ],
+  "rueckschluesse": [
+    "Ein voller Zug auf Stufe 16 braucht 12 Tipps.",
+    "Der Absturz kam aus einer Änderung vom selben Tag. Die Probe-Spielabende vor dem Release lohnen sich.",
+    "Der Zug der Dämonen, Heilung und Rast auf den hohen Stufen kommen im letzten Teil."
+  ]
 }

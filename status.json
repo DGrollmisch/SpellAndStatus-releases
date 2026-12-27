@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T14:41:01Z",
+  "stand": "2026-12-27T15:05:01Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "RL8 Teil 2 Probe: Tyana",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -61,7 +61,8 @@
     "KT5 Teil 2 Rechnen: Einzelfälle",
     "RL8 Teil 1 Probe: Rudgar",
     "RL8 Teil 6 Heilung stabilisiert",
-    "RL8 Teil 7 Bonus für einen Wurf"
+    "RL8 Teil 7 Bonus für einen Wurf",
+    "RL8 Teil 2 Probe: Tyana"
   ],
   "kommend": [
     "RL8 Teil 3 Probe: Aelarion",
