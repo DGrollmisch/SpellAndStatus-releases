@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T00:19:50Z",
+  "stand": "2026-12-27T00:48:24Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "NP2 Teil 1 Klassen der Runde komplett",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -28,10 +28,14 @@
     "PL1 Plan aufräumen",
     "DE3 Teil 1 Deutsch: Merkmale (PRD)",
     "DE3 Teil 2 Deutsch: Kriegspriester",
-    "DE3 Teil 3 Deutsch: Merkmale (Bücher)"
+    "DE3 Teil 3 Deutsch: Merkmale (Bücher)",
+    "NP2 Teil 1 Schurke 1 bis 20"
   ],
   "kommend": [
-    "NP2 Teil 2 Klassen der Runde komplett",
+    "NP2 Teil 2 Fertigkeitsspezialisierung",
+    "NP2 Teil 3 Schurkentricks",
+    "NP2 Teil 4 Kämpfer, Inquisitor",
+    "NP2 Teil 5 Klassen der Runde komplett",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
     "KT5 Rechenprüfung",
     "RL8 Probe-Spielabend",
@@ -130,6 +134,8 @@
     "NP2-1",
     "NP2-2",
     "NP2-3",
+    "NP2-4",
+    "NP2-5",
     "NP3",
     "NP4",
     "NP5",

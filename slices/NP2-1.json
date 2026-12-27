@@ -1,8 +1,18 @@
 {
-  "titel": "Klassen der Runde komplett: Schurke, Kämpfer, Inquisitor",
+  "titel": "Schurke der Alternativregeln, Stufe 1 bis 20",
   "geplant": [
-    "Fehlendes wird gebaut und im selben Durchgang geprüft, von Stufe 1 bis 20, mit allen wählbaren Kräften."
+    "Alle Merkmale der Stufen 1 bis 20 und die Tricks aus dem Buch der Alternativregeln werden gelesen, gebaut und geprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle Merkmale des Schurken der Alternativregeln von Stufe 1 bis 20 und die Tricks aus demselben Buch sind gelesen, zusammen 41 Einträge. 39 sind fertig gebaut.",
+    "Blutende Wunde, Bannschlag, Niedere Magie und Höhere Magie wirkten in dieser Fassung bisher nicht und tun es jetzt.",
+    "Viele weitere Tricks stehen jetzt am passenden Wurf, haben einen Schalter oder einen Tagesvorrat.",
+    "Die Rüstungsmeisterschaft des Kämpfers zählt von selbst, sobald er Rüstung oder Schild trägt.",
+    "Im Browser am Handyformat gespielt, dazu 12 neue Tests."
+  ],
+  "rueckschluesse": [
+    "Das Paket war zu groß und hat jetzt fünf Teile. Als Nächstes kommen die Vorteile der Fertigkeitsspezialisierung.",
+    "Gleichnamige Tricks haben in den Alternativregeln oft andere Zahlen und müssen einzeln geprüft werden.",
+    "Die Tricks aus den übrigen Büchern, der Kämpfer und der Inquisitor folgen in den Teilen 3 und 4."
+  ]
 }
