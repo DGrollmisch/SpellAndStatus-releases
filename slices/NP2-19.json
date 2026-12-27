@@ -3,6 +3,15 @@
   "geplant": [
     "Die Kräfte der Elementarmagieschulen mit Tagesvorrat werden am Tisch benutzbar."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle 23 Kräfte sagen am Vorrat, was sie auf der eigenen Stufe tun, auf Deutsch und Englisch.",
+    "Schaden wird mit einem Tipp gewürfelt, der Einsatz ist damit bezahlt.",
+    "Splitterspeer, Eisfesseln und Schlammgeschoss sind Angriffe mit eigenen Zahlen.",
+    "Wirkungen lassen sich auf Gegner, Verbündete oder sich selbst legen und ändern dort die Werte.",
+    "Telekinetischer Schutz und Rauchgestalt zeigen ihre Schadensreduzierung am Bogen."
+  ],
+  "rueckschluesse": [
+    "Blutung und Kälteschaden je Runde stehen beim Gegner als Zeile, abziehen muss man sie selbst.",
+    "Damit sind alle Schulen des Magiers gebaut. Als Nächstes kommt die Rechenprüfung für den Magier."
+  ]
 }
