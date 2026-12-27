@@ -4,6 +4,15 @@
     "Alle weiteren Tricks, die der Schurke der Alternativregeln wählen kann, werden gelesen, gebaut und geprüft.",
     "Der Wähler bietet nur an, was das Regelwerk für diese Klasse erlaubt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "45 Schurkentricks aus dem Grundregelwerk, den Expertenregeln und den Ausbauregeln II sind gelesen und wirken jetzt an der passenden Stelle.",
+    "Hinterlistig rechnet den Höchstschaden, Klettern und Schwimmen bekommen einen zweiten Würfel, Entwaffnen geht mit Fingerfertigkeit.",
+    "Meisterliches Verstecken fragt nach dem Gelände, Ninjatrick öffnet einen eigenen Wähler.",
+    "Der Wähler bietet jeden Trick an, den das Regelwerk für diese Klasse nennt. Überlebenskünstler hatte gefehlt.",
+    "Am Handyformat gespielt, dazu 15 neue Tests."
+  ],
+  "rueckschluesse": [
+    "Das Paket war zu groß. Die 95 Tricks der kleineren Bücher bekommen ein eigenes Paket, es kommt als Nächstes.",
+    "Das Spielen im Browser hat einen Fehler gezeigt, den die Tests nicht sahen: Entwaffnen läuft über den allgemeinen Wert."
+  ]
 }
