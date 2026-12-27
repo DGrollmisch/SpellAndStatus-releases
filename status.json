@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27T21:48:03Z",
+  "stand": "2026-12-27T21:48:35Z",
   "rechner": "Rechner 1",
   "zustand": "pausiert",
   "eingriff": "",
@@ -77,10 +77,10 @@
     "LG3 Teil 5 Legende: Reichweite, Dauer",
     "LG3 Teil 6 Legende: beim Wirken",
     "LG3 Teil 7 Legende: Reste der Zauber",
-    "LG3 Teil 3 Legende: Talente"
+    "LG3 Teil 3 Legende: Talente",
+    "LG3 Teil 8 Legende: Rückstoß"
   ],
   "kommend": [
-    "LG3 Teil 8 ✅ Temporäre TP enden mit dem…",
     "LG3 Teil 9 Legende: Zauber, verbessert",
     "HR1 Hausregeln an jeder Kraft",
     "RL9 Release 2.3.0",
