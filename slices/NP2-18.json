@@ -3,6 +3,14 @@
   "geplant": [
     "Die Arkanen Entdeckungen und der Arkane Bund werden nachgeprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle 27 Arkanen Entdeckungen des Magiers wurden am vollen Regeltext geprüft. 15 davon sagten in der App bisher gar nichts, jetzt meldet sich jede dort, wo sie zählt.",
+    "Zwei erhöhen Zauberstufe und Schwierigkeitsgrad passender Zauber, eine bietet nach einem Schadenszauber temporäre Trefferpunkte mit einem Tipp an.",
+    "Beim Herbeizaubern lassen sich zwei gegensätzliche Kreaturen holen, und beim Vorbereiten passt einmal am Tag ein Domänenzauber oder ein mentaler Zauber in einen höheren Platz.",
+    "Beim Arkanen Bund steht mit der passenden Entdeckung auch der Ionenstein zur Wahl. Die Entdeckungen sind am Handyformat auf Deutsch gespielt, ein Teil auch auf Englisch."
+  ],
+  "rueckschluesse": [
+    "Der gebundene Gegenstand zählt bisher nur seinen Einsatz. Er soll am Zauberblatt eine eigene Art zu wirken werden.",
+    "In der Werkstatt ändern zwei Entdeckungen noch keine Zahl. Beides zusammen ist ein neues kleines Paket."
+  ]
 }
