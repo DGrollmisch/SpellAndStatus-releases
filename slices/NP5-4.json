@@ -4,6 +4,17 @@
     "Aelarions Zauber ab dem 2. Grad werden nach dem vollen Text geprüft.",
     "Dazu kommen Reste rund ums Zaubern, etwa die Runden nach der Konzentration."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "44 Zauber sind nach dem vollen Text geprüft, 43 davon sind fertig.",
+    "Spiegelbilder würfelt man in der App und zählt sie mit einem Tipp herunter.",
+    "Energien widerstehen fragt nach der Energieart, die Resistenz zählt dann beim Schaden.",
+    "Glitzerstaub, Windstoß und Schweben ändern jetzt die Zahlen am Bogen.",
+    "Endet die Konzentration auf einen Zauber, laufen die restlichen Runden mit einem Tipp los.",
+    "Klopfen und Fluch brechen haben ihren Wurf direkt am Zauberblatt."
+  ],
+  "rueckschluesse": [
+    "Das Energieschwert bleibt offen: Zauber, die eine Waffe in die Hand geben, brauchen noch eine eigene Angriffszeile.",
+    "Ob gute Manövrierfähigkeit auch bei Flugzaubern den Wurf verbessert, ist umstritten. Die App rechnet +4.",
+    "Damit sind alle Zauber der Runde einmal geprüft. Als Nächstes werden die vier Figuren Stufe für Stufe nachgerechnet."
+  ]
 }
