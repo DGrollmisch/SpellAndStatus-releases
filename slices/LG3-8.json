@@ -5,6 +5,14 @@
     "Zurückgelenkte Angriffe und aufgehobene kritische Treffer werden am Trefferblatt gewürfelt.",
     "Die Eigenschaft, die ein legendärer Zauber einer Waffe oder Rüstung gibt, wählt man beim Wirken."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Temporäre Trefferpunkte aus einem Zauber verschwinden, sobald der Zauber endet, egal ob durch Zeit, Schlaf oder von Hand.",
+    "Entropieschild, Magierrüstung, Steinhaut und Schutz vor Pfeilen fragen am Treffer nach ihrem Wurf: beim Spieler am Zauber, beim Spielleiter am Angriff der Kreatur.",
+    "Mächtige Magische Waffe und Magisches Schutzgewand fragen in der legendären Fassung nach der Eigenschaft, und die App rechnet sie.",
+    "Bollwerk an der getragenen Rüstung zählt beim Kritischen Treffer genauso."
+  ],
+  "rueckschluesse": [
+    "Die verbesserten Fassungen der Zauber, die mehr Legendenkraft kosten, sind der letzte Teil der Legende. Das ist Teil 9, danach kommen die Hausregeln.",
+    "Die Eigenschaft der Waffe des Glaubens wählt man noch im Text, sie kommt mit Teil 9."
+  ]
 }
