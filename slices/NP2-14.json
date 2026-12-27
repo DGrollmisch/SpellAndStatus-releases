@@ -1,8 +1,18 @@
 {
-  "titel": "Magier 1 bis 20",
+  "titel": "Magier: die neun Schulen",
   "geplant": [
-    "Merkmale, Schulen und Arkane Entdeckungen des Magiers werden gebaut und geprüft."
+    "Merkmale und Schulen des Magiers werden gebaut und geprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle Kräfte der neun Magierschulen sagen jetzt, was sie auf der eigenen Stufe tun, und lassen sich auflegen.",
+    "Drei Kräfte fehlten ganz und sind da: Energieabsorption, Dimensionsschritt und Lebenssicht.",
+    "Energieabsorption zieht Energieschaden mit einem Tipp ab.",
+    "Form verändern rechnet zwölf Gestalten, Energiegeschoss und Elementarwand würfeln.",
+    "Beim Energiegeschoss stand der deutsche Text einer anderen Klasse, das ist behoben.",
+    "Alle Vorräte sind auf Stufe 1 bis 20 geprüft und am Handyformat gespielt."
+  ],
+  "rueckschluesse": [
+    "Der Magier war für ein Fenster zu groß: Unterschulen, Elementarschulen und Entdeckungen sind eigene Teile.",
+    "Die Gestalten lassen sich später auch für die Verwandlungszauber nutzen."
+  ]
 }
