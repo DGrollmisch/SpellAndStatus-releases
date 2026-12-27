@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T07:23:23Z",
+  "stand": "2026-12-27T07:24:54Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "NP2 Teil 14 Magier 1 bis 20",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -46,7 +46,6 @@
     "NP2 Teil 13 Kriegspriester 1 bis 20"
   ],
   "kommend": [
-    "NP2 Teil 14 Magier 1 bis 20",
     "NP2 Teil 15 Verkünder 1 bis 10",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
     "KT5 Rechenprüfung",
