@@ -1,8 +1,15 @@
 {
-  "titel": "Rechnen: Magier",
+  "titel": "Rechenprüfung: Magier, Tagesvorräte",
   "geplant": [
-    "Zufällige Magier werden ein zweites Mal aus den Regeltexten gerechnet und mit der App verglichen."
+    "Für jede Schule und Unterschule des Magiers wird ein zweites Mal aus dem Regeltext gelesen, welche Kräfte sie gibt, ab welcher Stufe und wie oft am Tag."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle 72 Schulkräfte mit Tagesvorrat wurden über 20 Stufen gegen den gedruckten Satz gehalten.",
+    "Drei Kräfte zählten bei niedriger Intelligenz eine Anwendung zu wenig: Eisenhaut, Schwäche enthüllen und Rauchsicht. Das ist behoben.",
+    "Alles andere stimmt: Stufen, Anwendungen, Schwierigkeitsgrade und welche Kraft eine Unterschule ersetzt."
+  ],
+  "rueckschluesse": [
+    "Der Regeltext unterscheidet Bonus und Modifikator, ein Bonus wird nie negativ. Bei den anderen Klassen wird das noch geprüft.",
+    "Die Zahlen am Bogen des Magiers sind ein eigener Teil und kommen als Nächstes."
+  ]
 }
