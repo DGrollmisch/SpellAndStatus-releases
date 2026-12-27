@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T03:53:06Z",
+  "stand": "2026-12-27T03:53:58Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "NP2 Teil 9 Inquisitor: Inquisitionen",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -39,7 +39,6 @@
     "NP2 Teil 8 Inquisitor 1 bis 20"
   ],
   "kommend": [
-    "NP2 Teil 9 Inquisitor: Inquisitionen",
     "NP2 Teil 10 Inquisitor: Domänen",
     "NP2 Teil 5 Klassen der Runde komplett",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
