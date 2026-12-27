@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T20:02:16Z",
+  "stand": "2026-12-27T20:02:52Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "LG3 Teil 6 Legende: beim Wirken",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -77,7 +77,6 @@
     "LG3 Teil 5 Legende: Reichweite, Dauer"
   ],
   "kommend": [
-    "LG3 Teil 6 Legende: beim Wirken",
     "LG3 Teil 3 Legende: Talente",
     "HR1 Hausregeln an jeder Kraft",
     "RL9 Release 2.3.0",
