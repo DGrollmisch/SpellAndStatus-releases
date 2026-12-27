@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T07:45:56Z",
+  "stand": "2026-12-27T08:06:35Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "NP2 Teil 16 Magier: Unterschulen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -44,7 +44,8 @@
     "KT4 Teil 3 Rechnen: Inquisitor",
     "NP2 Teil 5 Kriegspriester: Segnungen",
     "NP2 Teil 13 Kriegspriester 1 bis 20",
-    "NP2 Teil 14 Magier: neun Schulen"
+    "NP2 Teil 14 Magier: neun Schulen",
+    "NP2 Teil 16 Magier: Unterschulen"
   ],
   "kommend": [
     "NP2 Teil 17 Magier: Elementarschulen",

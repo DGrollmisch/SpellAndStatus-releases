@@ -3,6 +3,16 @@
   "geplant": [
     "Die Kräfte der 22 Unterschulen werden am Tisch benutzbar."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle Kräfte der 22 Unterschulen des Magiers sagen jetzt, was sie auf der eigenen Stufe tun, und lassen sich auflegen.",
+    "Kampfgestalt gibt Klaue, Biss oder Durchbohren als echte Angriffe für 1 Runde, ab Stufe 11 zwei je Einsatz.",
+    "Vielseitige Hervorrufung und Im Einklang mit der Prophezeiung wählt man direkt am Zauber, der Einsatz zählt mit.",
+    "Essenz teilen bucht den Schaden bei dir und die temporären Trefferpunkte beim Verbündeten.",
+    "Behoben: Winddiener stand als Angriff bei der falschen Unterschule.",
+    "Handwerker des Arcanamiriums bekommen ihr Bonustalent auf Stufe 3."
+  ],
+  "rueckschluesse": [
+    "Der Zauberstufenwurf gegen andere Zauberkundige fehlt noch als Knopf und steht im Reste-Register.",
+    "Zahlen vom Tisch, etwa gewürfelte Punkte, lassen sich jetzt bei jeder solchen Kraft eintragen."
+  ]
 }
