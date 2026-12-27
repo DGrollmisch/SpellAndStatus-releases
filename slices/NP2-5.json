@@ -1,8 +1,18 @@
 {
-  "titel": "Klassen der Runde komplett: Kriegspriester, Magier, Verkünder",
+  "titel": "Kriegspriester: Segnungen",
   "geplant": [
-    "Fehlendes wird gebaut und im selben Durchgang geprüft, von Stufe 1 bis 20, mit allen wählbaren Kräften."
+    "Alle Segnungskräfte des Kriegspriesters werden am Text geprüft und benutzbar gemacht."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle Segnungskräfte sagen jetzt am Knopf, was sie auf der eigenen Stufe tun und gegen welchen SG.",
+    "Die Wirkung legt man mit einem Knopf auf sich, Verbündete oder Gegner. Sie läuft dort von selbst ab.",
+    "Die Kampfgefährten lassen sich herbeirufen, gleich im richtigen Zaubergrad.",
+    "Demoralisierender Ruhm und Tsunamiwelle ändern jetzt ihre Zahl. Schnelle Heilung bietet die Trefferpunkte jede Runde an.",
+    "Eine Kraft bleibt teilweise offen: Magie übertragen bewegt die Eigenschaft nicht wirklich an die andere Waffe.",
+    "Am Handyformat gespielt, auf Deutsch und Englisch, dazu neue Tests."
+  ],
+  "rueckschluesse": [
+    "Das Paket mit drei Klassen war zu groß und ist in vier Teile geschnitten.",
+    "Als Nächstes kommen die Stufenmerkmale des Kriegspriesters mit einer zweiten Rechnung, dann Magier und Verkünder."
+  ]
 }

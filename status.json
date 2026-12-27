@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T06:33:16Z",
+  "stand": "2026-12-27T06:56:43Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "NP2 Teil 5 Klassen der Runde komplett",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -41,9 +41,13 @@
     "NP2 Teil 10 Inquisitor: Domänenangriffe",
     "NP2 Teil 11 Inquisitor: Domänen, Werte",
     "NP2 Teil 12 Inquisitor: Domänen, Rest",
-    "KT4 Teil 3 Rechnen: Inquisitor"
+    "KT4 Teil 3 Rechnen: Inquisitor",
+    "NP2 Teil 5 Kriegspriester: Segnungen"
   ],
   "kommend": [
+    "NP2 Teil 13 Kriegspriester 1 bis 20",
+    "NP2 Teil 14 Magier 1 bis 20",
+    "NP2 Teil 15 Verkünder 1 bis 10",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
     "KT5 Rechenprüfung",
     "RL8 Probe-Spielabend",
@@ -145,6 +149,9 @@
     "NP2-10",
     "NP2-11",
     "NP2-12",
+    "NP2-13",
+    "NP2-14",
+    "NP2-15",
     "NP2-2",
     "NP2-3",
     "NP2-4",
