@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27T06:01:44Z",
+  "stand": "2026-12-27T06:02:05Z",
   "rechner": "Rechner 1",
   "zustand": "pausiert",
   "eingriff": "",
@@ -43,7 +43,7 @@
     "NP2 Teil 12 Inquisitor: Domänen, Rest"
   ],
   "kommend": [
-    "KT4 Teil 3 Rechenprüfung (fällig nach f…",
+    "KT4 Teil 3 Rechnen: Inquisitor",
     "NP2 Teil 5 Klassen der Runde komplett",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
     "KT5 Rechenprüfung",
@@ -118,6 +118,7 @@
     "KL4",
     "KT4",
     "KT4-2",
+    "KT4-3",
     "KT5",
     "KT6",
     "KT7",
