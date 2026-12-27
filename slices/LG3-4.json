@@ -1,10 +1,17 @@
 {
-  "titel": "Legende: Zustände und Reichweite legendärer Zauber",
+  "titel": "Legende: Zustände und Wände legendärer Zauber",
   "geplant": [
     "Zustände und Attributsschaden der legendären Fassung landen beim Treffer auf dem Ziel.",
-    "Feuerwand, Klingenbarriere und ähnliche Zauber würfeln am Brett mit den legendären Würfeln.",
-    "Reichweite, Fläche und Ziele stimmen am Zauberblatt."
+    "Feuerwand, Klingenbarriere und ähnliche Zauber würfeln am Brett mit den legendären Würfeln."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Wer einen legendären Blitz abbekommt, ist jetzt auch in der App wankend; so ist es bei 23 Zaubern.",
+    "Auflösung, Finger des Todes, Polarstrahl und Entkräftung buchen ihren Attributsschaden oder ihre negativen Stufen mit den legendären Würfeln.",
+    "Legendäre Wände und andere stehende Zauber haben am Kampfbrett ihre eigenen Zahlen.",
+    "Drei Zauber setzen auch in der normalen Fassung einen Zustand, der bisher fehlte."
+  ],
+  "rueckschluesse": [
+    "Reichweite, Dauer und das Wilde Arkanum kommen in einen eigenen Teil 5.",
+    "Nach fünf Slices folgt zuerst eine Rechenprüfung der legendären Zauber."
+  ]
 }

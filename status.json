@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T18:21:06Z",
+  "stand": "2026-12-27T18:43:15Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "LG3 Teil 4 Legende: Zauberzustände",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -70,9 +70,12 @@
     "RL8 Teil 8 Probe: Update",
     "NT1 Notiz am Tisch",
     "LG3 Teil 1 Legende: Zauberschaden",
-    "LG3 Teil 2 Legende: Zauberwirkungen"
+    "LG3 Teil 2 Legende: Zauberwirkungen",
+    "LG3 Teil 4 Legende: Zauberzustände"
   ],
   "kommend": [
+    "KT5 Teil 4 Rechenprüfung: Legende",
+    "LG3 Teil 5 Legende: Reichweite, Dauer",
     "LG3 Teil 3 Legende: Talente",
     "HR1 Hausregeln an jeder Kraft",
     "RL9 Release 2.3.0",
@@ -164,6 +167,7 @@
     "KT5-1",
     "KT5-2",
     "KT5-3",
+    "KT5-4",
     "KT6",
     "KT7",
     "KT8",
@@ -180,6 +184,7 @@
     "LG3-2",
     "LG3-3",
     "LG3-4",
+    "LG3-5",
     "LG4",
     "MO6-2",
     "NP1",
