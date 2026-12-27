@@ -4,6 +4,14 @@
     "Arisaya steigt in der App auf und spielt Kämpfe gegen Dämonen auf Stufe 6, 10 und 16.",
     "Je Zug werden die Tipps gezählt, Funde werden behoben und bekommen einen Test."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Arisaya ist in der App von Stufe 6 auf 10 und 16 aufgestiegen und hat mit Bogen, Rapier und Dolch gegen Dämonen gekämpft. Die Zahlen stimmten auf jeder Stufe mit der Rechnung von Hand, bis auf die Tartsche.",
+    "Tartsche: Greift der Schildarm mit an, kostet das jetzt 1 auf Angriffe. Der Schildbonus lässt sich am Wurf bis zum nächsten Zug abschalten.",
+    "Verbesserte Schurkentricks zählen anstelle eines Tricks. Vorher bot die App auf Stufe 10 eine Wahl zu viel an, und später fehlten sie in der Liste. Auch Attentäter, Ninja, Hexe und Arkanist sind berichtigt.",
+    "Bringt ein Schurkentrick den Waffenfokus, lässt er sich auch für eine zweite Waffe eintragen."
+  ],
+  "rueckschluesse": [
+    "Ein voller Zug mit sechs Angriffen braucht auf Stufe 16 rund 12 Tipps, so viele wie bei Tyana.",
+    "Alle vier Figuren der Runde sind jetzt auf drei Stufen durchgespielt. Als Nächstes kommen die gesammelten Reste und die Probe, ob ein Update alte Figuren heil lässt."
+  ]
 }

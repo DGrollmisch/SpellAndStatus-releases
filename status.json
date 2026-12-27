@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T15:39:58Z",
+  "stand": "2026-12-27T16:10:48Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "RL8 Teil 4 Probe: Arisaya",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -63,7 +63,8 @@
     "RL8 Teil 6 Heilung stabilisiert",
     "RL8 Teil 7 Bonus für einen Wurf",
     "RL8 Teil 2 Probe: Tyana",
-    "RL8 Teil 3 Probe: Aelarion"
+    "RL8 Teil 3 Probe: Aelarion",
+    "RL8 Teil 4 Probe: Arisaya"
   ],
   "kommend": [
     "RL8 Teil 5 Probe: Update",
