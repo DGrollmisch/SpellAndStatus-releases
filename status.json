@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T00:49:58Z",
+  "stand": "2026-12-27T01:07:10Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "NP2 Teil 2 Fertigkeitsspezialisierung",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -29,7 +29,8 @@
     "DE3 Teil 1 Deutsch: Merkmale (PRD)",
     "DE3 Teil 2 Deutsch: Kriegspriester",
     "DE3 Teil 3 Deutsch: Merkmale (Bücher)",
-    "NP2 Teil 1 Schurke 1 bis 20"
+    "NP2 Teil 1 Schurke 1 bis 20",
+    "NP2 Teil 2 Fertigkeitsspezialisierung"
   ],
   "kommend": [
     "NP2 Teil 3 Schurkentricks",

@@ -4,6 +4,15 @@
     "Was jede Fertigkeit mit 5, 10, 15 und 20 Rängen bringt, steht am Wurf und ändert die Zahl, wo es eine Zahl ändert.",
     "Fertig, wenn alle Fertigkeiten gelesen und geprüft sind."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle 26 Fertigkeiten sind gelesen: Was sie mit 5, 10, 15 und 20 Rängen bringen, steht jetzt offen am Wurf, auf Deutsch und Englisch.",
+    "Wo es eine Zahl ändert, rechnet die App mit, zum Beispiel Heimlichkeit beim Schuss aus dem Hinterhalt oder Wahrnehmung gegen Unsichtbare.",
+    "Demoralisieren kann das Ziel weit über dem Schwellenwert in Panik versetzen. Wissen, Beruf und Magischen Gegenstand benutzen haben einen Knopf für den zweiten Wurf.",
+    "Handwerk kommt schneller voran, Beruf bringt mehr Einkommen, und Identifizieren kennt die Spezialisierung des Schurken.",
+    "Am Handyformat gespielt, dazu neue Tests."
+  ],
+  "rueckschluesse": [
+    "Einiges steht noch als Satz statt als Zahl, etwa die Vorteile für Reittier und ausgebildete Tiere. Das ist notiert.",
+    "Als Nächstes kommen die Schurkentricks aus den übrigen Büchern."
+  ]
 }
