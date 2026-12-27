@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T16:30:40Z",
+  "stand": "2026-12-27T16:31:57Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "KT5 Teil 3 Rechenprüfung: Hände",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -68,7 +68,6 @@
     "RL8 Teil 5 Probe: offene Zahlen"
   ],
   "kommend": [
-    "KT5 Teil 3 Rechenprüfung: Hände",
     "RL8 Teil 8 Probe: Update",
     "NT1 Notiz am Tisch",
     "LG3 Legende: Talente und Zauber",
