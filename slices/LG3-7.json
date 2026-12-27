@@ -5,6 +5,13 @@
     "Zauber mit mehreren Einsätzen zählen sie mit.",
     "Die offenen Punkte der legendären Zauber sind erledigt oder begründet."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Am Kampfbrett fragt jeder stehende Zauber, wen er erwischt hat: Ziele antippen, Rettungswurf ankreuzen, Zustände und Schaden an Attributen landen auf ihnen.",
+    "Das gilt für die legendären Fassungen und für rund zwanzig normale Wände, Wolken und Hände.",
+    "Der legendäre Drachenodem bleibt stehen und zählt seine drei Einsätze.",
+    "Wort der Macht: Tod, Tödliches Phantom, Tiefschlaf, Kugelblitz und Sechster Sinn rechnen oder fragen jetzt wie gedruckt."
+  ],
+  "rueckschluesse": [
+    "Temporäre Trefferpunkte, die mit ihrem Zauber enden, zurückgelenkte Angriffe und die gewählte Eigenschaft an Waffe und Rüstung brauchen einen eigenen Durchgang. Das ist Teil 8."
+  ]
 }
