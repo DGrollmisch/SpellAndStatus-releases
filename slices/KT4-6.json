@@ -4,6 +4,14 @@
     "Kräfte, die der Magier auf sich oder andere legt, und seine Zusätze am Zauber werden ein zweites Mal aus den Regeltexten gerechnet.",
     "Dazu wird ein Ablauf aus Sicht der Spieler durchgegangen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "3000 zufällige Magier mit bis zu drei aufgelegten Kräften wurden aus den Regeltexten nachgerechnet, dazu Dauer und Schaden aller Magierzauber unter den Schulkräften.",
+    "Drei Fehler sind behoben. Feuerwand und Schwarm herbeizaubern hielten nach der Konzentration nicht länger, obwohl die Schulkraft das sagt.",
+    "Als Luftelementar fehlten 8 Punkte auf Fliegen, und als Wasserelementar konnte ein Wassermagier unter Stufe 10 nicht schwimmen.",
+    "Feuerwand und Luftelementar sind am Handyformat geprüft, die Wassergestalt nur im Test."
+  ],
+  "rueckschluesse": [
+    "Der Magier ist damit durchgerechnet. Offen sind bei ihm die Arkanen Entdeckungen, sie kommen als Nächstes.",
+    "Wie gut jemand fliegt, kennt die App bei anderen Flugzaubern noch nicht. Das kommt mit der Prüfung der Zauber der Runde."
+  ]
 }
