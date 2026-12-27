@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T00:48:24Z",
+  "stand": "2026-12-27T00:49:58Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "NP2 Teil 2 Fertigkeitsspezialisierung",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -32,7 +32,6 @@
     "NP2 Teil 1 Schurke 1 bis 20"
   ],
   "kommend": [
-    "NP2 Teil 2 Fertigkeitsspezialisierung",
     "NP2 Teil 3 Schurkentricks",
     "NP2 Teil 4 Kämpfer, Inquisitor",
     "NP2 Teil 5 Klassen der Runde komplett",
