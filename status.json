@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T06:02:05Z",
+  "stand": "2026-12-27T06:02:29Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "KT4 Teil 3 Rechnen: Inquisitor",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -43,7 +43,6 @@
     "NP2 Teil 12 Inquisitor: Domänen, Rest"
   ],
   "kommend": [
-    "KT4 Teil 3 Rechnen: Inquisitor",
     "NP2 Teil 5 Klassen der Runde komplett",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
     "KT5 Rechenprüfung",
