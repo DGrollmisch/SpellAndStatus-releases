@@ -3,6 +3,12 @@
   "geplant": [
     "Zielsicherer Schlag und Göttliche Führung gelten laut Regel für einen einzigen Angriffswurf. Im vollen Angriff sollen sie nur einmal zählen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Im vollen Angriff bekommt nur noch der erste Angriff die +20 von Zielsicherer Schlag oder die +1 von Göttliche Führung. Bisher bekamen sie alle Angriffe.",
+    "Der Hinweis nach dem Wurf sagt jetzt, dass bei mehreren Angriffen der erste gemeint ist."
+  ],
+  "rueckschluesse": [
+    "Ein kleines Paket zwischendurch, weil das Budget für den Spielabend mit Tyana nicht mehr reichte. Tyana kommt als Nächstes.",
+    "Göttliche Führung lässt sich im vollen Angriff nicht auf einen späteren Angriff legen."
+  ]
 }
