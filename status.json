@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27T20:54:04Z",
+  "stand": "2026-12-27T20:54:25Z",
   "rechner": "Rechner 1",
   "zustand": "pausiert",
   "eingriff": "",
@@ -80,7 +80,7 @@
   ],
   "kommend": [
     "LG3 Teil 3 Legende: Talente",
-    "LG3 Teil 8 Legende: Rückstoß, Eigenscha…",
+    "LG3 Teil 8 Legende: Rückstoß",
     "HR1 Hausregeln an jeder Kraft",
     "RL9 Release 2.3.0",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
@@ -192,6 +192,7 @@
     "LG3-5",
     "LG3-6",
     "LG3-7",
+    "LG3-8",
     "LG4",
     "MO6-2",
     "NP1",
