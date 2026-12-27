@@ -4,6 +4,15 @@
     "Aelarion steigt in der App auf und spielt Kämpfe gegen Dämonen auf Stufe 6, 10 und 16.",
     "Je Zug werden die Tipps gezählt, Funde werden behoben und bekommen einen Test."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Aelarion ist in der App von Stufe 6 auf 10 und 16 aufgestiegen und hat gegen vier Dämonen gezaubert. Trefferpunkte, Rettungswürfe, Schwierigkeitsgrade, Konzentration und Zauberplätze stimmten auf jeder Stufe mit der Rechnung von Hand.",
+    "Steigt die Intelligenz dauerhaft, bietet der Werdegang jetzt auch die Fertigkeitsränge für die früheren Stufen an. Bisher fehlten sie.",
+    "Spiegelbilder: Trifft ein Angriff, sagt ein Wurf, ob es ein Bild oder die Figur war. Das Bild verschwindet dann von selbst.",
+    "Fluch brechen beendet jetzt den Fluch am Ziel. Polarstrahl bucht seinen Entzug an Geschicklichkeit.",
+    "Dauern werden nicht mehr gerundet: Aus „2 Stunden“ wurde „1 Stunde 40 Minuten“."
+  ],
+  "rueckschluesse": [
+    "Ein voller Zug mit zwei Zaubern braucht auf Stufe 16 rund 16 Tipps, mehr als bei Rudgar und Tyana. Jeder Wurf am Zauber öffnet ein eigenes Blatt. Das steht jetzt auf der Wunschliste.",
+    "Figuren, deren Intelligenz schon früher gestiegen ist, zeigen nun offene Ränge an dieser Stufe. Das ist richtig so."
+  ]
 }
