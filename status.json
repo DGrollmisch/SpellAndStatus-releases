@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T17:59:00Z",
+  "stand": "2026-12-27T18:15:23Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "LG3 Teil 2 Legende: Zauberwirkungen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -69,9 +69,11 @@
     "KT5 Teil 3 Rechenprüfung: Hände",
     "RL8 Teil 8 Probe: Update",
     "NT1 Notiz am Tisch",
-    "LG3 Teil 1 Legende: Zauberschaden"
+    "LG3 Teil 1 Legende: Zauberschaden",
+    "LG3 Teil 2 Legende: Zauberwirkungen"
   ],
   "kommend": [
+    "LG3 Teil 4 Legende: Zustände und Reichw…",
     "LG3 Teil 3 Legende: Talente",
     "HR1 Hausregeln an jeder Kraft",
     "RL9 Release 2.3.0",

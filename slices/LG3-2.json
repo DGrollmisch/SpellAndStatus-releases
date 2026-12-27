@@ -4,6 +4,14 @@
     "Segnen, Magierrüstung, Hast und die übrigen Zauber mit Wirkungsdauer rechnen in der legendären Fassung am Bogen.",
     "Zustände, Dauer und Reichweite der legendären Fassung stimmen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "47 legendäre Zauber rechnen am Bogen mit ihren eigenen Zahlen, zum Beispiel Magierrüstung +6, Heldenmut +4 und Hast mit 15 m mehr Bewegung.",
+    "Das gilt auch auf Verbündeten und Gegnern. In den Listen steht dann „Hast (legendär)“.",
+    "Schadensreduzierung, Spiegelbilder, Schwächestrahl und die Dauer folgen ebenfalls der legendären Fassung.",
+    "Rascher Rückzug, Gefahrensinn, Graben und Gasförmige Gestalt ändern jetzt auch in der normalen Fassung ihre Zahl."
+  ],
+  "rueckschluesse": [
+    "Zustände, Reichweite und der Schaden stehender Zauber brauchen einen eigenen Durchgang. Sie bilden jetzt Teil 4.",
+    "Boni in Höhe der halben Legendenstufe bringen auf Stufe 1 noch nichts, weil abgerundet wird."
+  ]
 }
