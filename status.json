@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T03:32:22Z",
+  "stand": "2026-12-27T03:34:02Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "NP2 Teil 8 Inquisitor",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -38,7 +38,6 @@
     "NP2 Teil 7 Kämpfer: Rüstungstraining"
   ],
   "kommend": [
-    "NP2 Teil 8 Inquisitor",
     "NP2 Teil 5 Klassen der Runde komplett",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
     "KT5 Rechenprüfung",
