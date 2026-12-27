@@ -3,6 +3,15 @@
   "geplant": [
     "Die 39 Inquisitionen und ihre Kräfte werden am heutigen Maßstab geprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle 39 Inquisitionen des Inquisitors sind am vollen Regeltext geprüft.",
+    "Kräfte, die bei einem Treffer wirken, stehen jetzt direkt am Angriffswurf, mit dem Wert für den Rettungswurf.",
+    "Wo die Regel zweimal würfeln erlaubt, gibt es dafür einen Knopf am Wurf. Er zieht die Anwendung gleich ab.",
+    "Gegen das Erwählte Opfer zählt ein laufender Richtspruch jetzt höher.",
+    "Am Handyformat gespielt, dazu neue Tests."
+  ],
+  "rueckschluesse": [
+    "Die Zahlen stimmten schon, es fehlte die Stelle, an der man sie im Spiel braucht. Darauf achten wir bei den Domänen zuerst.",
+    "Das Spielen im Browser fand einen falschen Namen, den die Tests nicht sahen."
+  ]
 }
