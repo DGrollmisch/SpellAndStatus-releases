@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T16:10:48Z",
+  "stand": "2026-12-27T16:12:01Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "RL8 Teil 5 Probe: Update",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -67,7 +67,6 @@
     "RL8 Teil 4 Probe: Arisaya"
   ],
   "kommend": [
-    "RL8 Teil 5 Probe: Update",
     "NT1 Notiz am Tisch",
     "LG3 Legende: Talente und Zauber",
     "HR1 Hausregeln an jeder Kraft",
