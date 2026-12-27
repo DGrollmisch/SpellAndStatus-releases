@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T17:18:56Z",
+  "stand": "2026-12-27T17:35:46Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "NT1 Notiz am Tisch",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -67,7 +67,8 @@
     "RL8 Teil 4 Probe: Arisaya",
     "RL8 Teil 5 Probe: offene Zahlen",
     "KT5 Teil 3 Rechenprüfung: Hände",
-    "RL8 Teil 8 Probe: Update"
+    "RL8 Teil 8 Probe: Update",
+    "NT1 Notiz am Tisch"
   ],
   "kommend": [
     "LG3 Legende: Talente und Zauber",

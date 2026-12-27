@@ -4,6 +4,14 @@
     "Ein Knopf hält beim Spielen fest, wo etwas nicht stimmt oder umständlich ist, samt Stelle und Zahl.",
     "Die Liste lässt sich als Text weitergeben."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Eine Fahne oben in der App hält überall fest, was nicht stimmt, auch über einem offenen Blatt.",
+    "Zur Notiz merkt sich die App Figur, Stelle und die gezeigten Zahlen mit Rechenweg; ein Tipp sagt, um welche Zeile es geht.",
+    "Die Liste steht unter den Einstellungen und lässt sich abhaken, ändern, kopieren oder als Datei speichern."
+  ],
+  "rueckschluesse": [
+    "Die App liest einfach, was auf dem Bildschirm steht. So geht es auch auf jeder neuen Seite.",
+    "Ein Fehler, durch den Notizen ohne Zeilen blieben, zeigte sich erst beim Ausprobieren im Browser.",
+    "Kopieren und Speichern sind am Telefon noch zu prüfen, vor dem Release."
+  ]
 }
