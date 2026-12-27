@@ -4,6 +4,16 @@
     "Offene Einzelfälle der Rechenprüfung: Sterbende und der Zauber Ausbluten, Kampfmanöver unter aufgelegten Kräften, die Waffe eines Verbündeten, zwei gleiche Waffen.",
     "Jeder Fall wird zuerst aus der Quelle gerechnet, dann mit der App verglichen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Legt ein Kriegspriester seinen Hieb auf die Waffe eines Verbündeten, würfelt dessen Waffe jetzt den Zusatzschaden mit. Das gilt auch für Klauen, Biss und den Bonus im Sturmangriff.",
+    "Eine Waffe mit der Eigenschaft Schutz verschiebt auch den Bonus eines Zaubers auf die Rüstungsklasse, und er zählt nicht mehr doppelt.",
+    "Von zwei gleichen Waffen in einer Zeile trägt nur die erste den Zauber.",
+    "Ausbluten beendet den Zustand Stabilisiert. Wer unter 0 Trefferpunkten geheilt wird, gilt als stabilisiert, und wer später wieder fällt, stirbt wieder.",
+    "Kampfmanöver zählen Boni auf alle Angriffe jetzt immer mit. 3000 Magier mit aufgelegten Kräften stimmen mit der zweiten Rechnung überein."
+  ],
+  "rueckschluesse": [
+    "Stabilisiert blieb früher nach einer Heilung stehen und verdeckte beim nächsten Fallen, dass jemand stirbt.",
+    "Boni, die nur für Nahkampfangriffe gelten, müssen für Kampfmanöver noch einzeln nachgelesen werden. Das kommt in die nächste Rechenprüfung.",
+    "Als Nächstes kommt der Probe-Spielabend mit den vier Figuren."
+  ]
 }
