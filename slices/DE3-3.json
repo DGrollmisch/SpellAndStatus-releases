@@ -1,10 +1,19 @@
 {
-  "titel": "Deutsch: Klassenmerkmale aus den Büchern, Schurke, Inquisitor und Magier",
+  "titel": "Deutsch: Klassenmerkmale von Schurke, Inquisitor und Magier",
   "geplant": [
     "Gedruckte Texte aus den deutschen Büchern werden zugeordnet und auf ganze Sätze geprüft.",
     "Was danach für Schurke, Inquisitor und Magier noch englisch ist, wird maschinell übersetzt und so gekennzeichnet.",
     "Fertig, wenn der Wächter für diese Klassen keine englische Zeile mehr meldet."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "312 Merkmale von Schurke, Inquisitor und Magier haben jetzt deutschen Text: 163 aus dem Druck, 149 maschinell übersetzt und so gekennzeichnet.",
+    "53 Merkmale, die noch englisch hießen, haben einen deutschen Namen.",
+    "Merkmale mit englischer Zeile: 1 596 statt 1 909.",
+    "Die gedruckten Texte sind einzeln neben dem englischen Text gelesen, Abweichungen stehen als Hinweis dabei."
+  ],
+  "rueckschluesse": [
+    "Der Text der Bücher ist besser brauchbar als gedacht. Für die übrigen Klassen liegen 296 weitere Texte bereit, die noch gelesen werden müssen.",
+    "Manche Kräfte sind unter einem anderen deutschen Namen gedruckt. Die Suche läuft deshalb auch über den Inhalt.",
+    "Einige Talente und Zauber heißen im Druck anders als in der App, das steht auf der Resteliste."
+  ]
 }

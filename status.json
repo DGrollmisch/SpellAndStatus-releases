@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T23:40:56Z",
+  "stand": "2026-12-27T00:14:10Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "DE3 Teil 3 Deutsch: Merkmale (Bücher)",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -27,7 +27,8 @@
     "LG2 Teil 2 Legende: Hierophant",
     "PL1 Plan aufräumen",
     "DE3 Teil 1 Deutsch: Merkmale (PRD)",
-    "DE3 Teil 2 Deutsch: Kriegspriester"
+    "DE3 Teil 2 Deutsch: Kriegspriester",
+    "DE3 Teil 3 Deutsch: Merkmale (Bücher)"
   ],
   "kommend": [
     "NP2 Teil 1 Klassen der Runde komplett",
