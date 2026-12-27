@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T12:48:02Z",
+  "stand": "2026-12-27T13:04:16Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "KT5 Rechenprüfung",
+  "aktuell": "KT5 Teil 1 Rechnen: vier Figuren",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -59,6 +59,7 @@
     "NP5 Teil 4 Zauber: Aelarion ab Grad 2"
   ],
   "kommend": [
+    "KT5 Teil 2 Rechnen: Einzelfälle",
     "RL8 Probe-Spielabend",
     "NT1 Notiz am Tisch",
     "LG3 Legende: Talente und Zauber",
@@ -149,6 +150,8 @@
     "KT4-5",
     "KT4-6",
     "KT5",
+    "KT5-1",
+    "KT5-2",
     "KT6",
     "KT7",
     "KT8",

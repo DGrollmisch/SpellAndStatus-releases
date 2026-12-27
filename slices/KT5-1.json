@@ -1,0 +1,18 @@
+{
+  "titel": "Rechenprüfung: die vier Figuren auf Stufe 1 bis 20",
+  "geplant": [
+    "Tyana, Aelarion, Rudgar und Arisaya werden auf jeder Stufe von 1 bis 20 ein zweites Mal aus den Regeltexten gerechnet, mit Legendenstufe.",
+    "Abweichungen werden behoben und bekommen einen Test."
+  ],
+  "ergebnis": [
+    "Alle vier Figuren sind auf Stufe 1 bis 20 nachgerechnet, in jeder Aufteilung ihrer Klassen und mit Legendenstufe 0 bis 10. Geprüft sind Trefferpunkte, Rüstungsklasse, Rettungswürfe, Angriffe, Fertigkeiten, Zauberplätze und Vorräte.",
+    "Wer den Kämpfer erst als zweite Klasse hat, wie Arisaya, bekam unter Umständen kein Waffentraining. Jetzt findet die App bei jedem Klassenmerkmal die richtige Klasse.",
+    "Waffenfinessetraining gibt Geschicklichkeit auf den Schaden erst ab der 3. Schurkenstufe, vorher zählte es zu früh.",
+    "Mali aus Zaubern senken ein Attribut nicht mehr unter 1, und das Attributblatt sagt es dazu."
+  ],
+  "rueckschluesse": [
+    "Auf ihrer heutigen Stufe stimmten alle vier Figuren schon.",
+    "Der Fehler mit der zweiten Klasse fiel bisher nicht auf, weil die geprüfte Klasse immer an erster Stelle stand. Das wird jetzt mitgeprüft.",
+    "Einige Einzelfälle bleiben für Teil 2, zum Beispiel Sterbende und die Waffe eines Verbündeten."
+  ]
+}
