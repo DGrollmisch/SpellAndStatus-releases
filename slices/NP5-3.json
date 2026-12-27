@@ -3,6 +3,17 @@
   "geplant": [
     "Aelarions Zaubertricks und Zauber des 1. Grads werden nach dem vollen Text geprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "64 Zauber sind nach dem vollen Text geprüft, 63 davon sind fertig.",
+    "Verschwinden macht jetzt unsichtbar, Springen rechnet seinen Bonus, und Verwurzeln hilft gegen Umwerfen.",
+    "Bei Hauch der Tollpatschigkeit und Schwächestrahl würfelt man den Malus in der App, und er zählt am Ziel.",
+    "Der Schockgriff hat einen Haken für Gegner mit Metall.",
+    "Identifizieren, Magie entdecken, Zupacken und drei weitere Zauber haben ihren Wurf direkt am Zauberblatt.",
+    "Aufblitzen, Fleisch zu Stein und Wahnsinn öffnen jetzt ein Blatt für Rettungswurf und Zustand."
+  ],
+  "rueckschluesse": [
+    "Ausbluten bleibt offen, weil die App keinen Zustand für Sterbende kennt.",
+    "Ein Haken im Register galt auch hier manchmal für etwas, das am Tisch nicht aufging.",
+    "Als Nächstes kommen Aelarions Zauber vom 2. bis zum 8. Grad."
+  ]
 }

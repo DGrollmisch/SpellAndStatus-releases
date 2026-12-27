@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T11:47:12Z",
+  "stand": "2026-12-27T12:13:51Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "NP5 Teil 3 Zauber: Aelarion bis Grad 1",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -54,7 +54,8 @@
     "NP2 Teil 18 Magier: Entdeckungen",
     "NP2 Teil 20 Magier: Fokus und Werkstatt",
     "NP2 Teil 15 Verkünder 1 bis 10",
-    "NP5 Teil 1 Zauber: drei der Figuren"
+    "NP5 Teil 1 Zauber: drei der Figuren",
+    "NP5 Teil 3 Zauber: Aelarion bis Grad 1"
   ],
   "kommend": [
     "NP5 Teil 4 Zauber: Aelarion ab Grad 2",
