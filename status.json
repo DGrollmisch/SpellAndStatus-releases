@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T13:04:16Z",
+  "stand": "2026-12-27T13:07:38Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT5 Teil 1 Rechnen: vier Figuren",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -56,7 +56,8 @@
     "NP2 Teil 15 Verkünder 1 bis 10",
     "NP5 Teil 1 Zauber: drei der Figuren",
     "NP5 Teil 3 Zauber: Aelarion bis Grad 1",
-    "NP5 Teil 4 Zauber: Aelarion ab Grad 2"
+    "NP5 Teil 4 Zauber: Aelarion ab Grad 2",
+    "KT5 Teil 1 Rechnen: vier Figuren"
   ],
   "kommend": [
     "KT5 Teil 2 Rechnen: Einzelfälle",
