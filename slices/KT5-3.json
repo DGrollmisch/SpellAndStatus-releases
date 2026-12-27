@@ -4,6 +4,15 @@
     "Zufällig gewürfelte Figuren mit einem neuen Startwert werden gegen eine zweite Rechnung geprüft, diesmal mit Tartsche, gewählten Händen und verbesserten Tricks.",
     "Dazu wird ein Ablauf aus Sicht der Spieler durchgegangen und die Zahl der Tipps gezählt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Wer zwei Dolche und eine Tartsche trägt, kann jetzt mit beiden Dolchen kämpfen. Vorher rechnete die App nur mit einem.",
+    "Greift jemand nur mit der Waffe in der zweiten Hand an, zählt der Abzug für den Schildarm ebenfalls.",
+    "Tartschenverteidigung behält den Bonus aus Schildfokus.",
+    "3200 zufällige Figuren stimmen danach mit einer zweiten, unabhängigen Rechnung überein, auch mit Göttlicher Führung und verbesserten Schurkentricks."
+  ],
+  "rueckschluesse": [
+    "Die Tartsche braucht an jeder Stelle eine eigene Regel, weil sie die Hand frei lässt.",
+    "Ein voller Angriff mit zwei Waffen braucht rund drei Tipps, dazu einen je Treffer. Ein Hinweis auf den Haken für zwei Waffen fehlt noch.",
+    "Als Nächstes werden offene Punkte nachgespielt und das Update geprobt."
+  ]
 }
