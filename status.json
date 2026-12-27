@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T11:12:21Z",
+  "stand": "2026-12-27T11:46:00Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "NP5 Teil 1 Prüfung: Zauber der Runde",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -53,15 +53,18 @@
     "KT4 Teil 6 Rechnen: Magier, Rest",
     "NP2 Teil 18 Magier: Entdeckungen",
     "NP2 Teil 20 Magier: Fokus und Werkstatt",
-    "NP2 Teil 15 Verkünder 1 bis 10"
+    "NP2 Teil 15 Verkünder 1 bis 10",
+    "NP5 Teil 1 Zauber: drei der Figuren"
   ],
   "kommend": [
+    "NP5 Teil 3 Zauber: Aelarion bis Grad 1",
+    "NP5 Teil 4 Zauber: Aelarion ab Grad 2",
     "KT5 Rechenprüfung",
     "RL8 Probe-Spielabend",
-    "RL9 Release 2.3.0",
     "NT1 Notiz am Tisch",
     "LG3 Legende: Talente und Zauber",
     "HR1 Hausregeln an jeder Kraft",
+    "RL9 Release 2.3.0",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
     "KR1 Monster: allgemeine Kräfte",
     "KR2 Monster: Arten, Schutz, Auren",
@@ -195,6 +198,8 @@
     "NP5",
     "NP5-1",
     "NP5-2",
+    "NP5-3",
+    "NP5-4",
     "NP6",
     "NP7",
     "NP8",

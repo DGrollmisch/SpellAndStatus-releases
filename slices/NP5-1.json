@@ -1,8 +1,19 @@
 {
-  "titel": "Nachprüfung der Zauber: alles, was die vier Figuren können",
+  "titel": "Nachprüfung der Zauber: Tyana, Rudgar und Arisaya",
   "geplant": [
-    "Jeder Zauber der vier Figuren wird nach dem vollen Text geprüft und einmal in der App gewirkt."
+    "Die Zauber der Figuren werden nach dem vollen Text geprüft; Aelarions Zauberbuch bekommt eigene Teile."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Boni, die nur als Satz dastanden, zählen jetzt am Wurf, zum Beispiel Segnen gegen Furcht oder Schutz vor Bösem und die Engelsaspekte gegen böse Kreaturen.",
+    "Göttliche Führung schaltet man am Wurf ein, danach bietet die App an, den Zauber zu beenden.",
+    "Auf geweihtem Boden steigt der SG beim Fokussieren von Energie, und Untote bekommen ihren Malus.",
+    "Stabilisieren setzt den Zustand, Aussieben hat einen eigenen Wurf, und die Waffe des Glaubens trifft kritisch wie die Waffe der Gottheit.",
+    "Boni auf Waffenschaden gelten jetzt auch für Klauen und Bisse.",
+    "60 harmlose Zauber brauchen beim Wirken einen Tipp weniger. Das meiste ist am Handyformat geprüft, der Rest im Test."
+  ],
+  "rueckschluesse": [
+    "Alte Haken im Register hießen oft nur, dass ein Satz dastand. Gemessen wird deshalb jetzt am Bogen.",
+    "Aelarion hat rund hundert weitere Zauber. Sie kommen in zwei eigenen Teilen.",
+    "Von den legendären Texten sind 214 mit dem Buch verglichen, einer war vertauscht. 14 stehen in anderen Bänden und sind noch offen. Rechnen werden sie erst im Paket für die Legende."
+  ]
 }
