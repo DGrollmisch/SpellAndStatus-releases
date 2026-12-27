@@ -3,6 +3,16 @@
   "geplant": [
     "Domänenkräfte für Verbündete, Auren und alles Übrige."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle übrigen Domänenkräfte sind drin, 83 Einträge. Von 140 sind jetzt 136 ganz fertig, bei vier fehlt noch ein Teil.",
+    "Unter jeder Kraft steht, was sie auf dieser Stufe tut und gegen welchen SG.",
+    "Berührungen und Auren legt man mit einem Knopf auf sich, Verbündete oder Gegner. Sie laufen dort von selbst ab.",
+    "Wer die Wirkung auf dem eigenen Gerät braucht, findet die meisten auch in der Buffliste.",
+    "Dabei behoben: Eine Immunität gegen Feuer, Kälte, Säure oder Elektrizität aus einer Domäne zählte am Treffer nicht.",
+    "Am Handyformat gespielt, auf Deutsch und Englisch, dazu neue Tests."
+  ],
+  "rueckschluesse": [
+    "Der Knopf zum Auflegen lässt sich später auch für andere Klassen benutzen.",
+    "Als Nächstes ist eine Rechenprüfung fällig, danach Kriegspriester, Magier und Verkünder."
+  ]
 }
