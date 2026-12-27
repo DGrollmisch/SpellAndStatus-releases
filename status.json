@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T13:08:54Z",
+  "stand": "2026-12-27T13:09:10Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "KT5",
+  "aktuell": "KT5 Teil 2 Rechnen: Einzelfälle",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -60,7 +60,6 @@
     "KT5 Teil 1 Rechnen: vier Figuren"
   ],
   "kommend": [
-    "KT5 Teil 2 Rechnen: Einzelfälle",
     "RL8 Probe-Spielabend",
     "NT1 Notiz am Tisch",
     "LG3 Legende: Talente und Zauber",
