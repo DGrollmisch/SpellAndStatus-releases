@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T13:53:05Z",
+  "stand": "2026-12-27T14:04:30Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "Heilung stabilisiert überall",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -59,7 +59,8 @@
     "NP5 Teil 4 Zauber: Aelarion ab Grad 2",
     "KT5 Teil 1 Rechnen: vier Figuren",
     "KT5 Teil 2 Rechnen: Einzelfälle",
-    "RL8 Teil 1 Probe: Rudgar"
+    "RL8 Teil 1 Probe: Rudgar",
+    "RL8 Teil 6 Heilung stabilisiert"
   ],
   "kommend": [
     "RL8 Teil 2 Probe: Tyana",
@@ -219,6 +220,7 @@
     "RL8-3",
     "RL8-4",
     "RL8-5",
+    "RL8-6",
     "RL9",
     "RS9",
     "SL7b",
