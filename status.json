@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27T18:15:23Z",
+  "stand": "2026-12-27T18:15:47Z",
   "rechner": "Rechner 1",
   "zustand": "pausiert",
   "eingriff": "",
@@ -73,7 +73,7 @@
     "LG3 Teil 2 Legende: Zauberwirkungen"
   ],
   "kommend": [
-    "LG3 Teil 4 Legende: Zustände und Reichw…",
+    "LG3 Teil 4 Legende: Zauberzustände",
     "LG3 Teil 3 Legende: Talente",
     "HR1 Hausregeln an jeder Kraft",
     "RL9 Release 2.3.0",
@@ -180,6 +180,7 @@
     "LG3-1",
     "LG3-2",
     "LG3-3",
+    "LG3-4",
     "LG4",
     "MO6-2",
     "NP1",
