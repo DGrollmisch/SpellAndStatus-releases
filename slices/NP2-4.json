@@ -1,9 +1,18 @@
 {
-  "titel": "Kämpfer und Inquisitor komplett",
+  "titel": "Kämpfer: Waffentraining",
   "geplant": [
-    "Die Merkmale beider Klassen werden von Stufe 1 bis 20 am heutigen Maßstab geprüft.",
-    "Inquisitionen und Unterdomänen werden gelesen und gebaut, wo etwas fehlt."
+    "Die Merkmale des Kämpfers werden von Stufe 1 bis 20 am heutigen Maßstab geprüft.",
+    "Das Fortgeschrittene Waffentraining fehlt noch und wird aufgenommen und gebaut."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Der Kämpfer kann ab Stufe 9 statt einer weiteren Waffengruppe eine von 23 besonderen Optionen wählen.",
+    "19 davon wirken ganz, bei vier bleibt ein Rest von Hand.",
+    "Sie rechnen an Angriff, Schaden, Rüstungsklasse, Rettungswürfen und Fertigkeiten, solange die passende Waffe geführt wird.",
+    "Rüstungstraining zeigt jetzt verständliche Namen statt Kürzel.",
+    "Am Handyformat gespielt, dazu 24 neue Tests."
+  ],
+  "rueckschluesse": [
+    "Das Paket war zu groß: Rüstungstraining und Inquisitor sind jetzt eigene Teile.",
+    "Nach fünf Paketen ist eine Rechenprüfung fällig, sie kommt als Nächstes."
+  ]
 }
