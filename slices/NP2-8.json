@@ -1,9 +1,17 @@
 {
-  "titel": "Inquisitor komplett",
+  "titel": "Inquisitor: Stufe 1 bis 20",
   "geplant": [
-    "Die Merkmale des Inquisitors werden von Stufe 1 bis 20 am heutigen Maßstab geprüft.",
-    "Inquisitionen und Unterdomänen werden gelesen und gebaut, wo etwas fehlt."
+    "Die Merkmale des Inquisitors werden von Stufe 1 bis 20 am heutigen Maßstab geprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle Merkmale des Inquisitors von Stufe 1 bis 20 sind am vollen Regeltext geprüft.",
+    "Richtsprüche rechnen jetzt den doppelten Bonus ab Stufe 10 aus, gegen Bestätigungswürfe und gegen Flüche, Krankheiten und Gifte.",
+    "Wer betäubt ist oder flieht, verliert die Boni so lange. Der Richtspruch läuft weiter und kostet nichts neu.",
+    "Henker hebt jetzt auch Schadensreduzierung, Resistenz und Schnelle Heilung an.",
+    "Am Handyformat gespielt, dazu neue Tests mit 300 zufälligen Inquisitoren."
+  ],
+  "rueckschluesse": [
+    "Das Paket war zu groß. Inquisitionen und Domänen sind jetzt eigene Teile, die Inquisitionen kommen als Nächstes.",
+    "Die zweite Rechnung und das Spielen im Browser fanden je einen Fehler, den die übrigen Tests nicht sahen."
+  ]
 }
