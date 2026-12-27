@@ -1,9 +1,18 @@
 {
-  "titel": "Probe-Spielabend: Rest und Update",
+  "titel": "Probe-Spielabend: offene Zahlen",
   "geplant": [
-    "Offene Punkte aus den Prüfungen werden im Browser nachgeholt, auch auf Englisch.",
-    "Danach wird das Update von der alten Version noch einmal geprobt."
+    "Offene Punkte aus den vier Probeabenden, die eine Zahl ändern, werden behoben.",
+    "Nachspielen, englische Ansicht und die Probe des Updates folgen in einem eigenen Teil."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die Tartsche bleibt am Unterarm, auch wenn beide Hände Waffen führen. Vorher fehlte dann ihr Schildbonus. Beim Zaubern mit Gesten lässt er sich bis zum nächsten Zug abschalten.",
+    "Hat ein Gegner Spiegelbilder, fragt das Wurfblatt nach dem Angriff, ob ein Bild getroffen wurde, und zählt es ab.",
+    "Bei Göttlicher Führung wählt man vor dem Wurf, welcher Angriff den Bonus bekommt.",
+    "Strahlen von Kreaturen kennen jetzt ihre Energieart, die Resistenz einer Figur zieht also etwas ab.",
+    "Schnelle zauberähnliche Fähigkeiten provozieren nicht mehr, und die Nachtruhe stabilisiert auch sterbende Begleiter."
+  ],
+  "rueckschluesse": [
+    "Der Fehler bei den Strahlen stand auf keiner Liste und fiel erst beim Lesen des Codes auf.",
+    "Das Paket war zu groß für ein Fenster. Nachspielen und Update-Probe sind jetzt ein eigener Teil, davor kommt eine Rechenprüfung."
+  ]
 }

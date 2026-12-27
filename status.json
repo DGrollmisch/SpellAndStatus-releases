@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T16:12:01Z",
+  "stand": "2026-12-27T16:30:40Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "RL8 Teil 5 Probe: Update",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -64,9 +64,12 @@
     "RL8 Teil 7 Bonus für einen Wurf",
     "RL8 Teil 2 Probe: Tyana",
     "RL8 Teil 3 Probe: Aelarion",
-    "RL8 Teil 4 Probe: Arisaya"
+    "RL8 Teil 4 Probe: Arisaya",
+    "RL8 Teil 5 Probe: offene Zahlen"
   ],
   "kommend": [
+    "KT5 Teil 3 Rechenprüfung: Hände",
+    "RL8 Teil 8 Probe: Update",
     "NT1 Notiz am Tisch",
     "LG3 Legende: Talente und Zauber",
     "HR1 Hausregeln an jeder Kraft",
@@ -158,6 +161,7 @@
     "KT5",
     "KT5-1",
     "KT5-2",
+    "KT5-3",
     "KT6",
     "KT7",
     "KT8",
@@ -222,6 +226,7 @@
     "RL8-5",
     "RL8-6",
     "RL8-7",
+    "RL8-8",
     "RL9",
     "RS9",
     "SL7b",
