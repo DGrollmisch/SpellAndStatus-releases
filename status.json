@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T17:57:11Z",
+  "stand": "2026-12-27T17:57:16Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "LG3 Teil 1 Legende: Zauberschaden",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -68,7 +68,8 @@
     "RL8 Teil 5 Probe: offene Zahlen",
     "KT5 Teil 3 Rechenprüfung: Hände",
     "RL8 Teil 8 Probe: Update",
-    "NT1 Notiz am Tisch"
+    "NT1 Notiz am Tisch",
+    "LG3 Teil 1 Legende: Zauberschaden"
   ],
   "kommend": [
     "LG3 Teil 2 Legende: Zauberwirkungen",
