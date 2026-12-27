@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27T07:44:10Z",
+  "stand": "2026-12-27T07:44:30Z",
   "rechner": "Rechner 1",
   "zustand": "pausiert",
   "eingriff": "",
@@ -44,12 +44,12 @@
     "KT4 Teil 3 Rechnen: Inquisitor",
     "NP2 Teil 5 Kriegspriester: Segnungen",
     "NP2 Teil 13 Kriegspriester 1 bis 20",
-    "NP2 Teil 14 Magier 1 bis 20"
+    "NP2 Teil 14 Magier: neun Schulen"
   ],
   "kommend": [
-    "NP2 Teil 16 Magier: die 22 Unterschulen…",
-    "NP2 Teil 17 Magier: die Elementarmagies…",
-    "NP2 Teil 18 Magier: Arkane Entdeckungen…",
+    "NP2 Teil 16 Magier: Unterschulen",
+    "NP2 Teil 17 Magier: Elementarschulen",
+    "NP2 Teil 18 Magier: Entdeckungen",
     "NP2 Teil 15 Verkünder 1 bis 10",
     "NP5 Teil 1 Prüfung: Zauber der Runde",
     "KT5 Rechenprüfung",
@@ -155,6 +155,9 @@
     "NP2-13",
     "NP2-14",
     "NP2-15",
+    "NP2-16",
+    "NP2-17",
+    "NP2-18",
     "NP2-2",
     "NP2-3",
     "NP2-4",
