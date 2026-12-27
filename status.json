@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T02:39:02Z",
+  "stand": "2026-12-27T02:39:50Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "KT4 Teil 2 Rechenprüfung Schurke, Kämpf…",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -36,7 +36,6 @@
     "NP2 Teil 4 Kämpfer: Waffentraining"
   ],
   "kommend": [
-    "KT4 Teil 2 Rechenprüfung Schurke, Kämpf…",
     "NP2 Teil 7 Kämpfer: Rüstungstraining",
     "NP2 Teil 8 Inquisitor",
     "NP2 Teil 5 Klassen der Runde komplett",
