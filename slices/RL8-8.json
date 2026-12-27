@@ -4,6 +4,16 @@
     "Offene Punkte aus den Prüfungen werden im Browser nachgeholt, auch auf Englisch.",
     "Danach wird das Update von der alten Version noch einmal geprobt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Dämonen haben alle vier Figuren auf Stufe 16 angegriffen. Trefferpunkte, Sterben, Heilung und Nachtruhe stimmten.",
+    "Strahlen von Kreaturen zählen jetzt mit, was auf der Kreatur liegt, zum Beispiel Erschüttert oder Segnen.",
+    "Zielsicherer Schlag und Göttliche Führung gelten nur noch für einen Wurf, auch bei mehreren Strahlen und bei Kreaturen.",
+    "Bei 48 Zaubern stand fälschlich, dass es keinen Rettungswurf gibt. Dort steht jetzt der Hinweis auf den Text.",
+    "Regenbogenspiel und Zauber zurückwerfen haben ihren eigenen Wurf.",
+    "Das Update von der alten Version wurde noch einmal geprobt. Es geht nichts verloren."
+  ],
+  "rueckschluesse": [
+    "Der Fehler mit dem doppelten Bonus fiel erst beim Prüfen eines alten Restes auf.",
+    "Vor dem Release wird das Update noch einmal geprobt, weil bis dahin drei Pakete dazukommen."
+  ]
 }
