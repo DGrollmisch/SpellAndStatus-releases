@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T21:50:06Z",
+  "stand": "2026-12-27T21:50:19Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "LG3",
+  "aktuell": "LG3 Teil 9 Legende: Zauber, verbessert",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -81,7 +81,6 @@
     "LG3 Teil 8 Legende: Rückstoß"
   ],
   "kommend": [
-    "LG3 Teil 9 Legende: Zauber, verbessert",
     "HR1 Hausregeln an jeder Kraft",
     "RL9 Release 2.3.0",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
