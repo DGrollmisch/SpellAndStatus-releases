@@ -4,6 +4,14 @@
     "Zauberähnliche Fähigkeiten eines Volks lassen sich löschen und ändern.",
     "Eigene Zauber lassen sich dazunehmen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Zauberähnliche Fähigkeiten lassen sich am Volksmerkmal oder Talent löschen und ändern: Anwendungen am Tag, beliebig oft, Zauberstufe.",
+    "An jedem Volksmerkmal kommt mit „＋ Zauber“ ein eigener Zauber dazu.",
+    "Was herausgenommen ist, bietet die App nicht wieder an.",
+    "Auf „Bereit“ steht der Zauber vorn und sein Merkmal darunter."
+  ],
+  "rueckschluesse": [
+    "Wechselt die Abstammung, geht der alte Zauber mit, eigene Zauber bleiben.",
+    "Ist ein Merkmal ausgeschaltet, ruhen seine Fähigkeiten, statt verloren zu gehen."
+  ]
 }

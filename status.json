@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T20:12:08Z",
+  "stand": "2026-12-29T20:53:07Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "RB10 Volkszauber ändern",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -153,6 +153,7 @@
     "CG1 Geführte Erstellung",
     "CG2 Geführter Stufenaufstieg",
     "CG3 Geführte Legendenwerdung",
+    "RB10 Volkszauber ändern",
     "KT7 Teil 3 Rechnen: Hausregeln",
     "IM6 Teil 5 Wunsch: Dateien, Einlesen",
     "IM7 Teil 1 Kreatur aus einem Bild",
