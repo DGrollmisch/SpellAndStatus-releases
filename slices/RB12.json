@@ -3,6 +3,13 @@
   "geplant": [
     "Das Talent trägt seinen gedruckten Namen und Text."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Das Talent heißt jetzt Weltenwundenwanderer und trägt den gedruckten Text.",
+    "Figuren, die es schon haben, zeigen den neuen Namen. Die Suche findet auch den alten.",
+    "15 weitere Talente haben ihren gedruckten Namen und Text, zum Beispiel Glefenkunst und Himmlischer Gehorsam.",
+    "In den Rettungswürfen steht der Zauber Blasphemie auch auf Englisch mit seinem richtigen Namen."
+  ],
+  "rueckschluesse": [
+    "In den deutschen Büchern stehen noch viele Talente, die in der App einen maschinellen Namen tragen. Das ist jetzt als DE7 eingeplant."
+  ]
 }
