@@ -3,6 +3,16 @@
   "geplant": [
     "Würfe nennen das Ergebnis, aber nicht die Zahl des Gegners."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Greifst du einen Gegner an, steht da „trifft“ oder „verfehlt“, ohne seine RK. Hält er etwas vom Schaden aus, heißt es „Ein Teil prallt ab“ oder „Keine Wirkung“.",
+    "Beim Abziehen zählt die App richtig, zeigt aber nur deinen Schaden: „bisher 7 Schaden“. Fällt der Gegner, werden seine TP frei.",
+    "Manöver, Demoralisieren, Finte, Zauberresistenz und Rettungswürfe nennen das Ergebnis, nicht den Zielwert.",
+    "Würfelt ein Gegner, siehst du nur die Summe, auch im Würfelverlauf. Seine Zauber auf dem Brett verraten die Zauberstufe nicht mehr.",
+    "Beim Spielleiter gilt dasselbe für die Figuren: keine RK, keine TP, keine Rettungswurf-Boni."
+  ],
+  "rueckschluesse": [
+    "Mit eigenen Würfeln lässt sich der Bonus aus Wurf und Summe ausrechnen. Das bleibt so, denn die Summe wird am Tisch gebraucht.",
+    "Als Nächstes kommt das Erkennen: Ein Wissenswurf deckt Angaben auf (VD4).",
+    "Keine neue Frage."
+  ]
 }
