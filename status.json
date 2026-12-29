@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T15:55:13Z",
+  "stand": "2026-12-29T16:24:03Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "",
+  "aktuell": "Hausregel-Kopie, Gefahren",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -439,5 +439,7 @@
     "ZG4",
     "ZG5",
     "ZG6"
-  ]
+  ],
+  "haupt": "",
+  "neben": "Hausregel-Kopie, Gefahren"
 }
