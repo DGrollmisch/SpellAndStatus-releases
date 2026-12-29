@@ -1,0 +1,38 @@
+# WA1 part 4: plays the rehearsal package through in the Safari of an iPhone simulator.
+#
+# It does not run in this project (macOS minutes cost ten times here) and is not in .github/workflows on purpose.
+# `node tools/web/publish.mjs --probe --ios --ja` puts it with two rehearsal packages on the branch `ios-probe` of the public
+# project SpellAndStatus-releases, where Macs are free; the push starts it. Only invented content, only the test password.
+name: iPhone-Simulator
+
+on:
+  push:
+    branches: [ios-probe]
+
+permissions:
+  contents: read
+
+jobs:
+  safari:
+    # GitHub gives up after 15 minutes without a free Mac (2026-12-29): several kinds at once, one that gets through is enough
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-latest, macos-15, macos-15-intel]
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - run: node web/ios/run.mjs --device ios --old alt --next neu --shots bilder
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilder-${{ matrix.mac }}
+          path: bilder
+          retention-days: 7
