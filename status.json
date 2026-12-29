@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T16:34:39Z",
+  "stand": "2026-12-29T17:05:20Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "IM6 Teil 5 Wunsch: Dateien, Reste + Geführte Charaktererstellung",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -141,6 +141,7 @@
     "VD3 Würfe ohne Zielwert",
     "VD4 Gegner erkennen",
     "KT7 Teil 3 Rechnen: Hausregeln",
+    "IM6 Teil 5 Wunsch: Dateien, Einlesen",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
@@ -167,6 +168,10 @@
   "kommend": [
     "WA2 Web-Fassung veröffentlichen",
     "RL9 Release 2.3.0",
+    "IM7 Teil 1 Kreatur aus einem Bild",
+    "IM7 Teil 2 Zauber, Talente aus Bild",
+    "IM7 Teil 3 Fehlendes auf die Liste",
+    "IM6 Teil 6 Wunsch: Kreaturen, Reste",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "KR3 Teil 2 Schablonen: Untote",
     "KR3 Teil 3 Schablonen: Lebende",
@@ -275,6 +280,10 @@
     "IM6-3",
     "IM6-4",
     "IM6-5",
+    "IM6-6",
+    "IM7-1",
+    "IM7-2",
+    "IM7-3",
     "KL1",
     "KL2",
     "KL3",
@@ -438,7 +447,5 @@
     "ZG4",
     "ZG5",
     "ZG6"
-  ],
-  "haupt": "IM6 Teil 5 Wunsch: Dateien, Reste",
-  "neben": "Geführte Charaktererstellung"
+  ]
 }

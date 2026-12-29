@@ -1,9 +1,20 @@
 {
-  "titel": "Wunsch: Dateien, Reste",
+  "titel": "Wunsch: Dateien, Einlesen",
   "geplant": [
     "Dateien und Fotos lassen sich an den Wunsch hängen.",
     "Beim Einlesen aus Dateien erkennt die App eigene Klassen und Völker beim Namen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "An einen Wunsch lassen sich jetzt Dateien und Fotos hängen, zum Beispiel eure Hausregeln.",
+    "Die App prüft, ob jede Zahl wirklich an der genannten Stelle steht. Was nur auf einem Foto steht, sollt ihr selbst vergleichen.",
+    "Beim Einlesen einer Figur erkennt die App eure eigenen Klassen und Völker beim Namen.",
+    "Eigene Merkmale mit Anwendungen am Tag bekommen einen Zähler, und auf „Bereit“ steht dabei, was sie bewirken.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Als Nächstes kommt euer neuer Wunsch: aus einem Bild wird eine fertige Vorlage für Gegner, Verbündete und Gefährten.",
+    "Was eine Kreatur kann, etwa Regeneration, lässt sich noch nicht wünschen und kommt danach.",
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel.",
+    "Keine neue Frage an euch."
+  ]
 }
