@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T14:53:25Z",
+  "stand": "2026-12-29T15:54:25Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "KT7 Teil 3 Rechenprüfung, eingeschoben…",
+  "aktuell": "KT7 Teil 3 Rechenprüfung, eingeschoben… + Charakterfenster (CF1–CF4)",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -437,5 +437,7 @@
     "ZG4",
     "ZG5",
     "ZG6"
-  ]
+  ],
+  "haupt": "KT7 Teil 3 Rechenprüfung, eingeschoben…",
+  "neben": "Charakterfenster (CF1–CF4)"
 }
