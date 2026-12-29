@@ -4,6 +4,13 @@
     "Gemeinsam mit Daniel: Probelauf mit erfundenem Inhalt, dann die echte Fassung.",
     "Geprüft wird auf einem Android-Handy, im iPhone-Simulator und bis Silvester auf einem echten iPhone."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die Web-Fassung 2.3.0 ist online, verschlüsselt und nur mit Passwort lesbar.",
+    "Die Probe lief auf einem Android-Handy und im iPhone-Simulator.",
+    "Figuren anlegen, ändern, wechseln und neu starten ist an der echten Adresse geprüft."
+  ],
+  "rueckschluesse": [
+    "Auf dem iPhone öffnete sich die App zuerst nicht. Das ist behoben.",
+    "Es fehlen noch der Umzug der Figuren und ein echtes iPhone."
+  ]
 }
