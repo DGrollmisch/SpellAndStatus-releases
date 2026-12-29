@@ -4,6 +4,17 @@
     "Aus einem Bild oder Screenshot wird eine fertige Vorlage für Gegner, Verbündete, Gefährten und Monster.",
     "Sie wird gespeichert und gleich dort eingesetzt, wo ihr sie braucht."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Aus einem Bild, Screenshot oder einer Datei wird eine Kreatur, direkt bei Gegnern, Verbündeten, Begleitern, in der Begegnung und im Katalog.",
+    "Sie bleibt gespeichert und kommt mit einem Tipp an ihren Platz. Beim nächsten Mal müsst ihr sie nicht neu lesen.",
+    "Steht sie schon im Katalog, zeigt die App, wo das Bild abweicht. Ihr wählt: Eintrag, eigene Fassung oder Hausregel für alle dieser Art.",
+    "Jede Kreatur kann jetzt Begleiter werden und wächst mit der Stufe.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Als Nächstes dasselbe für Talente, Merkmale, Gegenstände und Zauber.",
+    "Vertraute aus einem Bild gehen noch nicht.",
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel.",
+    "Keine neue Frage an euch."
+  ]
 }
