@@ -3,6 +3,14 @@
   "geplant": [
     "Eine Figur aus der Liste kommt als Gast mit und bleibt eine eigene Figur."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Unter „+ Verbündeter“, auf „Kampf“ und bei ⋯ in der Figurenliste nimmst du eine deiner Figuren als Gast mit.",
+    "Der Gast steht mit im Kampf, rastet mit und kann deine Figur heilen und verzaubern. Trefferpunkte, Verbrauchtes und Effekte gehen auf sein eigenes Blatt.",
+    "Er behält seinen Platz in der Liste und zählt weiter zur Gruppe. Ein Haken nimmt ihn aus Gruppenstärke, Beute und EP heraus.",
+    "Ein Tipp auf „Nicht mehr Gast“ beendet es. Seine eigenen Begleiter kommen und gehen mit ihm."
+  ],
+  "rueckschluesse": [
+    "Beim gemeinsamen Rasten heilte jeder Begleiter nach der falschen Regel, wenn er einen anderen Meister hat. Jetzt zählt immer der eigene.",
+    "Gespielt wird der Gast noch über den Wechsel der Ansicht. Die kleine Bereit-Seite auf seiner Karte folgt in Teil 2."
+  ]
 }
