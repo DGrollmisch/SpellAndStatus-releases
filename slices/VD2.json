@@ -4,6 +4,16 @@
     "Kräfte und Zauber der Gegner stehen nur als „Fläche“, „Aura“ oder nach Grad und Art da.",
     "Wer sie auf seine Figur anwendet, sieht danach den richtigen Namen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Kräfte und Zauber der Gegner stehen für Spieler ohne Namen da: „Fläche 2“, „Aura“, „Trefferfolge“, „Grad 3 · Fläche“. Auch Schwierigkeitsgrade und Zauberstufe sind verdeckt.",
+    "Was du auf eine Figur anlegst, ist erkannt und steht danach mit Namen da, für alle Gegner dieser Art im Kampf. „Erkannt: Namen zeigen“ geht auch von Hand.",
+    "Wirkt ein Gegner einen Zauber auf sich selbst, steht dort nur „Grad 1 · Schutz“, bis ihn jemand erkennt.",
+    "Beim Spielleiter stehen die Nummern neben den Namen, dazu eine Liste „So heißt es bei den Spielern“.",
+    "Bei den Begleitern der Figuren sieht der Spielleiter die Namen der Kräfte, aber keine Zahlen."
+  ],
+  "rueckschluesse": [
+    "Würfel, Wurfblätter und die Zauberstufe einer stehenden Wolke zeigen noch Zahlen der Gegner. Das kommt in VD3.",
+    "Erkanntes gilt nur, solange ein Gegner dieser Art im Kampf steht. Über den Kampf hinaus merkt es sich VD4.",
+    "Keine neue Frage."
+  ]
 }

@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T11:58:40Z",
+  "stand": "2026-12-29T13:08:03Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "VD2 Kräfte und Zauber verdeckt",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -137,6 +137,7 @@
     "IM6 Teil 4 Wunsch: Talente, Kräfte",
     "HR2 Teil 10 Attribute, Zusatzwürfel",
     "VD1 Verdeckte Werte im Kampf",
+    "VD2 Kräfte und Zauber verdeckt",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
