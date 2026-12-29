@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T20:53:07Z",
+  "stand": "2026-12-29T20:53:50Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "",
+  "aktuell": "RB11 Führung: Variante, Fertigkeiten",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -183,7 +183,6 @@
   "kommend": [
     "WA2 Web-Fassung veröffentlichen",
     "RL9 Release 2.3.0",
-    "RB11 Führung: Variante, Fertigkeiten",
     "RB12 Weltenwundenwanderer",
     "RB13 Teil 1 Figur als Gast",
     "RB13 Teil 2 Mini-Bereit für Verbündete",
