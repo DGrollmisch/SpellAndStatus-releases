@@ -1,0 +1,17 @@
+{
+  "titel": "Klassenmerkmale mit Zahlen",
+  "geplant": [
+    "Die übrigen Kampflagen und Haltungen werden für alle änderbar.",
+    "Eigene Klassenmerkmale bekommen Zahlen, Munition und natürliche Angriffe eigene Zusatzwürfel."
+  ],
+  "ergebnis": [
+    "Ein eigenes Merkmal einer Klasse nimmt Zahlen an, zum Beispiel +1 auf Willen. Sie gelten für jede Figur der Klasse, auch für vorhandene.",
+    "Defensiv kämpfen, Volle Verteidigung und vier weitere Kampflagen lassen sich für alle ändern. Talente wie Präzisionsschuss rechnen mit.",
+    "Zwei alte Fehler behoben: Der Hinweis „An die Hausregeln angleichen“ ging nie weg, und ein Merkmal auf zwei Stufen zog nur einmal nach.",
+    "Geprüft mit neuen Tests und im Browser mit einem Schurken."
+  ],
+  "rueckschluesse": [
+    "Zusatzwürfel an Munition und natürlichen Angriffen, Art und Sprachen eines Volks waren zu viel für dieses Fenster und sind jetzt Teil 9.",
+    "Keine neue Frage an euch."
+  ]
+}

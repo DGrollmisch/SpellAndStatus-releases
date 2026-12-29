@@ -1,0 +1,19 @@
+{
+  "titel": "Rechenprüfung mit zufälligen Kreaturen",
+  "geplant": [
+    "Zufällig ausgewählte Kreaturen ohne Schablonen werden mit Zuständen, Zaubern und Schaltern gegen eine zweite Rechnung geprüft.",
+    "Dazu wird ein Kampf aus Sicht des Spielleiters durchgegangen und die Zahl der Tipps gezählt.",
+    "Fertig, wenn der Prüfer in den Tests läuft und die Funde behoben sind."
+  ],
+  "ergebnis": [
+    "Bärenstärke, Erschöpfung und Flüche zählen bei Kreaturen je Angriff richtig: anderthalbfach mit einer Zweihandwaffe, halb bei Nebenangriffen.",
+    "Mit Waffenfinesse zählt beim Angriff die Geschicklichkeit, auch wenn ein Zauber sie ändert.",
+    "Der Minotaurus und Kreaturen mit Reflexbewegung sind nie auf dem falschen Fuß. Betäubt verlieren sie ihre Geschicklichkeit wie alle.",
+    "Vergrößerte Kreaturen würfeln mit größeren Schadenswürfeln.",
+    "Danach stimmten mehr als 16.000 zufällige Kreaturen mit einer zweiten Rechnung überein."
+  ],
+  "rueckschluesse": [
+    "Die meisten Fehler standen schon als offene Punkte auf der Liste. Die Prüfung hat gezeigt, wie viele Kreaturen sie treffen.",
+    "Einen Zauber von Hand auf eine Kreatur zu legen braucht zu viele Eingaben. Das wird später einfacher."
+  ]
+}

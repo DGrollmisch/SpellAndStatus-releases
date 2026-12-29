@@ -1,0 +1,19 @@
+{
+  "titel": "Kreaturen: stehende Eigenschaften",
+  "geplant": [
+    "Eigenschaften, die immer gelten, etwa Wildheit, Formlos und Rundumsicht, dazu Legendenkraft und Brut erzeugen.",
+    "Die übrigen offenen Punkte zu den allgemeinen Kräften sind in einen eigenen Teil gewandert."
+  ],
+  "ergebnis": [
+    "Beim Eintragen von Schaden sagt die App, ob kritische Treffer und Präzisionsschaden bei dieser Kreatur zählen, und zieht den Anteil ab. Bei Bollwerk würfelt sie die Chance.",
+    "Kreaturen mit Wildheit kämpfen unter 0 TP weiter: Sie stehen als wankend in der Liste und verlieren in ihrem Zug einen Trefferpunkt.",
+    "Legendäre Kreaturen haben einen Knopf für den Kraftschub, der die Legendenkraft mitzählt.",
+    "23 Kreaturen erschaffen ihre Brut mit einem Knopf, mit weniger TP und Abzügen, wo der Text es sagt.",
+    "Die Karte nennt, wer nicht in die Zange genommen werden kann, den Willenswurf gegen fokussierte Energie und das Feuer für jeden, der mit bloßen Händen zuschlägt.",
+    "Geprüft an allen gedruckten Werteblöcken und im Browser mit Wildschwein, Gallertwürfel, Gruftschrecken, Legendärer Mumie, Feuerelementar, Titan, Ghul und Schatten."
+  ],
+  "rueckschluesse": [
+    "Das Wurfblatt einer Figur kennt sein Ziel nicht; deshalb trägt der Spielleiter den Anteil des kritischen Treffers am Gegner ein.",
+    "Als Nächstes kommen die Reste dieser Reihe, zuerst Kräfte, die eine Kreatur gegen eine andere einsetzt."
+  ]
+}

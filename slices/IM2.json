@@ -1,0 +1,18 @@
+{
+  "titel": "Eigene Zauberquelle",
+  "geplant": [
+    "Eine Figur kann Zauber je Tag und Grad bekommen, ohne die Klasse zu haben, zum Beispiel als Kampagnenbonus."
+  ],
+  "ergebnis": [
+    "Jede Figur kann eine eigene Zauberquelle haben: Zauberliste oder einzelne Zauber, Anzahl am Tag je Grad, Zauberstufe und Attribut frei wählbar.",
+    "Angelegt wird sie unter Charakter › Merkmale oder Zauber › ZF. Gewirkt wird aus Bereit oder vom Zauberblatt, „Rückgängig“ und „Neuer Tag“ zählen mit.",
+    "Durchgespielt ist ein Barbar mit Kleriker-Zaubern: Schwierigkeitsgrad, Konzentration und Vorrat stimmen mit der Rechnung von Hand überein.",
+    "Zauber lassen sich beim Wirken wählen oder morgens vorbereiten. Arkane Zauber können in Rüstung misslingen.",
+    "Als Klasse zählt die Quelle nicht. Voraussetzungen erfüllt sie nur, wenn der Haken dafür sitzt.",
+    "Neue Fragen im Fragenkatalog: 1 (Nummer 7, Zaubern im Kampfrausch)."
+  ],
+  "rueckschluesse": [
+    "Metamagie und legendäre Fassungen gehen an einer eigenen Quelle noch nicht.",
+    "Der Kandidat für die Veröffentlichung enthält das noch nicht, es kommt mit dem ersten Update danach."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "titel": "Rechenprüfung der Hausregeln",
+  "geplant": [
+    "Zufällige Hausregeln werden gegen eine zweite Rechnung geprüft, auch der Weg zurück zur Vorlage."
+  ],
+  "ergebnis": [
+    "Ändert ihr einen Richtspruch, rechnen auch Henker, Erwähltes Opfer und die Verdopplung mit eurer Zahl. Der Knopf in Bereit nennt sie ebenfalls.",
+    "Hebt eine Hausregel ein Attribut, folgen jetzt auch die Kacheln, die Zauber-SG und die Bonuszauber.",
+    "„Je Stufe“ an einem Talent zählt alle Stufen der Figur, nicht nur die einer Klasse.",
+    "Gerechtigkeit zählt beim Bestätigen eines kritischen Treffers nicht mehr zu viel. Das war auch ohne Hausregel falsch.",
+    "Danach stimmten 2800 zufällige Figuren und 5000 Zauber mit einer zweiten Rechnung überein, auch nach dem Zurücknehmen."
+  ],
+  "rueckschluesse": [
+    "Der größte Fehler fiel erst im Browser auf: Die Attributskacheln haben einen eigenen Rechenweg.",
+    "Einige Kräfte haben für eine Zahl viele Zeilen im Formular. Das wird in HR1 Teil 7 einfacher."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "titel": "Import: neue Figur, Teil 1",
+  "geplant": [
+    "Aus PDF, Excel und Bildern entsteht mit Claude eine neue Figur.",
+    "Bei Unklarem fragt die App nach. Übernommen wird erst nach einer Vorschau."
+  ],
+  "ergebnis": [
+    "In der Charakterwahl steht „Aus Dateien anlegen“: PDF, Fotos, Excel, CSV oder Text, bis zu acht Dateien auf einmal.",
+    "Die App nennt vorher die ungefähren Kosten. Gelesen wird mit dem eigenen Claude-Schlüssel und erst nach einem zweiten Tipp.",
+    "Was nicht zu lesen ist oder nicht im Katalog steht, fragt die App nach, höchstens fünf Fragen auf einmal. Danach zeigt eine Vorschau jede Zeile mit Haken und die gerechneten Werte.",
+    "Angelegt werden Volk, Klassen, Attribute, Trefferpunkte, Fertigkeitsränge, Talente und Wesenszüge. Rückgängig geht.",
+    "Schließen und später weitermachen geht. Dieselben Dateien werden nicht zweimal bezahlt.",
+    "Durchgespielt ist eine Magierin der 5. Stufe, die Werte stimmen mit der Rechnung von Hand überein."
+  ],
+  "rueckschluesse": [
+    "Mit Claude selbst ist noch nichts gelaufen, alle Antworten waren nachgebaut. Dafür braucht es deinen Schlüssel und zwei, drei echte Dateien.",
+    "Ausrüstung, Zauber und Klassenwahlen stehen erst einmal nur in der Chronik, der nächste Teil legt sie mit an."
+  ]
+}

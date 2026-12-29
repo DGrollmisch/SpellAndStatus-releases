@@ -1,0 +1,19 @@
+{
+  "titel": "Web-Fassung: Sichern, Anleitung, Lizenzen",
+  "geplant": [
+    "Sichern, Einlesen und Teilen gehen auch im Browser.",
+    "Die App erklärt das Einrichten auf iPhone, Android und Laptop und nennt ihre Quellen und Lizenzen."
+  ],
+  "ergebnis": [
+    "Sichern, Einlesen und Teilen gehen jetzt auch in der Web-Fassung, am Handy über das Teilen-Blatt, sonst als Download.",
+    "Die App erklärt das Einrichten passend zum Gerät. Am iPhone steht schon vor dem Passwort: erst zum Home-Bildschirm, dann Figuren anlegen.",
+    "Unter ⚙ steht „Quellen und Lizenzen“: woher die Inhalte kommen, was offen ist, und die Lizenz im Wortlaut.",
+    "Die Web-Fassung beginnt in der Sprache des Geräts.",
+    "Neue Fragen im Fragenkatalog: 0."
+  ],
+  "rueckschluesse": [
+    "iPhone und Android sind nur am Rechner nachgestellt. Ob die Menüs dort genau so heißen, zeigt erst ein echtes Gerät.",
+    "Für einige kleinere Bücher fehlt der Lizenzvermerk in den Quellen. Für die eigene Runde ist das unkritisch, es steht im Reste-Register.",
+    "Veröffentlicht ist nichts."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "titel": "Eigenes Handy: Ansage",
+  "geplant": [
+    "Die App gibt einen Satz zum Vorlesen, damit der andere die Wirkung auf seinem Gerät eintragen kann."
+  ],
+  "ergebnis": [
+    "Jede Kraft einer Kreatur gibt es als fertigen Satz zum Vorlesen, mit Rettungswurf, SG und Folge. Der Name der Kreatur steht nie darin.",
+    "Dieselbe Zeile steht an Zaubern, an den Folgen eigener Treffer, an Giften und beim Demoralisieren. Gewürfelte Zahlen stehen gleich mit drin.",
+    "Wer lieber schreibt, kopiert den Satz mit einem kurzen Code. Der andere fügt ihn unter „Das trifft mich“ ein, und alle Zahlen sind ausgefüllt.",
+    "Geprüft: Jede Kraft jeder Kreatur kommt mit denselben Zahlen an. Im Browser gespielt mit einer Mumie, Rudgar und Aelarion."
+  ],
+  "rueckschluesse": [
+    "Der Spielleiter kann eine Ansage der Spieler noch nicht an einer Kreatur einfügen. Das prüft das nächste Paket.",
+    "Als Nächstes geht es alle Kräfte und Gaben durch, wenn jeder nur sein eigenes Handy hat."
+  ]
+}

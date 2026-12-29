@@ -1,0 +1,18 @@
+{
+  "titel": "Kreaturen: übrige Reste der allgemeinen Kräfte",
+  "geplant": [
+    "Das Wurfblatt einer Figur soll sein Ziel kennen, damit kritische Treffer und Hinterhältige Angriffe von selbst richtig zählen.",
+    "Dazu fokussierte Energie gegen alle Untoten im Bereich und die gesammelten kleinen Punkte."
+  ],
+  "ergebnis": [
+    "Greift eine Figur an, wählt man jetzt am Wurfblatt, gegen wen. Die App sagt, ob der Angriff trifft und ob ein kritischer Treffer bestätigt ist, und zieht den Schaden beim Gegner ab.",
+    "Schutz und Schwächen des Gegners zählen von selbst. Gegen einen Gallertwürfel bringen kritische Treffer, Hinterhältige Angriffe und die Zange nichts mehr.",
+    "Kampfmanöver vergleichen mit dem Wert des Gegners. Fokussierte Energie lässt alle Untoten im Bereich auf einmal würfeln.",
+    "Geprüft mit elf neuen Tests und im Browser, zum Beispiel Rudgar gegen Gallertwürfel, Ghul und Skelett und Tyana gegen zwei Ghule."
+  ],
+  "rueckschluesse": [
+    "Damit sind die allgemeinen Kräfte der Kreaturen fertig. Als Nächstes kommen ihre Arten, etwa was Untote oder Körperlose von Natur aus nicht trifft.",
+    "Zauberangriffe fragen noch nicht auf dieselbe Weise nach dem Ziel. Das kommt mit den Zaubern der Nichtspielercharaktere.",
+    "Die kleinen Reste sind auf spätere Pakete verteilt."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "titel": "Import: neue Figur, Teil 3",
+  "geplant": [
+    "Zeigt ein Bogen nur Gesamtwerte, schlägt die App die Fertigkeitsränge vor. Kostengrenze und Verbrauch stehen in den Einstellungen."
+  ],
+  "ergebnis": [
+    "Zeigt ein Bogen nur Gesamtwerte wie „Heimlichkeit +13“, rechnet die App die Ränge selbst aus und fragt einmal für alle Fertigkeiten statt jede einzeln.",
+    "Was nicht aufgeht, fragt sie einzeln nach. Ohne deinen Tipp wird nichts übernommen.",
+    "In den Einstellungen gibt es jetzt „Anfragen an Claude“: Schlüssel, Kostengrenze und Verbrauch je Monat.",
+    "Auch gescheiterte und abgebrochene Anfragen nennen ihre Kosten und zählen mit.",
+    "Im Browser ist eine Magierin mit sieben Gesamtwerten durchgespielt, ihr Bogen zeigt danach wieder dieselben Zahlen."
+  ],
+  "rueckschluesse": [
+    "Der Teil war zu groß für ein Fenster: Eigene Merkmale mit Rechnung und Freitext kommen in Teil 4, PDF als Text in Teil 5.",
+    "Ein Bonus, den die App nicht kennt, macht einen vorgeschlagenen Rang zu hoch. Darum steht der Gesamtwert daneben.",
+    "Weiterhin kein echter Lauf: Dafür braucht es deinen Schlüssel und zwei, drei echte Dateien."
+  ]
+}

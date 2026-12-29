@@ -1,0 +1,19 @@
+{
+  "titel": "Import: Listen",
+  "geplant": [
+    "Listen aus Excel, CSV oder Text landen im Inventar oder Zauberbuch.",
+    "Bei doppeldeutigen oder unbekannten Namen fragt die App nach."
+  ],
+  "ergebnis": [
+    "Unter Inventar, Zauber › Bücher und Zauber › Bekannt steht „Liste einlesen“: Excel (.xlsx), CSV oder eingefügter Text, ohne KI und ohne Netz.",
+    "Die App erkennt Spalten, Anzahl, Preis, Gewicht und Ladungen, dazu Münzen, Tränke, Schriftrollen, Zauberstäbe und Waffen wie „Dolch +1, Inferno, kaltes Eisen“.",
+    "Übernommen wird ohne Frage nur, was genauso im Katalog steht. Alles andere fragt sie nach, höchstens fünf Fragen auf einmal, mit Vorschlägen zum Antippen.",
+    "Vor dem Übernehmen zeigt eine Vorschau jede Zeile mit Haken. Danach geht Rückgängig, und in der Chronik steht ein Eintrag.",
+    "Durchgespielt ist eine Liste mit 40 Zeilen, dazu eine Excel-Datei auf Englisch und Zauberlisten für Magier und Inquisitor."
+  ],
+  "rueckschluesse": [
+    "Unbekannte Gegenstände lassen sich als eigene anlegen, dann aber nur mit Name, Preis, Gewicht und Notiz.",
+    "Alte Excel-Dateien (.xls), PDF und Bilder gehen nicht. PDF und Bilder kommen mit dem nächsten Paket.",
+    "Eine echte Liste vom Spieltisch ist noch nicht ausprobiert, bisher nur selbst gebaute."
+  ]
+}

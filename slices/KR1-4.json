@@ -1,0 +1,19 @@
+{
+  "titel": "Kreaturen: Verschlingen und besondere Bewegungen",
+  "geplant": [
+    "Verschlingen mit Schaden Runde für Runde und dem Weg heraus, dazu Krallen, Anspringen, Mächtiger Sturmangriff und Felsen werfen.",
+    "Fertig, wenn ein verschlungener Held auf dem Brett zu Ende gespielt werden kann."
+  ],
+  "ergebnis": [
+    "Ein verschlungener Held lässt sich zu Ende spielen: Die Kreatur verschlingt ihn im Blatt des Ringkampfs, in seinem Zug stehen der Schaden der Runde, das Freischneiden und das Befreien bereit.",
+    "Umhüllen läuft genauso weiter, und jede gehaltene Figur sieht in ihrem Zug, wer sie hält und wogegen sie würfeln muss.",
+    "Jede Kreatur mit Nahkampfangriff hat einen Knopf für den Sturmangriff, mit Anspringen, Krallen und dem Schaden des Mächtigen Sturmangriffs.",
+    "Riesen zeigen, wie weit und wie große Felsen sie werfen, und würfeln das Fangen.",
+    "Geprüft an allen gedruckten Werteblöcken und im Browser mit Behir, Schreckenstiger, Nashorn, Hügelriese, Gallertwürfel und Riesenblutegel."
+  ],
+  "rueckschluesse": [
+    "Würgen, Zerreißen und Mächtiger Sturmangriff folgen jetzt einer geänderten Stärke, etwa durch Bärenstärke.",
+    "Die App merkt sich, welche Kreatur eine Figur festhält; wer loslässt, löst nur den eigenen Griff.",
+    "Als Nächstes kommen die stehenden Eigenschaften der Kreaturen und die Reste dieser Reihe."
+  ]
+}

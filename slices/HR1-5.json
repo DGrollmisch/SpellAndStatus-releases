@@ -1,0 +1,16 @@
+{
+  "titel": "Hausregeln an Kräften ohne Vorrat",
+  "geplant": [
+    "Auch Kräfte ohne Tagesvorrat bekommen den Block „Hausregel“.",
+    "Boni hinter einem Schalter folgen der Regel der Runde."
+  ],
+  "ergebnis": [
+    "In Bereit gibt es jetzt die Liste „Kräfte ohne Tagesvorrat“. Sie zeigt, was Schule, Domäne, Klasse und Legendenpfad dauernd geben. Ein Tipp auf den Namen ändert die Zahl für eure Runde.",
+    "Auch Boni, die ihr erst einschaltet, lassen sich ändern, zum Beispiel Kraftschub. Ebenso Strahlen ohne Vorrat wie Arkane Explosion.",
+    "Jede Änderung steht in der Liste unter ⚙ und führt mit einem Tipp zurück."
+  ],
+  "rueckschluesse": [
+    "Die Reste an den Zaubern und eine Regel für alle Stücke einer Art sind ein eigenes Paket geworden, HR1 Teil 7.",
+    "Als Nächstes prüft eine zweite Rechnung alle Hausregeln, zusammen mit einem Durchgang aus Sicht der Spieler."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "titel": "Figur prüfen, Teil 1",
+  "geplant": [
+    "Die App nennt Rechenfehler und Ungereimtheiten bei Fertigkeiten, Attributen und Stufen und sagt, woran es vermutlich liegt."
+  ],
+  "ergebnis": [
+    "Neuer Knopf „Figur prüfen“ unter den Werten: Er zeigt, was nicht aufgeht, bei Rängen, Attributen, Trefferwürfeln, Talenten, bekannten Zaubern und Stufen.",
+    "Trägst du die Zahlen von deinem Papierbogen ein, nennt die App jede Abweichung und die wahrscheinliche Ursache.",
+    "Danach ergänzst du mit einem Tipp den Bonus, legst den Wert fest oder lässt ihn so. Von selbst ändert sich nichts.",
+    "Die vier Figuren der Runde geben keinen Fehlalarm. Im Browser auf Deutsch und Englisch durchgespielt."
+  ],
+  "rueckschluesse": [
+    "Tyana hat noch 8 Fertigkeitsränge frei, Rudgar 15. Aelarion und Arisaya gehen genau auf.",
+    "Der Vergleich nach dem Einlesen aus Dateien kommt mit Teil 2."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "titel": "Eigenes Volk anlegen",
+  "geplant": [
+    "Ein eigenes Volk anlegen oder aus einem vorhandenen ableiten.",
+    "Eigene Merkmale eines Volks bekommen Zahlen, die für alle gelten."
+  ],
+  "ergebnis": [
+    "Ein eigenes Volk lässt sich anlegen, frei oder aus einem vorhandenen abgeleitet: in den Einstellungen, in der Volkswahl und beim Nachlesen eines Volks.",
+    "Ein eigenes Volksmerkmal nimmt Zahlen an, zum Beispiel +1 auf Willen. Sie gelten für jede Figur des Volks.",
+    "Vorhandene Figuren ziehen nach, auch beim Umbenennen. Was an einer Figur selbst geändert ist, bleibt.",
+    "Geprüft mit neuen Tests und im Browser mit einem abgeleiteten und einem freien Volk."
+  ],
+  "rueckschluesse": [
+    "Kampflagen, Haltungen, eigene Klassenmerkmale mit Zahlen und weitere Zusatzwürfel waren zu viel für dieses Fenster und sind jetzt Teil 8.",
+    "Keine neue Frage an euch."
+  ]
+}

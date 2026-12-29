@@ -1,0 +1,18 @@
+{
+  "titel": "Kreaturen: untote Figuren und negative Energie",
+  "geplant": [
+    "Figuren, die als Untote zählen, sollen denselben Schutz haben wie untote Kreaturen.",
+    "Negative Energie soll Untote heilen, statt nur keinen Schaden zu machen."
+  ],
+  "ergebnis": [
+    "Untote Figuren haben jetzt den Schutz ihrer Art. Ein Todesalb kann ihnen keine Konstitution mehr entziehen, die App sagt „immun (wie Untote)“.",
+    "Negative Energie heilt Untote und alle, die wie Untote auf sie reagieren, etwa Halb-Vampire. Am Treffer steht ein Knopf, der die Trefferpunkte einträgt und auch zurücknimmt.",
+    "Wer Energie fokussiert, um zu heilen, hakt an, wer im Bereich steht, und heilt alle mit einem Tipp.",
+    "Die Lähmung des Ghuls wirkt nicht mehr auf Elfen, Halb-Elfen und Drow.",
+    "Geprüft mit 13 neuen Tests und im Browser mit einer untoten Klerikerin gegen Todesalb und Ghul."
+  ],
+  "rueckschluesse": [
+    "Dabei fiel ein Fehler auf: Der Heilzauber einer Kreatur heilte auch Untote, und Wunden verursachen heilte Lebende. Beides ist behoben.",
+    "Seit der letzten Rechenprüfung sind sieben Pakete fertig. Deshalb kommt als Nächstes eine Prüfung, in der Kreaturen und Figuren einander treffen."
+  ]
+}

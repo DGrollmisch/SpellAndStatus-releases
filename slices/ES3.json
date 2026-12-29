@@ -1,0 +1,17 @@
+{
+  "titel": "Eigenes Handy: Nachprüfung",
+  "geplant": [
+    "Die Kräfte der Kreaturen werden geprüft, wenn jede Seite auf ihrem eigenen Gerät steht."
+  ],
+  "ergebnis": [
+    "Jede Kraft hat jetzt einen Weg, auch wenn jeder nur sein eigenes Gerät hat. Eine Tabelle im Projekt hält ihn je Art fest.",
+    "Festgehalten, verschlungen oder umhüllt: Der Spieler trägt es bei sich ein und sieht oben im Status den Schaden der Runde, das Freischneiden und das Befreien.",
+    "Nach einem Nahkampfwurf fragt die App, ob der Gegner zurückschlägt. Gaben von Mitspielern kommen als kurzer Code mit Stufe und Dauer an, Heilung wird gleich gebucht.",
+    "Der Spielleiter fügt eine Ansage der Spieler jetzt direkt an einer Kreatur ein.",
+    "Geprüft mit Tests über alle Kreaturen und Gaben und im Browser mit Rudgar, Tyana, einem Wolf und einem Purpurwurm."
+  ],
+  "rueckschluesse": [
+    "Bei Zaubern mit teilweiser Wirkung sagt die App nur, dass etwas übrig bleibt, noch nicht was. Das prüft die Nachprüfung der Zauber.",
+    "Als Nächstes kommen Krankheiten, Flüche und Gifte mit ihrem Verlauf."
+  ]
+}

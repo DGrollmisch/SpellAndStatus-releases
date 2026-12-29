@@ -1,0 +1,17 @@
+{
+  "titel": "Hausregeln an Gegenständen",
+  "geplant": [
+    "Gegenstände zeigen, was geändert ist, und führen zurück zur Vorlage.",
+    "Der SG von Schriftrollen, Zauberstäben und Tränken lässt sich ändern."
+  ],
+  "ergebnis": [
+    "Hast du an einem Gegenstand etwas geändert, steht das jetzt oben auf seinem Blatt: der neue Wert, die Vorlage daneben und ein Knopf zurück, einzeln oder für alles.",
+    "Schriftrollen, Zauberstäbe und Tränke haben ein Feld für den SG. Er gilt in Bereit und beim Wirken, egal wer den Gegenstand benutzt.",
+    "Alle 49 Gegenstände eurer vier Figuren mit Katalogeintrag sind geprüft, keiner meldet eine falsche Abweichung."
+  ],
+  "rueckschluesse": [
+    "Kräfte ohne Tagesvorrat sind ein eigenes Fenster geworden, zusammen war es zu viel.",
+    "Eine Änderung gilt für das eine Stück. Eine Regel für alle Langschwerter kommt mit Teil 5.",
+    "Nach Teil 5 ist eine Rechenprüfung der Hausregeln fällig, sie steht jetzt im Plan."
+  ]
+}

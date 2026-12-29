@@ -1,0 +1,18 @@
+{
+  "titel": "Kreaturen: Angriffe auf mehrere Ziele",
+  "geplant": [
+    "Odemwaffe, Trampeln, Erdrücken, Schwanzstreich, Blickangriff, Gestank und ähnliche Kräfte treffen mehrere Figuren zugleich.",
+    "Fertig, wenn ein Schadenswurf für alle gilt, jede Figur ihren Rettungswurf bekommt und Schaden oder Zustand bei ihr landet."
+  ],
+  "ergebnis": [
+    "Zehn Arten von Monsterkräften haben an der Karte einen Knopf: Odemwaffe, Trampeln, Erdrücken, Schwanzstreich, Blickangriff, Gestank, Ablenken, Unheimliche Ausstrahlung, Furcht und Umhüllen.",
+    "Ein Schadenswurf gilt für alle. Jede Figur bekommt ihren Rettungswurf mit den Zahlen ihres Bogens, danach stehen halber Schaden, Entrinnen, Resistenz und der Zustand mit seiner Dauer bereit.",
+    "Drachen, deren Werteblock keine Zahlen für Erdrücken und Schwanzstreich nennt, bekommen sie aus der Regeltabelle.",
+    "Geprüft an allen gedruckten Werteblöcken und im Browser mit einem roten Drachen und vier weiteren Kreaturen gegen die Runde."
+  ],
+  "rueckschluesse": [
+    "Der Zustand Im Haltegriff fehlte in der App und ist jetzt da.",
+    "Verbündete Kreaturen im Bereich und Kräfte mit ganz eigenem Namen kommen in späteren Teilen.",
+    "Nach fünf Paketen ist wieder eine Rechenprüfung dran. Sie steht jetzt vor dem nächsten Teil."
+  ]
+}

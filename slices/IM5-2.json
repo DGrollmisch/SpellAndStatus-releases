@@ -1,0 +1,17 @@
+{
+  "titel": "NSC aus Dateien",
+  "geplant": [
+    "Dateien werden zu einem NSC für den Spielleiter: als Figur oder als eigene Kreatur in einer Begegnung."
+  ],
+  "ergebnis": [
+    "Spielwerte, ein Bogen oder Notizen als PDF, Foto oder Text werden jetzt zu einem NSC oder Monster für den Spielleiter. Der Knopf „Aus Dateien“ steht bei Begegnungen und Kreaturen.",
+    "Die Zahlen der Datei gelten. Fehlt etwas, rechnet die App es aus Klasse, Attributen und Ausrüstung und sagt, was das ist.",
+    "Der NSC landet bei den eigenen Kreaturen und auf Wunsch gleich in einer Begegnung, auch mehrfach. Im Kampf hat er Angriffe, Zauber, Kräfte und Tränke wie jede Kreatur.",
+    "Alles lässt sich zurücknehmen und danach ändern."
+  ],
+  "rueckschluesse": [
+    "Gegengeprüft an 4 083 gedruckten Kreaturen des Katalogs: Bis auf sieben Sonderfälle kommt jede mit ihren Zahlen wieder heraus.",
+    "Bisher nur mit nachgebauten Antworten geprüft, eine echte Datei braucht deinen Schlüssel.",
+    "Keine neue Frage an dich. Als Nächstes ist eine Rechenprüfung fällig."
+  ]
+}

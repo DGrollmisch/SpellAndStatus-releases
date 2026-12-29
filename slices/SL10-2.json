@@ -1,0 +1,16 @@
+{
+  "titel": "Vermögen mit Tränken und Schriftrollen",
+  "geplant": [
+    "Inventar und Kampagnenbuch sollen Tränke, Schriftrollen und Zauberstäbe beim Vermögen mitrechnen. Bisher zählten sie nicht."
+  ],
+  "ergebnis": [
+    "Das Vermögen einer Figur enthält jetzt auch Tränke, Schriftrollen und Zauberstäbe, Zauberstäbe nach den Ladungen, die noch darin sind.",
+    "Bei Aelarion macht das rund 7.000 GM aus. Er liegt damit genau am Richtwert der Stufe 6.",
+    "Beschädigte Stücke zählen nur noch drei Viertel, wie beim Verkauf.",
+    "Auch das Inventar sagt jetzt, wie viele Zeilen keinen Preis haben."
+  ],
+  "rueckschluesse": [
+    "Ein kleines Paket zwischendurch, weil das Budget für die Monsterkräfte nicht mehr reichte. Die kommen als Nächstes, falls das Release noch wartet.",
+    "Zauberstecken haben weiter keinen Preis, weil ihr Preis an allen ihren Zaubern hängt."
+  ]
+}

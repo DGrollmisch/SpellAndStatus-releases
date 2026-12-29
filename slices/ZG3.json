@@ -1,0 +1,18 @@
+{
+  "titel": "Kampagne, Band 3",
+  "geplant": [
+    "Band 3 der Kampagne wird auf alles Regelhafte durchgesehen: Gegner, Gegenstände, Talente, Fertigkeiten, Merkmale und Sonderregeln. Was fehlt, kommt benutzbar in die App."
+  ],
+  "ergebnis": [
+    "Alles Regelhafte aus Band 3 ist durchgesehen. Gegenstände, Artefakt und neue Monster waren schon da. Gefehlt haben 13 Gegner und Personen.",
+    "Zwei weitere Gegner haben genau die Werte einer vorhandenen Kreatur. Sie stehen nicht doppelt da, die Suche findet sie unter beiden Namen.",
+    "Sieben Kreaturen hatten eine Schadensreduzierung, die ihnen gar nicht gehört. Das ist behoben.",
+    "Rund 250 angeklebte Buchkürzel sind aus den Kräften verschwunden. Doppelte Wissensfertigkeiten stehen auf Deutsch da, legendäre Zauber sind gekennzeichnet.",
+    "Geprüft mit neuen Tests, einer zweiten Rechnung und im Browser gegen Rudgar. Neue Fragen im Fragenkatalog: 0."
+  ],
+  "rueckschluesse": [
+    "Ein Gegner kann schon unter anderem Namen da sein. Der Import vergleicht deshalb jetzt auch die Werte.",
+    "Besondere Waffen der Kreaturen sagen noch nicht, was ihre Eigenschaft bewirkt. Das steht auf der Restliste.",
+    "Als Nächstes kommt Band 4."
+  ]
+}

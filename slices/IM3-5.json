@@ -1,0 +1,18 @@
+{
+  "titel": "Import: neue Figur, Teil 5",
+  "geplant": [
+    "PDF mit lesbarem Text gehen als Text hinaus, das ist billiger. Seiten lassen sich auswählen.",
+    "Mit echten Dateien wird gemessen, was eine Figur kostet."
+  ],
+  "ergebnis": [
+    "PDF mit lesbarem Text gehen als Text an Claude, auch was in Formularfeldern steht. Nur Scans und Seiten ohne Text gehen als Bild.",
+    "Je PDF wählst du die Seiten. Bei mehr als 20 Seiten fragt die App danach, leere Seiten lässt sie weg.",
+    "Ein Haken schickt alle gewählten Seiten als Bild, falls der Text eines Bogens durcheinander gerät.",
+    "PDF, die nur gegen Ändern geschützt sind, lassen sich jetzt auch einlesen.",
+    "Im Browser mit fünf Arten von Seiten, einem Buch und geschützten Dateien durchgespielt."
+  ],
+  "rueckschluesse": [
+    "Gemessen ist noch nichts: Was eine Figur kostet und ob Text so sicher gelesen wird wie das Bild, zeigt erst ein Lauf mit deinem Schlüssel und echten Bögen.",
+    "Die App wird durch den PDF-Leser etwa 0,55 MB größer."
+  ]
+}

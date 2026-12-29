@@ -1,0 +1,17 @@
+{
+  "titel": "Attribute, Zusatzwürfel",
+  "geplant": [
+    "Munition, Faust und natürliche Angriffe bekommen eigene Zusatzwürfel.",
+    "Der Aufstieg kann mehr als +1 auf ein Attribut geben, und jede Klasse kann Zauberplätze bekommen."
+  ],
+  "ergebnis": [
+    "Ihr könnt einstellen, wie viel eine Attributserhöhung gibt und ob ein oder zwei Attribute steigen. Was schon gebucht ist, bleibt.",
+    "Ein eigenes Klassenmerkmal kann einen Text tragen, der an jeder Figur der Klasse steht.",
+    "Eigene Zusatzwürfel gehen jetzt auch an Pfeilen, am zweiten Ende einer Doppelwaffe, an der Faust und an natürlichen Angriffen.",
+    "Geprüft mit neuen Tests und im Browser mit einem Schurken."
+  ],
+  "rueckschluesse": [
+    "Zauberplätze für Klassen ohne Zauber waren zu viel für dieses Fenster. Sie sind jetzt Teil 11, nach dem nächsten Teil der Wünsche.",
+    "Keine neue Frage an euch."
+  ]
+}

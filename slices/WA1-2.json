@@ -1,0 +1,19 @@
+{
+  "titel": "Web-Fassung: Update und Umzug",
+  "geplant": [
+    "Eine neue Fassung ersetzt die alte erst, wenn sie ganz da ist. Die Figuren bleiben.",
+    "Eine Sicherung aus der alten App lässt sich einlesen."
+  ],
+  "ergebnis": [
+    "Die Web-Fassung meldet eine neue Fassung beim Start und unter ⚙ und sagt, was neu ist. Geladen wird nur, was sich geändert hat.",
+    "Bricht das Laden ab, läuft die bisherige Fassung weiter, auch ohne Netz. Der nächste Versuch macht dort weiter.",
+    "Eine Sicherung aus der alten App 2.2.4 kommt vollständig an: vier Figuren verglichen, nichts verloren, nichts geändert.",
+    "Ist die App in zwei Tabs offen, speichern beide und wechseln gemeinsam. Ein neues Passwort der Runde wird beim Update einmal abgefragt.",
+    "Neue Fragen im Fragenkatalog: 0."
+  ],
+  "rueckschluesse": [
+    "Der Umzug aus der alten App geht: dort sichern, hier einlesen, danach die Figuren auffrischen.",
+    "Geprüft ist das nur am Rechner mit Edge. Android und iPhone kommen mit dem Probelauf.",
+    "Veröffentlicht ist nichts."
+  ]
+}

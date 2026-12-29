@@ -1,0 +1,17 @@
+{
+  "titel": "Kreaturen: Regeltexte und Folgen eines Treffers",
+  "geplant": [
+    "Kräfte, die sich viele Monster teilen, werden aus dem Regeltext gelesen und einmal für alle gebaut.",
+    "Dieser Teil bringt die Texte und alles, was einem Treffer sofort folgt."
+  ],
+  "ergebnis": [
+    "112 allgemeine Monsterkräfte stehen mit ihrem Regeltext auf Deutsch und Englisch in der App. An der Karte im Kampf und am ganzen Blatt tippt man sie an.",
+    "Nach einem Treffer zeigt die App, was folgt: Ergreifen, Würgen, Zu-Fall-Bringen, Ziehen, Stoßen und Zerreißen. Sie würfelt gegen den Wert der Figur, setzt den Zustand und zieht den Schaden ab.",
+    "Einen Ringkampf kann das Monster in den nächsten Runden halten und beenden.",
+    "Geprüft an allen gedruckten Werteblöcken und im Browser mit Marilith und Troll gegen zwei Figuren der Runde."
+  ],
+  "rueckschluesse": [
+    "Die allgemeinen Kräfte sind zu viele für ein Paket. Es sind jetzt fünf Teile, als Nächstes kommen Odemwaffe, Trampeln und andere Angriffe auf mehrere Ziele.",
+    "Dabei fiel ein Fehler auf: Eine Hausregel an einer Monsterkraft änderte manchmal den falschen deutschen Text. Er ist behoben."
+  ]
+}

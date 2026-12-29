@@ -1,0 +1,19 @@
+{
+  "titel": "Web-Fassung: Grundlage",
+  "geplant": [
+    "Die App läuft im Browser, auch ohne Netz.",
+    "Die Inhalte sind verschlüsselt und nur mit dem Passwort der Runde lesbar."
+  ],
+  "ergebnis": [
+    "Die App läuft jetzt auch als Webseite im Browser. Beim ersten Öffnen fragt sie nach dem Passwort der Runde, danach nie wieder auf diesem Gerät.",
+    "Einmal geladen (28 MB), startet sie ohne Netz, auch wenn der Browser ganz geschlossen war.",
+    "Ohne Passwort ist nichts lesbar: kein Text, kein Name, kein Dateiname. Das prüft jeder Bau selbst mit rund 5 800 Zaubernamen.",
+    "Bricht das Laden ab, geht es dort weiter, wo es aufgehört hat. Falsches Passwort, fehlendes Netz und voller Speicher werden verständlich erklärt.",
+    "Neue Fragen im Fragenkatalog: 0."
+  ],
+  "rueckschluesse": [
+    "Der Weg über die verschlüsselte Webseite trägt, die Notlösung mit der APK ist bisher nicht nötig.",
+    "Geprüft ist er nur am Rechner mit Edge. Handy und iPhone kommen mit dem Probelauf, bei dem du dabei bist.",
+    "Veröffentlicht ist nichts."
+  ]
+}

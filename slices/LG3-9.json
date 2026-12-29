@@ -3,6 +3,14 @@
   "geplant": [
     "Die verbesserten Fassungen legendärer Zauber lassen sich am Zauberblatt wählen, ziehen ihre Mehrkosten ab und rechnen mit ihren Zahlen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die verbesserten Fassungen legendärer Zauber stehen am Zauberblatt zur Wahl, sobald die Legendenstufe reicht, mit Preis und kurzem Text.",
+    "Die Mehrkosten gehen von selbst von der Legendenkraft ab, und die App rechnet Würfel, Bereich, Dauer, Zustände und Boni der Fassung.",
+    "Mächtige Magische Waffe und Magisches Schutzgewand nehmen in der verbesserten Fassung mehrere oder stärkere Eigenschaften.",
+    "Kreuzfahrers Schneid liegt jetzt auf einer Waffe und rechnet den Schaden gegen böse Externare, die Waffe des Glaubens fragt nach ihrer Eigenschaft."
+  ],
+  "rueckschluesse": [
+    "Die Legende der Runde ist damit fertig. Als Nächstes kommen die Hausregeln.",
+    "Gestaltzauber rechnen ihre Attributsboni weiterhin nur bei der Drachengestalt. Das kommt mit den Zaubern der übrigen Klassen."
+  ]
 }

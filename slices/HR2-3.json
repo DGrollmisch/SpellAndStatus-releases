@@ -1,0 +1,18 @@
+{
+  "titel": "Regelabläufe übersteuern",
+  "geplant": [
+    "Regeln, die ein Ablauf der App voraussetzt, bekommen einen Schalter mit Weg zurück.",
+    "Auch Fertigkeiten lassen sich für alle ändern."
+  ],
+  "ergebnis": [
+    "Unter ⚙ bei den Hausregeln gibt es ein Blatt für Regeln und Fertigkeiten. Was dort geändert wird, gilt für alle Figuren, und jede Zeile geht einzeln zurück.",
+    "Einstellbar ist, auf welchen Stufen Talente und Attribute kommen, wie hoch der Bonus einer Klassenfertigkeit ist und wie viele TP eine Nacht heilt.",
+    "Jede Fertigkeit kann ein anderes Attribut bekommen, auch ungeübt nutzbar sein, ohne Rüstungsmalus zählen oder für alle Klassenfertigkeit sein.",
+    "Im Kampfrausch zeigt die App jetzt genau an den betroffenen Fertigkeiten und über den Zaubern, was nicht geht. Sie sperrt nichts, und die Regel lässt sich abschalten.",
+    "Geprüft mit neuen Tests und im Browser mit einer Probefigur (Barbar und Magier)."
+  ],
+  "rueckschluesse": [
+    "Das Paket war zu groß für ein Fenster. Zustände, Kampfaktionen und Volksmerkmale folgen in Teil 4.",
+    "Kreaturen aus dem Katalog behalten bei Fertigkeiten ihre gedruckten Zahlen."
+  ]
+}

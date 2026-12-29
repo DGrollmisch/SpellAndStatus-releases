@@ -1,0 +1,17 @@
+{
+  "titel": "Rechenprüfung: Ziel gegen Ziel",
+  "geplant": [
+    "Zufällige Kreaturen und Figuren treffen einander. Schaden, Schutz, Immunität und Heilung werden ein zweites Mal gerechnet und verglichen."
+  ],
+  "ergebnis": [
+    "Mehr als 80.000 zufällige Schläge auf Kreaturen und 40.000 auf Figuren wurden ein zweites Mal gerechnet und stimmen überein.",
+    "Wer gegen eine Waffenart immun ist, nimmt davon keinen Schaden mehr. Ein Säbel schadet der Ockergallerte nicht, eine Keule schon.",
+    "Mehrere gedruckte Immunitäten und Resistenzen zählten nicht, etwa Elektrizität bei der Marilith. Jetzt zählen sie.",
+    "Bei Untoten und Konstrukten sagt das Blatt der Trefferpunkte, dass nichttödlicher Schaden nicht wirkt.",
+    "Geprüft mit 9 neuen Tests und im Browser mit Rudgar gegen Ockergallerte und Skelett."
+  ],
+  "rueckschluesse": [
+    "Die Regeln selbst waren richtig. Alle Fehler kamen daher, dass die App einzelne gedruckte Wörter überlas.",
+    "Einige seltene Wörter hinter der Schadensreduzierung liest die App noch nicht, etwa Holz oder Glas. Das kommt mit den Dämonen als Nächstes."
+  ]
+}

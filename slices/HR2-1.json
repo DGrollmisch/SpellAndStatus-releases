@@ -1,0 +1,17 @@
+{
+  "titel": "Klassen für alle ändern",
+  "geplant": [
+    "Messen, was der Spielleiter übersteuern kann, und eine Klasse für die ganze Runde ändern."
+  ],
+  "ergebnis": [
+    "Der Spielleiter kann eine Klasse für alle ändern: Trefferwürfel, Fertigkeitsränge, Angriffsbonus, Rettungswürfe, Klassenfertigkeiten, Waffen, Rüstungen und Zauberliste.",
+    "Auf jeder Stufe lassen sich Merkmale weglassen und dazunehmen, auch von anderen Klassen, dazu Bonustalente.",
+    "Vorhandene Figuren ziehen nach, auch auf hohen Stufen. Eigene Änderungen und gewürfelte Trefferpunkte bleiben, wie sie sind.",
+    "Zurück geht es je Zeile oder in der Liste der Hausregeln unter ⚙.",
+    "Geprüft mit neuen Tests und im Browser mit einem Schurken und einem Kleriker."
+  ],
+  "rueckschluesse": [
+    "Eine Tabelle zeigt jetzt, was sich übersteuern lässt. Es fehlen eigene Klassen, Zustände, Fertigkeiten und Regeln für alle; das kommt in Teil 2 und 3.",
+    "Eine Figur, die erst nach der Regel in die App kommt, zieht bei Trefferpunkten und Merkmalen noch nicht nach."
+  ]
+}

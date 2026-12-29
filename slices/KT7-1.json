@@ -1,0 +1,19 @@
+{
+  "titel": "Fällige Rechenprüfung",
+  "geplant": [
+    "Eingelesene und selbst gebaute Kreaturen gegen Figuren nachrechnen, dazu offene Browserprüfungen."
+  ],
+  "ergebnis": [
+    "36.000 selbst gebaute und 9.000 aus Dateien gelesene Kreaturen wurden ein zweites Mal gerechnet und stimmen jetzt überein.",
+    "NSC mit einer Spielerklasse haben für den ersten Trefferwürfel die volle Zahl, wie es im Buch steht. Vorher war es der Durchschnitt.",
+    "Waffenfinesse zählt auch für Waffen, die man einer Kreatur gibt. Bögen beachten jetzt schwache und starke Schützen richtig.",
+    "Ein Monster mit Klassenstufen aus einer Datei verliert seine eigenen Trefferwürfel nicht mehr. Untote und andere Größen stimmen auch.",
+    "Rüstungen und Schilde stehen nicht mehr unter den Angriffen eines eingelesenen NSC.",
+    "Geprüft mit neuen Tests und im Browser: eine Schützin und ein Oger-Kämpfer gegen Rudgar."
+  ],
+  "rueckschluesse": [
+    "Bei vorhandenen eigenen NSC mit Spielerklasse können die Trefferpunkte um ein paar Punkte steigen, wenn dort keine eigene Zahl steht.",
+    "Die Grundrechnung war richtig. Die Fehler lagen dort, wo zwei Rechenwege zusammenkommen.",
+    "Unterarten wie körperlos oder Schwarm gehen beim Einlesen noch verloren. Das kommt mit den NSC."
+  ]
+}

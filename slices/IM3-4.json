@@ -1,0 +1,18 @@
+{
+  "titel": "Import: neue Figur, Teil 4",
+  "geplant": [
+    "Selbst erfundene Merkmale und Zauberquellen rechnen nach dem Einlesen mit.",
+    "Auf eine Rückfrage kannst du in eigenen Worten antworten."
+  ],
+  "ergebnis": [
+    "Boni von selbst erfundenen Merkmalen, Talenten und Gegenständen rechnen nach dem Einlesen mit. Die Vorschau sagt je Zeile, ob alles, ein Teil oder nichts davon rechnet.",
+    "Zauber am Tag ohne Klasse werden eine eigene Zauberquelle. Was der Bogen dazu nicht sagt, schlägt die App vor und fragt.",
+    "Passt keine Antwort, schreibst du in eigenen Worten, was gemeint ist. Alle Antworten gehen zusammen an Claude, für etwa zwei Cent.",
+    "Mehrere Zauberbücher bleiben getrennt und behalten ihren Namen.",
+    "Im Browser ist eine Magierin mit Segen, Glücksbringer und Gabe durchgespielt, ihre Werte stimmen."
+  ],
+  "rueckschluesse": [
+    "Würfel, Anwendungen am Tag und Boni, die mit der Stufe wachsen, bleiben Text. Dafür braucht es das Formular aus IM6.",
+    "Weiterhin kein echter Lauf: Dafür braucht es deinen Schlüssel und zwei, drei echte Dateien."
+  ]
+}

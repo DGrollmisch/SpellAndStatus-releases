@@ -1,0 +1,9 @@
+{
+  "titel": "Verdeckte Werte im Kampf",
+  "geplant": [
+    "Spieler sehen im Kampf keine Zahlen der Gegner, der Spielleiter keine Trefferpunkte und Verteidigungswerte der Figuren.",
+    "Aufgedeckt wird nur auf Befehl. Fällt ein Gegner, werden seine Trefferpunkte frei."
+  ],
+  "ergebnis": [],
+  "rueckschluesse": []
+}

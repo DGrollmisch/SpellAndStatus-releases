@@ -1,0 +1,20 @@
+{
+  "titel": "Web-Fassung: Generalprobe",
+  "geplant": [
+    "Einmal alles wie am Tag der Veröffentlichung, aber nur auf diesem Rechner.",
+    "Danach steht fest, welcher Stand veröffentlicht werden kann."
+  ],
+  "ergebnis": [
+    "Die Veröffentlichung ist einmal ganz durchgespielt, nur auf diesem Rechner: erst eine Probefassung mit erfundenem Inhalt, dann die echte App an derselben Adresse.",
+    "Ein Werkzeug prüft jede Fassung, bevor sie hinausgeht. Ohne ausdrückliches Ja zeigt es nur an, was es täte.",
+    "Ist das Handy beim Update voll, läuft die alte Fassung weiter, und der Platz zum Speichern der Figuren ist wieder frei.",
+    "Die Prüfung im iPhone-Simulator liegt bereit. Die Liste der Neuerungen beschreibt jetzt die Web-Fassung.",
+    "Der geprüfte Stand ist als Kandidat festgehalten.",
+    "Neue Fragen im Fragenkatalog: 0."
+  ],
+  "rueckschluesse": [
+    "Der nächste Schritt braucht den Nutzer: Probelauf am Hauptrechner, dann sein Handy.",
+    "Der iPhone-Simulator und der Weg zu GitHub sind noch nie wirklich gelaufen, nur nachgestellt.",
+    "Veröffentlicht ist nichts."
+  ]
+}

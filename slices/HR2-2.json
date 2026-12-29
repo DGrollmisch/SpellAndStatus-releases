@@ -1,0 +1,18 @@
+{
+  "titel": "Eigene Klasse anlegen",
+  "geplant": [
+    "Eine eigene Klasse entsteht leer oder als Kopie einer vorhandenen und rechnet wie jede andere."
+  ],
+  "ergebnis": [
+    "Eine eigene Klasse lässt sich anlegen, leer oder abgeleitet von einer gedruckten. Der Weg dorthin steht unter ⚙ bei den Hausregeln und beim Nachlesen einer Klasse.",
+    "Eine abgeleitete Klasse kann alles, was ihr Vorbild kann. Geändert wird nur, was anders sein soll.",
+    "Eine freie Klasse bekommt je Stufe Merkmale beliebiger Klassen und zaubert auf Wunsch wie eine andere, auch mit einem anderen Attribut.",
+    "Eine vorhandene Figur wechselt mit einem Tipp zu einer Klasse, die von ihrer abgeleitet ist, und wieder zurück. Merkmale und Trefferpunkte ziehen nach.",
+    "Auch bei gedruckten Klassen, die zaubern, lassen sich jetzt Zauberplätze und Zauberattribut ändern.",
+    "Geprüft mit neuen Tests und im Browser mit zwei Probefiguren bis Stufe 5 und 4."
+  ],
+  "rueckschluesse": [
+    "Wer eine Klasse ohne Zauber ableitet, kann ihr noch keine Zauberplätze geben. Dafür gibt es die eigene Zauberquelle oder eine freie Klasse.",
+    "Eigene Klassen lassen sich erst löschen, wenn keine Figur sie mehr hat."
+  ]
+}

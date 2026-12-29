@@ -1,0 +1,18 @@
+{
+  "titel": "Figur prüfen, Teil 2",
+  "geplant": [
+    "Nach dem Einlesen aus Dateien vergleicht die App die gedruckten Zahlen gleich mit ihrer Rechnung.",
+    "Der leere Werdegang einer eingelesenen Figur wird auf Wunsch in Stufen aufgeteilt."
+  ],
+  "ergebnis": [
+    "Beim Einlesen aus Dateien liest die App jetzt auch die gedruckten Summen: RK, Rettungswürfe, Angriffe und mehr.",
+    "Die Vorschau sagt, welche Zahl abweicht und woran es vermutlich liegt, zum Beispiel „Auf dem Bogen fehlt: Brustplatte (+6)“.",
+    "Schlägt die App mehr Fertigkeitsränge vor, als die Stufen geben, warnt sie. Ein Haken rechnet ohne Traglast.",
+    "Nach dem Anlegen lassen sich die Stufen mit einem Tipp einzeln in den Werdegang legen."
+  ],
+  "rueckschluesse": [
+    "Drei der vier Testfiguren zeigten zuerst Abweichungen. Bei zweien liest der Import eine Wahl noch nicht mit, das ist notiert.",
+    "Bisher nur mit nachgebauten Antworten geprüft. Ein echter Bogen braucht deinen Schlüssel.",
+    "Keine neue Frage an dich."
+  ]
+}

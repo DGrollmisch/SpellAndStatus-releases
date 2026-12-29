@@ -1,0 +1,19 @@
+{
+  "titel": "Wunsch in eigenen Worten",
+  "geplant": [
+    "Ihr schreibt, was anders sein soll, und die App schlägt die passenden Einträge vor.",
+    "Rückfragen und Vorschau kommen vor dem Übernehmen."
+  ],
+  "ergebnis": [
+    "Unter ⚙ schreibt ihr einen Wunsch in eigenen Worten, für eine Figur oder für alle am Tisch. Claude füllt damit die Formulare der App aus.",
+    "Das geht für Merkmale und Boni, eigene Zauberquellen, Klassen, Zauber, Fertigkeiten und fünf Regeln.",
+    "Fehlt eine Zahl oder ist etwas unklar, fragt die App. Für alle gilt etwas erst, wenn ihr es antippt.",
+    "Vor dem Übernehmen seht ihr, was sich ändert und was die App nicht rechnen kann. Ein Tipp macht alles rückgängig.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Ein echter Lauf mit Claude steht aus, dafür braucht es den Schlüssel.",
+    "Kreaturen, einzelne Gegenstände, Völker und Zustände folgen in Teil 2, nach den übrigen Hausregeln.",
+    "Keine neue Frage an euch."
+  ]
+}

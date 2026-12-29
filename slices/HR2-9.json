@@ -1,0 +1,18 @@
+{
+  "titel": "Volk: Art und Sprachen",
+  "geplant": [
+    "Munition, Faust und natürliche Angriffe bekommen eigene Zusatzwürfel.",
+    "Art und Sprachen eines Volks lassen sich für alle ändern."
+  ],
+  "ergebnis": [
+    "Kreaturenart, Unterarten und Sprachen eines Volks lassen sich für alle ändern. Das gilt sofort für jede Figur, auch bei eigenen Völkern.",
+    "Ein eigenes Volksmerkmal kann einen Text tragen, der an jeder Figur steht.",
+    "Die Waffenvertrautheit eines anderen Volks macht jetzt wirklich geübt, zum Beispiel ein Elf mit der Streitaxt der Zwerge.",
+    "Eigene Völker stehen in der Suche.",
+    "Geprüft mit neuen Tests und im Browser mit einem Schurken."
+  ],
+  "rueckschluesse": [
+    "Zusatzwürfel an Munition, Faust und natürlichen Angriffen waren zu viel für dieses Fenster. Sie sind jetzt Teil 10, nach dem nächsten Teil der Wünsche.",
+    "Keine neue Frage an euch."
+  ]
+}

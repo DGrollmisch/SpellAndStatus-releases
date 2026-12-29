@@ -1,0 +1,17 @@
+{
+  "titel": "Zustände, eigene Zusatzwürfel",
+  "geplant": [
+    "Was ein Zustand außer Zahlen tut, lässt sich für alle ändern.",
+    "Eine Waffe bekommt eigene Zusatzwürfel, auch nur gegen bestimmte Gegner."
+  ],
+  "ergebnis": [
+    "Bei jedem Zustand lässt sich für alle ändern, ob der GE-Bonus auf die RK bleibt, ob GE oder ST als 0 zählt und ob die Bewegung halbiert ist. Das gilt für Figuren und Kreaturen, auch wenn der Zustand schon läuft.",
+    "Eine Waffe nimmt eigene Zusatzwürfel an: mit oder ohne Energieart, bei jedem Treffer, gegen eine Kreaturenart oder mit eigener Bedingung.",
+    "Mit Bedingung stehen die Würfel am Wurfblatt als Haken.",
+    "Geprüft mit neuen Tests und im Browser mit einem Schurken und einem Oger."
+  ],
+  "rueckschluesse": [
+    "Für ein Fenster war Teil 6 zu groß: Das eigene Volk, eigene Merkmale mit Zahlen und die festen Kampflagen sind jetzt Teil 7.",
+    "Keine neue Frage an euch."
+  ]
+}

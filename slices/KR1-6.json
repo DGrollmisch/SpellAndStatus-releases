@@ -1,0 +1,18 @@
+{
+  "titel": "Kreaturen: Kreatur gegen Kreatur",
+  "geplant": [
+    "Kräfte wirken auch, wenn eine Kreatur eine andere trifft, packt oder mit einem Odem erwischt.",
+    "Fertig, wenn ein beschworener Verbündeter genauso getroffen, gepackt und verschlungen werden kann wie eine Figur."
+  ],
+  "ergebnis": [
+    "Greift eine Kreatur an, kann man jetzt auch jede andere Kreatur im Kampf als Ziel wählen. Die App rechnet deren Schutz und Schwächen ein und zieht die Trefferpunkte ab.",
+    "Ergreifen, Verschlingen, Lähmung, Odem und die übrigen allgemeinen Kräfte wirken auf Kreaturen wie auf Figuren.",
+    "Am eigenen Platz kann ein Spieler einen Gegner direkt gegen seine Figur würfeln lassen. Schaden und Zustand landen auf seinem Bogen.",
+    "Geprüft mit zwölf neuen Tests und im Browser, zum Beispiel mit einem Behir, der einen Troll verschlingt, und einem Drachenodem gegen fünf Ziele."
+  ],
+  "rueckschluesse": [
+    "Beim Durchspielen fiel auf: Wechselte man das Ziel, blieb der alte Wurf für das Ergreifen stehen. Das ist behoben.",
+    "Was Untote und Körperlose von Natur aus nicht trifft, steht als Hinweis da. Von selbst zählt es erst mit dem nächsten großen Paket über die Arten.",
+    "Einige kleinere Reste sind in einen siebten Teil gewandert."
+  ]
+}

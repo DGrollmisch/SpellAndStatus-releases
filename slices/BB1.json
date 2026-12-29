@@ -1,0 +1,19 @@
+{
+  "titel": "Bestandsbuch",
+  "geplant": [
+    "Je Buch entsteht eine Liste, was schon in der App ist, was fehlt und was bewusst weggelassen wurde.",
+    "Vor jedem Übertragen wird dort nachgeschlagen, damit nichts doppelt gebaut wird. Ein Test schlägt an, wenn doch etwas doppelt ist."
+  ],
+  "ergebnis": [
+    "Für 17 Bücher steht jetzt eine Liste, was davon in der App ist: 11 873 von 12 594 Einträgen sind da, 192 fehlen. Der Rest bleibt bewusst draußen oder wartet auf eine Antwort.",
+    "Vor jedem Übertragen wird nachgeschlagen, auf Deutsch, Englisch und in anderer Schreibweise.",
+    "Ein Test schlägt an, sobald etwas ein zweites Mal in den Katalog kommt.",
+    "Neun Dinge standen doppelt im Katalog, zum Beispiel der Holzpflock und der Zofenteufel. Sie stehen jetzt einmal da, gespeicherte Figuren ziehen von selbst um.",
+    "Geprüft mit neuen Tests und im Browser mit einer Figur, die noch die alten Einträge trug. Neue Fragen im Fragenkatalog: 2 (Nummer 2 und 3)."
+  ],
+  "rueckschluesse": [
+    "Von den Talenten, Zaubern und Klassen dieser Bücher fehlt nichts. Lücken gibt es vor allem bei Archetypen, sie sind auf die passenden Pakete verteilt.",
+    "Bei 54 legendären Zaubern fehlt der englische Text, er lässt sich nachtragen.",
+    "Als Nächstes kommt Band 1 der Kampagne, er bekommt dieselbe Liste."
+  ]
+}

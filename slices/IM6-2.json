@@ -1,0 +1,19 @@
+{
+  "titel": "Wunsch: Zustand, Waffe, Volk",
+  "geplant": [
+    "Ein Wunsch ändert auch einen Zustand, eine Waffe oder ein Volk.",
+    "Eigene Kräfte mit Anwendungen am Tag bekommen einen Zähler."
+  ],
+  "ergebnis": [
+    "Der Wunsch in eigenen Worten ändert jetzt auch Zustände, Kampfaktionen und Kampflagen, zum Beispiel „Flankieren gibt bei uns +4“.",
+    "Eine eigene Waffe bekommt Zusatzwürfel, auch nur gegen bestimmte Gegner. Ein Volk lässt sich für alle ändern.",
+    "Was ihr mehrmals am Tag könnt, steht mit Zähler in Bereit.",
+    "Eigene Klassen und eigene Völker erkennt der Wunsch beim Namen.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Kreaturen, Kräfte, Talente und Dateien zum Wunsch waren zu viel für einen Schritt und kommen in Teil 3.",
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel.",
+    "Keine neue Frage an euch."
+  ]
+}

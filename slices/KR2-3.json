@@ -1,0 +1,18 @@
+{
+  "titel": "Kreaturen: Zauberresistenz, Regeneration, Dämonen",
+  "geplant": [
+    "Zauberresistenz und Regeneration sollen am Tisch von selbst zählen.",
+    "Dämonen mit ihrem Schutz, ihren Zaubern und dem Herbeizaubern werden im Browser gespielt."
+  ],
+  "ergebnis": [
+    "Die App kennt die Zauberresistenz des Ziels. Nach dem Wurf sagt sie „durchdringt“ oder „ZR hält“, bei Zaubern der Figuren und bei Zaubern der Kreaturen.",
+    "Dämonen können Verstärkung rufen: Chance würfeln, Anzahl würfeln, und die Gerufenen stehen auf dem Kampfbrett.",
+    "Regeneration weiß genauer, was sie aufhält, auch bei Zaubern und legendären Angriffen.",
+    "Seltene Schadensreduzierungen zählen jetzt, etwa die gegen Holz oder Obsidian.",
+    "Geprüft mit 14 neuen Tests und im Browser mit Vrock, Balor und Troll gegen zwei Figuren der Runde."
+  ],
+  "rueckschluesse": [
+    "Die Klauen von Dämonen zählten schon als böse und chaotisch. Dort war nichts zu tun.",
+    "Einige Sätze in den Werteblöcken sind noch englisch. Sie kommen mit der Übersetzung der Kreaturen dran."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "titel": "Hausregeln an Talenten und Merkmalen",
+  "geplant": [
+    "Talente, Merkmale und Wesenszüge lassen sich für die ganze Runde ändern, auch Zahlen hinter einem Schalter.",
+    "Die Zeile einer Figur zeigt, was dort geändert ist, und führt zurück zur Vorlage."
+  ],
+  "ergebnis": [
+    "Am Blatt eines Talents, Merkmals oder Wesenszugs steht jetzt „Für alle ändern“. Dort ändert ihr jede Zahl, Zusatzwürfel wie beim Hinterhältigen Angriff, den SG und schreibt einen eigenen Text dazu.",
+    "Das gilt für alle Figuren, die den Eintrag haben, auch für Schalter wie die Richtsprüche oder Heftiger Angriff.",
+    "Hat jemand eine Zahl nur an seiner Figur geändert, steht das jetzt dort, mit einem Knopf zurück zur Vorlage."
+  ],
+  "rueckschluesse": [
+    "Gegenstände und Kreaturen bekommen eigene Teile, für ein Fenster war das zusammen zu viel.",
+    "Kreaturen rechnen Talente noch wie gedruckt. Das kommt mit Teil 5.",
+    "Eine Zahl, die jemand selbst an seiner Figur geschrieben hat, geht der Hausregel vor."
+  ]
+}

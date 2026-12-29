@@ -5,6 +5,13 @@
     "Zuerst werden gedruckte deutsche Texte zugeordnet, nur der Rest wird maschinell übersetzt und so gekennzeichnet.",
     "Fertig, wenn der Wächter bei den Namen der Kreaturen nichts mehr meldet."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle 4.081 Kreaturen haben jetzt einen deutschen Namen, vorher fehlte er bei rund 2.400.",
+    "665 davon stehen so in deutschen Büchern, zum Beispiel Nachtschlitzer und Balorfürst.",
+    "Rund 1.270 sind maschinell übersetzt. Das steht am Blatt der Kreatur dabei."
+  ],
+  "rueckschluesse": [
+    "In den deutschen Büchern stehen auch die Texte von rund 290 dieser Kreaturen. Die kommen beim nächsten Deutsch-Paket dran.",
+    "Als Nächstes geht es mit den Kräften weiter, die sich viele Monster teilen, falls das Release noch wartet."
+  ]
 }

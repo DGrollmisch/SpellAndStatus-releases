@@ -1,0 +1,17 @@
+{
+  "titel": "Volksmerkmale für alle ändern",
+  "geplant": [
+    "Der Spielleiter gibt einem Volk für alle ein Merkmal dazu oder nimmt eins weg.",
+    "Vorhandene Figuren ziehen nach."
+  ],
+  "ergebnis": [
+    "Ein Volk lässt sich für alle ändern: Größe, Bewegungsrate, Attributsmodifikatoren, Merkmale weg oder dazu, auch Merkmale anderer Völker.",
+    "Vorhandene Figuren ziehen sofort nach und kommen mit einem Tipp zurück. Was an einer Figur selbst geändert ist, bleibt.",
+    "Kommt eine Figur erst später dazu, zeigt „Figuren auffrischen“, dass ihr Hausregeln für Volk oder Klasse fehlen, und gleicht sie an.",
+    "Geprüft mit neuen Tests und im Browser mit einer Elfe und einem Oger-Eintrag."
+  ],
+  "rueckschluesse": [
+    "Ein eigenes Volk und eigene Merkmale mit Zahlen fehlen noch; sie stehen mit den übrigen Resten in Teil 6.",
+    "Keine neue Frage an euch."
+  ]
+}

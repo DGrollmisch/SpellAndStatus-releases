@@ -1,0 +1,20 @@
+{
+  "titel": "Wunsch: Kreatur, Gegenstand",
+  "geplant": [
+    "Ein Wunsch ändert auch Kreaturen, Kräfte und Talente.",
+    "Der Spielleiter kann ohne eigene Figur einen Wunsch schreiben."
+  ],
+  "ergebnis": [
+    "Der Wunsch in eigenen Worten ändert jetzt auch Kreaturen: jede ihrer Art oder als eigene Fassung.",
+    "Waffen und Rüstungen gehen auch, das eigene Stück oder jedes. Ein Volk bekommt oder verliert ein Merkmal.",
+    "An einem Zauber lassen sich auch Reichweite, Dauer und Rettungswurf ändern.",
+    "Der Spielleiter schreibt einen Wunsch ohne Figur, an seinem Platz unter „Regeln“.",
+    "Rückgängig stellt jetzt auch die Reihenfolge der Volksmerkmale wieder her.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Kräfte, Talente und Dateien zum Wunsch waren zu viel für einen Schritt und kommen in Teil 4.",
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel.",
+    "Keine neue Frage an euch."
+  ]
+}

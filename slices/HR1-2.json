@@ -1,0 +1,19 @@
+{
+  "titel": "Hausregeln an Kräften und Boni",
+  "geplant": [
+    "Würfel, SG, Dauer, Reichweite und Text einer Kraft lassen sich für die Runde ändern.",
+    "Auch die Boni, die ein Zauber gibt, werden änderbar.",
+    "Eine Liste zeigt alle Hausregeln der Runde."
+  ],
+  "ergebnis": [
+    "In Bereit öffnet ein Tipp auf die Zahl der Anwendungen die Hausregel einer Kraft. Dort ändert ihr Würfel, SG, Dauer, Reichweite, Bereich und Boni und schreibt einen eigenen Text dazu.",
+    "Das geht auch bei den Segnungen des Kriegspriesters, bei Strahlen der Schulen und bei Einsätzen der Legendenkraft.",
+    "Am Zauberblatt lassen sich jetzt auch die Boni ändern, zum Beispiel Hast mit +2 statt +1 auf Angriffe.",
+    "Unter ⚙ steht eine Liste aller Hausregeln, und jede führt mit einem Tipp zurück zur Vorlage."
+  ],
+  "rueckschluesse": [
+    "Boni, die an einem Schalter hängen, etwa ein Richtspruch, ändert ihr noch am Merkmal der Figur. Das kommt mit Teil 3.",
+    "Hast ändert die Bewegungsrate weiter wie gedruckt, weil sie von der Figur abhängt.",
+    "Danach fehlt vor dem Release nur noch Teil 3."
+  ]
+}

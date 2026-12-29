@@ -1,0 +1,18 @@
+{
+  "titel": "Rechenprüfung: verbesserte Zauber und legendäre Talente",
+  "geplant": [
+    "Zufällige Figuren mit verbesserten Zaubern und legendären Talenten werden gegen eine zweite Rechnung geprüft.",
+    "Was von der Legende noch nicht im Browser gespielt wurde, wird nachgeholt."
+  ],
+  "ergebnis": [
+    "Hast macht jetzt auch den Flug schneller, den ein Zauber gibt. Fliegen und Hast zusammen: 27 m statt 18 m.",
+    "Wer durch Person vergrößern zwei Stufen größer wird, würfelt auch größere Waffenwürfel. Ein Langschwert macht dann 3W6 statt 1W8.",
+    "Rüstung entweihen verbessert jetzt die Rüstung. Vorher gab der Zauber gar keinen Bonus.",
+    "Machen zwei Zauber dieselbe Waffe heilig, zählt der Schaden nur einmal.",
+    "Danach stimmten 3000 zufällige Figuren mit einer zweiten, unabhängigen Rechnung überein."
+  ],
+  "rueckschluesse": [
+    "Zwei der vier Fehler betrafen auch normale Zauber, nicht nur die legendären.",
+    "Viele legendäre Zauber sind weiter nur im Test geprüft und nicht im Browser gespielt. Das kommt in der nächsten Rechenprüfung."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "titel": "Eigenes Handy: Gilt gerade",
+  "geplant": [
+    "Eine Aura lässt sich mit einem Schalter aus- und wieder einschalten, wenn die Figur hinaus- und hineingeht.",
+    "Tragen zwei Leute dasselbe ein, zählt es nur einmal."
+  ],
+  "ergebnis": [
+    "Jeder Effekt hat einen Haken „gilt gerade“. Wer die Aura verlässt, nimmt ihn heraus, und alle Werte stimmen sofort wieder. Die Runden laufen weiter.",
+    "Tragen zwei Leute dasselbe ein, zählt es nur einmal, und die Zeile sagt das.",
+    "Kurze Effekte sagen in Worten, wann sie enden, zum Beispiel „gilt noch in deinem nächsten Zug“.",
+    "Behoben: Was ein Gegner für 1 Runde auslöst, war am eigenen Handy schon vor dem eigenen Zug weg. Jetzt gilt es dort noch.",
+    "23 weitere Kräfte von Kreaturen stehen mit deutschem Namen in der Liste, etwa Odem des Schlafs, Pein und Blick der Furcht.",
+    "Geprüft mit neuen Tests und im Browser mit Rudgar und einem Wolf."
+  ],
+  "rueckschluesse": [
+    "Etwa 180 seltene Kräfte haben noch keinen deutschen Namen. Sie kommen mit der Übersetzung der Kreaturen.",
+    "Als Nächstes prüft eine zweite Rechnung Zauber und Kräfte gegen zufällige Ziele."
+  ]
+}

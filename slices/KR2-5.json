@@ -1,0 +1,19 @@
+{
+  "titel": "Kreaturen: übrige Merkmale der Arten",
+  "geplant": [
+    "Schwärme gegen Zauber auf ein einzelnes Ziel, Texte der Arten zum Antippen und die gesammelten kleinen Punkte."
+  ],
+  "ergebnis": [
+    "Beim Zaubern steht schon bei der Zielwahl, ob der Zauber das Ziel überhaupt erreicht. Einem Schwarm schaden Zauber auf einzelne Kreaturen nicht, und Person festhalten wirkt nur auf Humanoide.",
+    "Ist ein Ziel durch seine Art immun, etwa ein Untoter gegen Bezauberungen, sagt die App das und nennt den Grund. Mit „Trotzdem“ geht es weiter.",
+    "Auf Körperlose wirkt ein Zauber ohne Schaden nur zu 50 %. Die App bietet den Wurf dafür an.",
+    "Wirkt der Zauber nicht oder hält die Zauberresistenz, verschwindet sein Effekt wieder vom Ziel.",
+    "Gegen ein unsichtbares Ziel zählt der Hinterhältige Angriff nicht mehr.",
+    "Die Art jeder Kreatur lässt sich antippen und zeigt die Regeln der Art und der meisten Unterarten.",
+    "Geprüft mit neuen Tests und im Browser mit Aelarion, Arisaya und einem Sukkubus."
+  ],
+  "rueckschluesse": [
+    "37 Unterarten haben ihren Regeltext bisher nur auf Deutsch. Der englische folgt bei den einzelnen Kreaturen.",
+    "Kräfte, die keine Zauber sind, fragen noch nicht nach der Art des Ziels. Das kommt mit der Nachprüfung der Spielleiter-Werkzeuge."
+  ]
+}

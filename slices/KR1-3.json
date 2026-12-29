@@ -1,0 +1,18 @@
+{
+  "titel": "Kreaturen: was ein Treffer mitbringt",
+  "geplant": [
+    "Blutung, Verbrennen, Lebenskraftentzug, Blut saugen, Lähmung, Festklammern und Netze wirken nach einem Treffer weiter.",
+    "Fertig, wenn man sie am Wurfblatt mit einem Tipp auf die Figur legt."
+  ],
+  "ergebnis": [
+    "Unter dem Treffer einer Kreatur steht jetzt, was er mitbringt: Blutung, Feuer, negative Stufen, Attributsschaden oder ein Rettungswurf gegen Lähmung, Betäubung und Ähnliches. Ein Tipp trägt es bei der Figur ein, ein zweiter nimmt es zurück.",
+    "Blutung und Feuer melden sich zu Beginn jedes Zuges der Figur mit ihrem Schaden, bis sie gestillt oder gelöscht sind.",
+    "Blut saugen steht im Ringkampf der Kreatur, das Spinnennetz hat einen eigenen Knopf auf der Karte.",
+    "Geprüft an allen gedruckten Werteblöcken und im Browser mit Ghul, Vampir, Hornteufel, Feuerelementar, Blutmücke und Ogerspinne."
+  ],
+  "rueckschluesse": [
+    "Fester Energieschaden ohne Würfel fehlte bisher am Treffer und zählt jetzt.",
+    "Was im Kampf des Spielleiters passiert, bleibt dort und ändert die Blätter der Figuren nicht.",
+    "Als Nächstes kommen Verschlingen, Anspringen und Felsenwerfen."
+  ]
+}

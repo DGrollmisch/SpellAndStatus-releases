@@ -1,0 +1,19 @@
+{
+  "titel": "Sicherung nach Änderung",
+  "geplant": [
+    "Die App erinnert ans Sichern, wenn sich etwas geändert hat, und nennt Figur, Inventar oder Begegnungen.",
+    "Aus einer Sicherung lassen sich einzelne Teile einspielen, etwa nur die Begegnungen.",
+    "Fertig, wenn ein Treffer im Kampf nicht mahnt, ein Stufenaufstieg schon."
+  ],
+  "ergebnis": [
+    "Die App sagt jetzt genau, was noch in keiner Sicherung steht: etwa „Tyana (Stufe 9), Inventar von Rudgar, 2 Begegnungen“. Ein Tipp sichert. Treffer, verbrauchte Zauber und Rasten mahnen nicht.",
+    "Der Hinweis kommt beim Start, nach einer Rast und nach einem Kampf, nie mittendrin. Kleine Änderungen am Inventar stehen leise da, ab zehn deutlich.",
+    "Aus einer Sicherung holst du einzelne Figuren, Begegnungen, das Kampagnenbuch oder eigene Inhalte dazu, ohne den Rest zu ersetzen. Alle Begegnungen lassen sich als eine Datei teilen.",
+    "Vor einem Update und bevor eine Datei alles ersetzt, wird erst gesichert, wenn etwas Ungesichertes da ist.",
+    "Neue Fragen im Fragenkatalog: 0."
+  ],
+  "rueckschluesse": [
+    "Nach dem Update auf 2.3.0 gilt einmal alles als nicht gesichert, weil die alte Fassung sich nicht merkte, was in der Datei stand.",
+    "Die Anleitung für das iPhone ist eingebaut, aber nur mit Tests geprüft. Am echten Gerät geht das erst mit der Web-Fassung."
+  ]
+}

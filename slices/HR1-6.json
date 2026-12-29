@@ -1,0 +1,17 @@
+{
+  "titel": "Hausregeln an Kreaturen, Teilen",
+  "geplant": [
+    "Kräfte und Talente der Kreaturen lassen sich an Ort und Stelle ändern.",
+    "Beim Teilen gehen die Hausregeln mit."
+  ],
+  "ergebnis": [
+    "An jeder Kreatur könnt ihr SG, Würfel, Einsätze und Text einer Kraft direkt ändern, zum Beispiel Odemwaffe oder Gift. Die Karte im Kampf zeigt die neue Zahl und die alte daneben.",
+    "Eure Hausregeln an Talenten gelten jetzt auch für Monster, zum Beispiel Heftiger Angriff oder Eiserner Wille.",
+    "Wer eine Figur oder Begegnung teilt, schickt die Hausregeln mit. Der Empfänger hakt an, welche davon bei ihm gelten sollen.",
+    "Ein Fehler ist weg: Bei 14 Odemwaffen würfelte die Karte die Pause statt des Schadens."
+  ],
+  "rueckschluesse": [
+    "Zauberfokus und legendäre Talente der Monster folgen den Hausregeln noch nicht. Das kommt mit den allgemeinen Monsterkräften, KR1.",
+    "Als Nächstes kommen die Reste der Hausregeln an Zaubern, HR1 Teil 7. Danach ist das Release dran, zusammen mit dir."
+  ]
+}

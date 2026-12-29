@@ -1,0 +1,18 @@
+{
+  "titel": "Kreaturen: Auren und unsichtbare Angreifer",
+  "geplant": [
+    "Auren wirken auf die, die in ihrer Nähe stehen. Ein unsichtbarer Angreifer bekommt seinen Vorteil, wenn das Ziel ihn nicht sieht."
+  ],
+  "ergebnis": [
+    "Jede Aura mit Rettungswurf, Schaden oder Malus hat einen Knopf auf der Karte der Kreatur und wirkt auf alle, die in der Nähe stehen.",
+    "Trifft jemand einen Dämon mit Unheiliger Aura im Nahkampf, fragt die App gleich nach dem Rettungswurf und trägt den Stärkeschaden ein.",
+    "Das gilt auch für brennende und stachlige Körper, etwa beim Balor.",
+    "Ein unsichtbarer Angreifer bekommt +2, und das Ziel verliert seinen Geschicklichkeitsbonus. Wer ihn sieht, ist davor sicher.",
+    "Rund 50 Auren haben jetzt ihren deutschen Namen.",
+    "Geprüft mit 21 neuen Tests und im Browser mit Balor, Mumie und Hundarchon gegen Rudgar."
+  ],
+  "rueckschluesse": [
+    "Auren, die der eigenen Seite helfen, sind weiter nur Text. Sie kommen bei den einzelnen Kreaturen dran.",
+    "Beim Spielen fiel auf, dass Reflexbewegung auch vor unsichtbaren Angreifern schützt. Das rechnet die App jetzt richtig."
+  ]
+}

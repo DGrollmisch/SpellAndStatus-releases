@@ -1,0 +1,18 @@
+{
+  "titel": "Zustände und Aktionen ändern",
+  "geplant": [
+    "Zustände, Kampfaktionen und Volksmerkmale lassen sich für alle ändern.",
+    "Eine Fertigkeit lässt sich auch nur an einer Figur ändern."
+  ],
+  "ergebnis": [
+    "Die Zahlen jedes Zustands lassen sich für alle ändern, auch neue dazunehmen. Das gilt für Figuren und Kreaturen, auch wenn der Zustand schon läuft.",
+    "Auch Demoralisieren, Finte, Helfen, Stabilisieren und Konzentration haben änderbare Schwierigkeitsgrade und Boni, ebenso Kampflagen wie Zange und Sturmangriff.",
+    "Eine Fertigkeit lässt sich am Bogen nur an einer Figur ändern: Attribut, nur geübt, Rüstungsmalus, Klassenfertigkeit.",
+    "Jede Änderung steht unter ⚙ bei den Hausregeln und geht einzeln zurück.",
+    "Geprüft mit neuen Tests und im Browser mit einem Schurken und einem Oger."
+  ],
+  "rueckschluesse": [
+    "Volksmerkmale für alle brauchen ein eigenes Nachziehen vorhandener Figuren und folgen in Teil 5.",
+    "Vier Kampflagen bleiben vorerst fest, weil Talente ihren Malus mit einer festen Zahl aufheben."
+  ]
+}

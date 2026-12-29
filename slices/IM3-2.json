@@ -1,0 +1,17 @@
+{
+  "titel": "Import: neue Figur, Teil 2",
+  "geplant": [
+    "Ausrüstung, Geld, Zauber, Klassenwahlen und Legende werden beim Einlesen gleich mit angelegt."
+  ],
+  "ergebnis": [
+    "Beim Einlesen einer Figur werden jetzt auch Ausrüstung, Geld, Zauber, Klassenwahlen und Legendenpfad angelegt, nicht nur in der Chronik notiert.",
+    "Unbekannte Gegenstände fragt die App nach oder übernimmt sie mit einem Tipp alle als eigene.",
+    "Der gedruckte Wert zählt: Gibt ein getragenes Stirnband +2 Intelligenz, rechnet die App das nicht doppelt.",
+    "Zauber landen im Buch, bei den bekannten oder als vorbereitet, je nach Klasse.",
+    "Die vier Testfiguren der Runde kommen mit denselben Werten wieder heraus. Im Browser ist eine Magierin mit Legendenstufe 2 durchgespielt."
+  ],
+  "rueckschluesse": [
+    "Auch dieser Teil lief nur mit nachgebauten Antworten. Für den ersten echten Lauf braucht es deinen Schlüssel und zwei, drei echte Dateien.",
+    "Mehrere Zauberbücher werden beim Einlesen zu einem, Behälter gehen verloren. Beides lässt sich danach von Hand ordnen."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "titel": "Kreaturen: was ihre Art nicht trifft",
+  "geplant": [
+    "Untote, Konstrukte, Pflanzen, Schlicke, Elementare, Drachen und Körperlose sollen von selbst gegen das geschützt sein, was ihre Art nicht trifft."
+  ],
+  "ergebnis": [
+    "Die App weiß jetzt, was eine Art nicht trifft. Beißt ein Ghul ein Skelett, steht dort „immun (wie Untote)“ statt eines Rettungswurfs; ein Knopf „Trotzdem“ öffnet ihn wieder.",
+    "Bei Kräften gegen mehrere, etwa Gestank, sind immune Ziele von selbst abgewählt. Auch Figuren zählen, wenn ihr Bogen eine Immunität nennt.",
+    "Körperlose nehmen von gewöhnlichen Waffen keinen Schaden, von magischen Waffen und Energie den halben, von Geisterhafter Berührung den ganzen. Packen und zu Fall bringen kann man sie nicht.",
+    "Geprüft mit 13 neuen Tests und im Browser: Ghul gegen Skelett und Todesalb, Rudgar gegen einen Todesalb (9 Schaden, 4 kommen an)."
+  ],
+  "rueckschluesse": [
+    "Zehn Untote hatten in den Daten keine Untoteneigenschaften, darunter Ghul und Gruftschrecken. Jetzt zählt ihre Art, nicht nur der Druck.",
+    "Das Paket ist größer als ein Fenster und in fünf Teile geschnitten. Als Nächstes kommen untote Figuren und negative Energie, die Untote heilt."
+  ]
+}

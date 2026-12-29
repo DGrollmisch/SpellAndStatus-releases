@@ -1,0 +1,21 @@
+{
+  "titel": "Wunsch: Talente, Kräfte",
+  "geplant": [
+    "Ein Wunsch ändert auch Kräfte einer Klasse und Talente.",
+    "Dateien und Fotos lassen sich an den Wunsch hängen."
+  ],
+  "ergebnis": [
+    "Der Wunsch in eigenen Worten ändert jetzt auch Talente, Klassenmerkmale und Kräfte für alle am Tisch.",
+    "Möglich sind Zahlen, Würfel, Rettungswurf-SG, Dauer, Reichweite und Fläche.",
+    "Wie oft am Tag eine Klassenkraft geht, lässt sich für eine einzelne Figur ändern.",
+    "Gewicht und Preis gehen jetzt bei jedem Gegenstand.",
+    "Die App warnt, wenn ein Wert dadurch nicht mehr mit der Stufe wächst.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Dateien und Fotos zum Wunsch sind noch nicht dabei, sie kommen in Teil 5.",
+    "Bomben und der Bonus des Kampfrauschs gehen noch nicht über den Wunsch.",
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel.",
+    "Keine neue Frage an euch."
+  ]
+}

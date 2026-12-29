@@ -1,0 +1,18 @@
+{
+  "titel": "Eigenes Handy: Das trifft mich",
+  "geplant": [
+    "Jeder trägt am eigenen Handy ein, was auf seine Figur wirkt, auch wenn der Gegner auf einem anderen Gerät steht."
+  ],
+  "ergebnis": [
+    "Oben am Status steht ein Knopf „Das trifft mich“. Eine Suche findet Zustände, Zauber, Auren, Odem, Gifte und Gespeichertes.",
+    "Der Spieler tippt ein, was der Spielleiter ansagt: SG, Schaden, Dauer. Die App würfelt den Rettungswurf mit den eigenen Boni und bietet die Folge zum Anlegen an.",
+    "Die Suche nennt nur die Wirkung, nie das Monster. So verrät die App nichts.",
+    "Beim Zauber eines Mitspielers zählt jetzt dessen Stufe, nicht die eigene.",
+    "Ohne Namen geht es auch: „Rettungswurf ansagen lassen“ nimmt nur Zahlen.",
+    "Geprüft mit neuen Tests und im Browser mit Rudgar, ohne Kreatur auf dem Brett."
+  ],
+  "rueckschluesse": [
+    "Ein Schalter „gilt gerade“ für Auren fehlt noch. Er kommt im nächsten Teil, noch vor dem Release.",
+    "Seltene Kräfte ohne deutschen Namen stehen noch nicht in der Liste."
+  ]
+}

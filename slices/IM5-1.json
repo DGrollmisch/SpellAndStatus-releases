@@ -1,0 +1,17 @@
+{
+  "titel": "Figur aus Dateien aktualisieren",
+  "geplant": [
+    "Dateien aktualisieren eine vorhandene Figur, ohne dass etwas Eigenes verloren geht."
+  ],
+  "ergebnis": [
+    "Ein Charakterbogen als PDF, Foto oder Tabelle lässt sich jetzt neben eine vorhandene Figur legen. Die App zeigt jeden Unterschied mit vorher und nachher, du hakst an, was übernommen wird.",
+    "Neue Stufen, Attribute, Trefferpunkte, Ränge, Talente, Ausrüstung, Geld und Zauber landen auf den Zahlen des Bogens.",
+    "Was im Bogen fehlt, bleibt an der Figur. Ist der Bogen älter, ist nichts angehakt, was an der Figur schon steht. Alles lässt sich zurücknehmen.",
+    "„Figur aktualisieren“ nennt die ungefähren Kosten jetzt vor dem Senden."
+  ],
+  "rueckschluesse": [
+    "Nach Dingen, die die Figur unter demselben Namen schon hat, fragt die App nicht mehr: aus 25 Fragen wurde beim Durchspielen eine.",
+    "Bisher nur mit nachgebauten Antworten geprüft, ein echter Bogen braucht deinen Schlüssel.",
+    "NSC für den Spielleiter kommen mit Teil 2. Keine neue Frage an dich."
+  ]
+}

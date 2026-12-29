@@ -1,0 +1,17 @@
+{
+  "titel": "Hausregeln: Schluss",
+  "geplant": [
+    "Eine Regel kann für alle Stücke oder Kreaturen einer Art gelten.",
+    "Talente lassen sich auch aus der Bibliothek heraus ändern.",
+    "Sätze der App nennen neben einer geänderten Zahl nicht mehr den Druck."
+  ],
+  "ergebnis": [
+    "Ändert ihr ein Stück oder ein Monster, gilt es mit einem Tipp für alle seiner Art. Zum Beispiel macht dann jedes Langschwert 1W10.",
+    "Eure eigenen Stücke ziehen mit. Was ihr von Hand geändert habt, behält seine Zahl.",
+    "Talente und Merkmale lassen sich auch in der Suche ändern, selbst wenn sie noch keine Figur hat."
+  ],
+  "rueckschluesse": [
+    "Die Hausregeln sind fertig. Kleinigkeiten kommen später bei den Wünschen dran.",
+    "Das Release 2.3.0 wartet jetzt auf dich. Bis dahin geht es mit den deutschen Namen der Kreaturen weiter."
+  ]
+}

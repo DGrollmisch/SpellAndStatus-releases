@@ -1,0 +1,15 @@
+{
+  "titel": "Hausregeln: Reste der Zauber",
+  "geplant": [
+    "An Zaubern lässt sich ändern, was bisher noch fehlt, etwa Zustände und die legendäre Fassung."
+  ],
+  "ergebnis": [
+    "An jedem Zauber könnt ihr jetzt auch ändern, welche Zustände er hinterlässt und wie lange. Ihr könnt auch einen neuen dazunehmen, zum Beispiel wirft euer Feuerball Gegner zu Boden.",
+    "Die legendäre Fassung eines Zaubers hat eigene Felder für Würfel und Boni.",
+    "Auch die Bewegungsrate von Hast, der Bonus von Magische Waffe, die Komponenten und die Würfel eines Malus sind änderbar."
+  ],
+  "rueckschluesse": [
+    "Eine Regel für alle Stücke oder Monster einer Art und das Ändern aus der Bibliothek kommen in HR1 Teil 8. Damit sind die Hausregeln fertig.",
+    "Danach ist das Release dran, zusammen mit dir."
+  ]
+}

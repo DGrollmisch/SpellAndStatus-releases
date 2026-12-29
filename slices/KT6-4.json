@@ -1,0 +1,17 @@
+{
+  "titel": "Rechenprüfung: Zauber und Kräfte gegen Ziele",
+  "geplant": [
+    "Zufällige Zauber und Kräfte treffen zufällige Figuren und Kreaturen. Rettungswurf, Schaden und Folgen werden ein zweites Mal gerechnet und verglichen."
+  ],
+  "ergebnis": [
+    "Jeder Zauber der App wurde gegen dreizehn Arten von Kreaturen ein zweites Mal geprüft, dazu 79.000 zufällige Kräfte gegen zufällige Ziele.",
+    "Rettungswurf, Entrinnen, halber Schaden und Schutz stimmen in allen Fällen.",
+    "Dreizehn Zauber sagen jetzt, wen ihr eigener Text ausnimmt. Böswillige Verwandlung etwa wirkt nicht auf körperlose Kreaturen.",
+    "Zauber, die Schwärme, Untote oder Konstrukte ausdrücklich treffen sollen, gelten dort nicht mehr als wirkungslos.",
+    "Geprüft mit 6 neuen Tests und im Browser mit Ijiraq, Todesalb und Rudgar."
+  ],
+  "rueckschluesse": [
+    "Gerechnet wird richtig. Alle Fehler kamen wieder daher, dass die App gedruckte Wörter überlas.",
+    "Einige Zauber fragen von außen noch nach dem falschen ersten Rettungswurf. Das kommt mit der Prüfung am eigenen Handy."
+  ]
+}

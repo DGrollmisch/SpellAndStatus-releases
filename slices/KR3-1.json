@@ -1,0 +1,18 @@
+{
+  "titel": "Legendäre Schablonen für Kreaturen",
+  "geplant": [
+    "Die acht legendären Schablonen sollen an Kreaturen rechnen, Halb-Scheusal wird am vollen Text geprüft."
+  ],
+  "ergebnis": [
+    "Jede Kreatur lässt sich mit ein, zwei Tipps legendär machen: Behände, Arkane, Göttliche, Unbesiegbare und Wilde Legendäre, dazu Legendärer Leichnam, Legendäres Skelett und Legendärer Vampir.",
+    "Die Karte rechnet Legendengrad, HG, Trefferpunkte, Rüstung, Schadensreduzierung und SG aus und sagt bei jeder Zahl, woher sie kommt. Tippst du eine Kraft an, steht ihr Regeltext da.",
+    "Eine Behände Kreatur hat zwei Züge je Runde. Der zweite steht als Zeile an seinem Platz in der Reihenfolge.",
+    "Die Blutung einer Wilden Kreatur wird mit jedem Treffer schlimmer, auch wenn dein Spielleiter sie dir als Code schickt.",
+    "Geprüft mit 16 neuen Tests gegen gut 40 gedruckte legendäre Kreaturen und im Browser mit einem Oger und einem Leichnam.",
+    "Neue Fragen im Fragenkatalog: 1."
+  ],
+  "rueckschluesse": [
+    "Das Paket Schablonen ist in vier Teile geschnitten. 23 von 59 rechnen jetzt.",
+    "Vor dem Release kommen auf Wunsch die sechs Bände der Kampagne dazu, je Band ein eigenes Paket."
+  ]
+}

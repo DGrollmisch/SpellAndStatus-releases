@@ -1,0 +1,17 @@
+{
+  "titel": "Kreaturen: Sinne gegen Tarnung",
+  "geplant": [
+    "Sinne wie Blindsicht oder Wahrer Blick zählen gegen Tarnung und Unsichtbarkeit."
+  ],
+  "ergebnis": [
+    "Trifft ein Angriff ein verschwommenes oder unsichtbares Ziel, bietet die App gleich den Prozentwurf mit der richtigen Chance an.",
+    "Sieht der Angreifer hindurch, etwa mit Wahrem Blick oder Blindsicht, entfällt der Wurf, und die App sagt warum.",
+    "Spiegelbilder täuschen keinen Angreifer mehr, der blind ist, Wahren Blick hat oder das Ziel nicht sieht.",
+    "Das gilt für Kreaturen und Figuren in beide Richtungen.",
+    "Geprüft mit 11 neuen Tests und im Browser mit Babau, Ghast und Unsichtbarem Pirscher gegen Rudgar."
+  ],
+  "rueckschluesse": [
+    "Das Budget reichte nur für ein kleines Paket. Die Auren sind jetzt ein eigenes Paket und kommen als Nächstes.",
+    "Ein unsichtbarer Angreifer bekommt seinen Vorteil noch nicht von selbst. Das kommt mit den Auren."
+  ]
+}

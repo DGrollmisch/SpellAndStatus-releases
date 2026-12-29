@@ -1,0 +1,18 @@
+{
+  "titel": "Gegenstände auffrischen",
+  "geplant": [
+    "„Figuren auffrischen“ bringt auch Inventar und magische Gegenstände auf den heutigen Stand.",
+    "Vorher und nachher stehen nebeneinander. Was du selbst geändert hast, bleibt.",
+    "Fertig, wenn die vier Figuren aus der alten Fassung ohne Verlust durchlaufen."
+  ],
+  "ergebnis": [
+    "„Figuren auffrischen“ bringt jetzt auch Waffen, Rüstungen, Ausrüstung und magische Gegenstände auf den heutigen Stand. Menge, Verbrauch, Notizen und eigene Änderungen bleiben.",
+    "Die vier Figuren aus der alten Fassung laufen ohne Verlust durch. Nur ein Preis bei Arisaya ändert sich.",
+    "Nebenbei behoben: Bei 92 Merkmalen kannte die App die alten Zahlen nicht und hätte sie für selbst geändert gehalten.",
+    "Neue Fragen im Fragenkatalog: 0."
+  ],
+  "rueckschluesse": [
+    "Die Liste der alten Werte veraltet mit jeder Änderung an den Daten. Vor dem Release muss sie neu erzeugt werden, das steht in der Prüfliste.",
+    "Magische Gegenstände ohne Link zum Katalog bleiben, wie sie sind. Bei Aelarion betrifft das vier Stück."
+  ]
+}
