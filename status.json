@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T21:24:12Z",
+  "stand": "2026-12-29T21:25:07Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "RB12 Weltenwundenwanderer",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -183,7 +183,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "RB12 Weltenwundenwanderer",
     "RB13 Teil 1 Figur als Gast",
     "RB13 Teil 2 Mini-Bereit für Verbündete",
     "WZ1 Teil 1 Wesenszüge: Fertigkeiten",
