@@ -1,0 +1,13 @@
+{
+  "titel": "Angriff und Schaden klar",
+  "geplant": [
+    "Angriffswurf und Schadenswurf stehen getrennt, der Schaden nach Quelle und Art."
+  ],
+  "ergebnis": [
+    "Angriff und Schaden werden einzeln gewürfelt.",
+    "Jeder Teil des Rechenwegs ist änderbar."
+  ],
+  "rueckschluesse": [
+    "Die App würfelt am Tisch nie von selbst."
+  ]
+}

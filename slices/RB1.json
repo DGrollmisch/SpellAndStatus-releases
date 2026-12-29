@@ -1,0 +1,13 @@
+{
+  "titel": "Gleiche deutsche Namen",
+  "geplant": [
+    "Waffe und Werkzeug mit gleichem Namen lassen sich unterscheiden."
+  ],
+  "ergebnis": [
+    "Die Waffe heißt „Spitzhacke (Waffe)“, das Werkzeug weiter „Spitzhacke“.",
+    "Drei weitere falsche Doppelnamen sind berichtigt."
+  ],
+  "rueckschluesse": [
+    "281 Ausrüstungsnamen stehen noch wie im Englischen da, ein Teil davon zu Unrecht."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "titel": "Charakterfenster in Seiten",
+  "geplant": [
+    "Übersicht, Kampf, Fertigkeiten, Ausrüstung und Charakterhistorie als eigene Seiten."
+  ],
+  "ergebnis": [
+    "Das Charakterfenster hat fünf Seiten.",
+    "Die Historie zeigt Merkmale als Kacheln in zwei Spalten, farbig nach Art."
+  ],
+  "rueckschluesse": [
+    "Werte und ihre Bearbeitung stehen jetzt beisammen."
+  ]
+}

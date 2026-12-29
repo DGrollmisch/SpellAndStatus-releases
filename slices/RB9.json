@@ -1,0 +1,14 @@
+{
+  "titel": "Rudgars Historie berichtigt",
+  "geplant": [
+    "Ein legendäres Talent steht nur bei seiner Legendenstufe."
+  ],
+  "ergebnis": [
+    "Ein legendäres Talent steht nicht mehr zusätzlich in der Stufenliste.",
+    "Pfadmerkmal und Pfadfähigkeit öffnen beim Antippen ihren Text.",
+    "Von Göttlichkeit berührt steht ganz auf Deutsch da, und die Anzahl am Tag ist änderbar."
+  ],
+  "rueckschluesse": [
+    "Alle übrigen Wesenszüge haben noch keinen deutschen Volltext."
+  ]
+}

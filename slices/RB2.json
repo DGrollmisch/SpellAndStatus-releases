@@ -1,0 +1,14 @@
+{
+  "titel": "Zauberblatt aufgeräumt",
+  "geplant": [
+    "Alles zwischen Kopf und Beschreibung ist zugeklappt, der Knopf zur Fläche ist deutlich.",
+    "Eine Hausregel legt eine Kopie des Zaubers an."
+  ],
+  "ergebnis": [
+    "Am Zauberblatt sind „Am Tisch“ und „Hinzufügen und Hausregel“ zugeklappt.",
+    "Ein Zauber lässt sich als eigene, abgeänderte Kopie anlegen."
+  ],
+  "rueckschluesse": [
+    "Eine Kopie ist ein eigener Zauber, das Original bleibt für alle gleich."
+  ]
+}

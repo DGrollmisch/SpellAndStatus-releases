@@ -1,0 +1,12 @@
+{
+  "titel": "Würfe bei Gefahren",
+  "geplant": [
+    "Gefahren zeigen die Würfe, mit denen man Schaden mindert, etwa Akrobatik beim Sturz."
+  ],
+  "ergebnis": [
+    "Beim Sturz mindert ein Wurf auf Akrobatik den Schaden."
+  ],
+  "rueckschluesse": [
+    "Jede Gefahr nennt jetzt die Würfe, die bei ihr helfen."
+  ]
+}

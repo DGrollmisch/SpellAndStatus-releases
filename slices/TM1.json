@@ -1,0 +1,12 @@
+{
+  "titel": "Anwendungen am Tag ändern",
+  "geplant": [
+    "Jede Zahl der Formel für Anwendungen am Tag lässt sich ändern."
+  ],
+  "ergebnis": [
+    "Bei Fähigkeiten mit Anwendungen am Tag ist jede Zahl der Formel änderbar."
+  ],
+  "rueckschluesse": [
+    "Die Änderung gilt je Figur, für alle Figuren ist sie noch offen."
+  ]
+}

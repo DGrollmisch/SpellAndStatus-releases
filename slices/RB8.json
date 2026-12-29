@@ -1,0 +1,13 @@
+{
+  "titel": "Update erkennt eigene Dateien",
+  "geplant": [
+    "Beim Update einer Figur aus einer Datei fragt die App nicht mehr nach Werten, die sie schon hat."
+  ],
+  "ergebnis": [
+    "Eine Datei der App selbst wird erkannt und direkt übernommen, ohne Schlüssel und ohne Kosten.",
+    "Attribute, die eine Datei nicht nennt, bleiben bei einer vorhandenen Figur, wie sie sind."
+  ],
+  "rueckschluesse": [
+    "Eigene Dateien der App gehören nie in das Lesen mit dem Schlüssel."
+  ]
+}

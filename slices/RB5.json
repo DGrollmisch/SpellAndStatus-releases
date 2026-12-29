@@ -1,0 +1,12 @@
+{
+  "titel": "Einfache Boni gewähren",
+  "geplant": [
+    "Bei den Merkmalen lassen sich einfache Boni an jeder Stelle des Bogens geben, mit Bonusart."
+  ],
+  "ergebnis": [
+    "Ein Kampagnenbonus mit Bonusart zählt sofort mit."
+  ],
+  "rueckschluesse": [
+    "Boni der Spielleitung brauchen keine eigene Regel mehr."
+  ]
+}

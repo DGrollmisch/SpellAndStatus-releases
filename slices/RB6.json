@@ -1,0 +1,12 @@
+{
+  "titel": "Steigerung der Zustände",
+  "geplant": [
+    "Zustände lassen sich nach Steigerung zeigen, als Diagramm."
+  ],
+  "ergebnis": [
+    "Zustände stehen nach ihrer Steigerung geordnet."
+  ],
+  "rueckschluesse": [
+    "Der nächste schlimmere Zustand ist ein Tipp entfernt."
+  ]
+}

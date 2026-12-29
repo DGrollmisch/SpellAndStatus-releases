@@ -1,0 +1,12 @@
+{
+  "titel": "Geführter Stufenaufstieg",
+  "geplant": [
+    "Jede Stufe hat eigene Seiten für ihre Wahlen."
+  ],
+  "ergebnis": [
+    "Jede Stufe hat eigene Seiten für Trefferpunkte, Fertigkeiten, Wahlen und Zauber."
+  ],
+  "rueckschluesse": [
+    "Eine Figur mit höherer Startstufe wird Stufe für Stufe geführt."
+  ]
+}
