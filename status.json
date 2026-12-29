@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T22:47:43Z",
+  "stand": "2026-12-29T22:48:20Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "WZ1 Teil 1 Wesenszüge: Fertigkeiten",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -186,7 +186,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "WZ1 Teil 1 Wesenszüge: Fertigkeiten",
     "KT7 Teil 2 Rechenprüfung",
     "GW1 Waffe der Gottheit ändern",
     "IM7 Teil 2 Zauber, Talente aus Bild",
