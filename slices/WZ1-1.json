@@ -4,6 +4,14 @@
     "Jeder Wesenszug, der eine Fertigkeit verbessert, wird am vollen Text geprüft.",
     "Bonus und Klassenfertigkeit stehen danach am Bogen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "283 Wesenszüge sind einzeln am vollen Text gelesen: aus den Ausbauregeln, den Spielerleitfäden der Kampagnen und dem Götterband.",
+    "Bonus und Klassenfertigkeit stehen am Bogen. Heißt es „eine Fertigkeit nach Wahl“, fragt die App danach.",
+    "Gilt ein Bonus nur in einer Lage, zählt er nicht immer mit. Der Hinweis am Wert nennt jetzt überall, wie viel dort wartet.",
+    "Bei Auftreten, Handwerk und Beruf stehen alle Arten zur Wahl, auch ohne Ränge darin."
+  ],
+  "rueckschluesse": [
+    "483 weitere Wesenszüge mit Fertigkeiten aus den übrigen Bänden folgen in Teil 4.",
+    "Anwendungen am Tag und Sonderregeln dieser Wesenszüge stehen noch als Text da, sie folgen in Teil 3."
+  ]
 }
