@@ -4,6 +4,16 @@
     "Spieler sehen im Kampf keine Zahlen der Gegner, der Spielleiter keine Trefferpunkte und Verteidigungswerte der Figuren.",
     "Aufgedeckt wird nur auf Befehl. Fällt ein Gegner, werden seine Trefferpunkte frei."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Auf der Kampfliste und in der Karte eines Gegners stehen für Spieler keine Zahlen mehr, nur graue Felder. Statt der Trefferpunkte steht dort, wie viel Schaden ihr bisher gemacht habt.",
+    "Ein Tipp auf ein graues Feld fragt nach: einmal ansehen oder offen lassen. An der Karte lässt sich alles aufdecken und wieder verdecken.",
+    "Fällt ein Gegner auf 0, werden seine Trefferpunkte frei. Sagt der Spielleiter etwas anderes, gibt es die Knöpfe „Ist gefallen“ und „Steht noch“.",
+    "Der Spielleiter sieht keine Trefferpunkte, Rüstungsklasse und Rettungswürfe der Figuren, auch nicht im Spickzettel. Verdeckte Würfe zeigen nur die Summe.",
+    "Unter ⚙ lässt sich das für beide Seiten abschalten. Kämpfe, die schon laufen, bleiben offen."
+  ],
+  "rueckschluesse": [
+    "Auf den Wurfblättern stehen die Zahlen der Gegner noch, zum Beispiel ihre Rüstungsklasse beim Angriff. Das kommt in VD3.",
+    "Kräfte und Zauber der Gegner sind vorerst ein einziges graues Feld. Mit VD2 bekommen sie Art und Nummer.",
+    "Keine neue Frage. Gebaut ist nach dem Vorschlag, dass auch die Boni in verdeckten Gruppenwürfen verdeckt sind."
+  ]
 }

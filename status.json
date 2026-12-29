@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T11:20:38Z",
+  "stand": "2026-12-29T11:57:11Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "VD1 Verdeckte Werte im Kampf",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -136,6 +136,7 @@
     "HR2 Teil 9 Volk: Art und Sprachen",
     "IM6 Teil 4 Wunsch: Talente, Kräfte",
     "HR2 Teil 10 Attribute, Zusatzwürfel",
+    "VD1 Verdeckte Werte im Kampf",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
