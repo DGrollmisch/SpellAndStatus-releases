@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T22:15:01Z",
+  "stand": "2026-12-29T22:47:43Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "RB13 Teil 2 Mini-Bereit für Verbündete",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -158,6 +158,7 @@
     "RB11 Führung: Variante, Fertigkeiten",
     "RB12 Weltenwundenwanderer",
     "RB13 Teil 1 Figur als Gast",
+    "RB13 Teil 2 Mini-Bereit für Verbündete",
     "KT7 Teil 3 Rechnen: Hausregeln",
     "IM6 Teil 5 Wunsch: Dateien, Einlesen",
     "IM7 Teil 1 Kreatur aus einem Bild",
@@ -186,6 +187,7 @@
   ],
   "kommend": [
     "WZ1 Teil 1 Wesenszüge: Fertigkeiten",
+    "KT7 Teil 2 Rechenprüfung",
     "GW1 Waffe der Gottheit ändern",
     "IM7 Teil 2 Zauber, Talente aus Bild",
     "WZ1 Teil 2 Wesenszüge: Kampf, Rettung",
@@ -205,7 +207,6 @@
     "DE5 Deutsch: Ausrüstung",
     "DE7 Deutsch: Talente aus Büchern",
     "GS1 Gegenstände nach Sinn",
-    "KT7 Teil 2 Rechenprüfung",
     "SL7b Fallen als Text",
     "MO6 Teil 2 Figuren der Abenteuerpfade",
     "NP1 Teil 7 Prüfung: Talente",

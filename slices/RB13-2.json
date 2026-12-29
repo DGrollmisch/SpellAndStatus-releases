@@ -3,6 +3,14 @@
   "geplant": [
     "Verbündete und Begleiter haben eine kleine Bereit-Seite auf ihrer Karte."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "„⚡ Bereit“ auf der Karte eines Gasts oder Begleiters öffnet seine kleine Bereit-Seite. Deine eigene Ansicht bleibt, wie sie ist.",
+    "Oben stehen TP, Werte und Angriffe, dann Zauber, Kräfte mit Zählern, Tränke und Schriftrollen. Was seltener gebraucht wird, steht eingeklappt unter „Weiteres“.",
+    "Alles, was du dort antippst, geht vom Verbündeten ab: Zauberplatz, Trank, Pfeile, Legendenkraft.",
+    "Eine gewürfelte Heilung lässt sich mit einem Tipp auch auf verletzte Mitstreiter legen."
+  ],
+  "rueckschluesse": [
+    "Schüsse von der Karte eines Verbündeten zogen bisher keine Pfeile ab. Das ist behoben.",
+    "Vertraute, die einen Zauber ihres Meisters überbringen, sind noch nicht durchgespielt."
+  ]
 }
