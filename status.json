@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T21:04:09Z",
+  "stand": "2026-12-29T21:24:12Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "RB11 Führung: Variante, Fertigkeiten",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -155,6 +155,7 @@
     "CG2 Geführter Stufenaufstieg",
     "CG3 Geführte Legendenwerdung",
     "RB10 Volkszauber ändern",
+    "RB11 Führung: Variante, Fertigkeiten",
     "KT7 Teil 3 Rechnen: Hausregeln",
     "IM6 Teil 5 Wunsch: Dateien, Einlesen",
     "IM7 Teil 1 Kreatur aus einem Bild",
