@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T22:14:32Z",
+  "stand": "2026-12-29T22:15:01Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "RB13 Teil 2 Mini-Bereit für Verbündete",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -185,7 +185,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "RB13 Teil 2 Mini-Bereit für Verbündete",
     "WZ1 Teil 1 Wesenszüge: Fertigkeiten",
     "GW1 Waffe der Gottheit ändern",
     "IM7 Teil 2 Zauber, Talente aus Bild",
