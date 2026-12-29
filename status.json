@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T14:04:08Z",
+  "stand": "2026-12-29T14:05:36Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "",
+  "aktuell": "VD4 Gegner erkennen",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -165,7 +165,6 @@
   "kommend": [
     "WA2 Web-Fassung veröffentlichen",
     "RL9 Release 2.3.0",
-    "VD4 Gegner erkennen",
     "IM6 Teil 5 Wunsch: Dateien, Reste",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "KR3 Teil 2 Schablonen: Untote",
