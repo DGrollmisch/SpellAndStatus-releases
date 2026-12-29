@@ -4,6 +4,17 @@
     "Ein Wissenswurf deckt so viele Angaben auf, wie die Regel sagt.",
     "Der Spielleiter kann eine Begegnung verdeckt und mit Decknamen schicken."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Auf der Karte eines Gegners steht „Wissen würfeln“. Die App kennt Fertigkeit und SG, nennt den SG aber nicht. Du deckst so viele Angaben auf, wie der Wurf verdient; welche, sagt der Spielleiter.",
+    "Was ihr gelernt habt, gilt für alle dieser Art, auch in späteren Kämpfen. Unter „Was wir wissen“ und unter ⚙ lässt sich jede Angabe wieder vergessen. TP merkt sich die App nie.",
+    "Der Spielleiter kann eine Begegnung für die Spieler verschicken, mit Decknamen wie „Gestalt im Nebel“. Beute, Fallen und der Name der Begegnung bleiben bei ihm. Wird ein Gegner erkannt, bekommt er seinen Namen.",
+    "Einen verdeckten Zauber erkennst du mit Zauberkunde direkt an seinem Blatt.",
+    "Drei Stellen verraten nichts mehr: der SG eines Gifts, die Immunität eines Gegners gegen Gift und die TP-Stufe bei Zaubern wie Machtwort Betäubung."
+  ],
+  "rueckschluesse": [
+    "Frage 8 ist nach dem Vorschlag gebaut: Gelerntes bleibt, für alle Figuren auf dem Gerät.",
+    "Verdeckt spielen ist damit vollständig (VD1 bis VD4).",
+    "Seit der letzten Rechenprüfung sind über fünfzehn Slices vergangen, darum kommt als Nächstes eine neue (KT7 Teil 3).",
+    "Keine neue Frage."
+  ]
 }
