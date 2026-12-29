@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-29T09:15:11Z",
+  "stand": "2026-12-29T09:16:25Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
-  "eingriff": "",
+  "zustand": "wartet",
+  "eingriff": "Probelauf der Web-Fassung veröffentlichen?",
   "aktuell": "WA2 Web-Fassung veröffentlichen",
   "fertig": [
     "DE1 Wächter gegen Englisch",
