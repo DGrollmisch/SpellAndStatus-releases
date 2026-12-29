@@ -1,0 +1,19 @@
+{
+  "titel": "Rechenprüfung Hausregeln",
+  "geplant": [
+    "Zufällige Hausregeln an Klassen, Völkern und Zuständen gegen eine zweite Rechnung.",
+    "Verdecktes Spiel mit zufälligen Gegnern: Es darf keine Zahl durchrutschen."
+  ],
+  "ergebnis": [
+    "Über 1 600 gewürfelte Figuren mit Hausregeln an Klasse, Volk, Zustand und Fertigkeit stimmen mit einer zweiten Rechnung überein. Regeln kommen und gehen, ohne etwas zurückzulassen.",
+    "Behoben: Eine zurückgenommene Klassenregel legte bei Figuren wie Rudgar und Arisaya ein Merkmal doppelt an oder nahm ein gleichnamiges eigenes mit.",
+    "Behoben: Nimmt der Tisch nur den KMB-Malus eines Zustands weg, fällt er jetzt wirklich weg.",
+    "Verdecktes Spiel: Drei Stellen verrieten etwas, nämlich der Willenswurf neben „fokussierte Energie“, die Bewegungsrate bei Hast und dass eine Kreatur graben kann. Alle drei sind zu.",
+    "Wer eine verdeckte Begegnung übernimmt, kommt mit „Zum Kampfbrett“ gleich in den Kampf. Vorher waren es vier Tipps."
+  ],
+  "rueckschluesse": [
+    "Fehler lagen wieder dort, wo zwei Wege zusammenkommen: Figuren ohne Stufenprotokoll und Regeln, die eins voraussetzen.",
+    "Der neue Test zeichnet jede Karte zweimal, einmal mit anderen verdeckten Werten. Er findet auch Verrat ohne Zahl und bleibt als Wächter.",
+    "Als Nächstes kommen Dateien zum Wunsch (IM6 Teil 5). Keine neue Frage."
+  ]
+}

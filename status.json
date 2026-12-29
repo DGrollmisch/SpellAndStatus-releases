@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T16:24:03Z",
+  "stand": "2026-12-29T16:24:56Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "Hausregel-Kopie, Gefahren",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -140,7 +140,7 @@
     "VD2 Kräfte und Zauber verdeckt",
     "VD3 Würfe ohne Zielwert",
     "VD4 Gegner erkennen",
-    "KT7 Teil 3 Rechenprüfung, eingeschoben…",
+    "KT7 Teil 3 Rechnen: Hausregeln",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
@@ -167,7 +167,6 @@
   "kommend": [
     "WA2 Web-Fassung veröffentlichen",
     "RL9 Release 2.3.0",
-    "KT7 Teil 3 Rechenprüfung, eingeschoben…",
     "IM6 Teil 5 Wunsch: Dateien, Reste",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "KR3 Teil 2 Schablonen: Untote",
@@ -328,6 +327,7 @@
     "KT7",
     "KT7-1",
     "KT7-2",
+    "KT7-3",
     "KT8",
     "LD1",
     "LD1-1",
@@ -439,7 +439,5 @@
     "ZG4",
     "ZG5",
     "ZG6"
-  ],
-  "haupt": "",
-  "neben": "Hausregel-Kopie, Gefahren"
+  ]
 }
