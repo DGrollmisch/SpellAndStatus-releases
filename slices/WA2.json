@@ -5,12 +5,12 @@
     "Geprüft wird auf einem Android-Handy, im iPhone-Simulator und bis Silvester auf einem echten iPhone."
   ],
   "ergebnis": [
-    "Die Web-Fassung 2.3.0 ist online, verschlüsselt und nur mit Passwort lesbar.",
+    "Die Web-Fassung ist online, verschlüsselt und nur mit Passwort lesbar, inzwischen als 2.3.3.",
     "Die Probe lief auf einem Android-Handy und im iPhone-Simulator.",
     "Figuren anlegen, ändern, wechseln und neu starten ist an der echten Adresse geprüft."
   ],
   "rueckschluesse": [
     "Auf dem iPhone öffnete sich die App zuerst nicht. Das ist behoben.",
-    "Es fehlen noch der Umzug der Figuren und ein echtes iPhone."
+    "Ein echtes iPhone ist noch nicht geprüft."
   ]
 }

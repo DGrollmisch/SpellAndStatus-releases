@@ -4,6 +4,14 @@
     "Der Schritt Attribute zählt die gewählte Variante eines Volksmerkmals mit.",
     "Beim Aufstieg stehen von Anfang an alle Fertigkeiten da."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die Abstammung eines Aasimar ändert jetzt die Attribute, in der Führung und auf dem Bogen.",
+    "Auch drei Merkmale von Wechselbalg, Kitsune und Rankenlesnik tauschen die Attribute richtig.",
+    "In der Führung und in der Historie zeigen Volksmerkmale, was sie bringen.",
+    "Beim Aufstieg stehen alle Fertigkeiten da, Klassenfertigkeiten sind markiert. Der Filter bleibt gemerkt."
+  ],
+  "rueckschluesse": [
+    "Die Völker waren schon geprüft, die Zahlen standen nur nicht in der Führung.",
+    "Wesenszüge sind noch nie nach Sinn geprüft worden. Das ist jetzt als WZ1 eingeplant."
+  ]
 }
