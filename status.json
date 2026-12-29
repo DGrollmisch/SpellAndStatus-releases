@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T20:10:27Z",
+  "stand": "2026-12-29T20:12:08Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "",
+  "aktuell": "RB10 Volkszauber ändern",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -182,7 +182,6 @@
   "kommend": [
     "WA2 Web-Fassung veröffentlichen",
     "RL9 Release 2.3.0",
-    "RB10 Volkszauber ändern",
     "RB11 Führung: Variante, Fertigkeiten",
     "RB12 Weltenwundenwanderer",
     "RB13 Teil 1 Figur als Gast",
