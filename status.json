@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T16:26:53Z",
+  "stand": "2026-12-29T16:31:31Z",
   "rechner": "Rechner 1",
   "zustand": "wartet",
   "eingriff": "Figuren der Mitspieler umziehen",
-  "aktuell": "IM6 Teil 5 Wunsch: Dateien, Reste",
+  "aktuell": "IM6 Teil 5 Wunsch: Dateien, Reste + Zustände, dann Aelarion",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -438,5 +438,7 @@
     "ZG4",
     "ZG5",
     "ZG6"
-  ]
+  ],
+  "haupt": "IM6 Teil 5 Wunsch: Dateien, Reste",
+  "neben": "Zustände, dann Aelarion"
 }
