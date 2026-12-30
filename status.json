@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T20:50:32Z",
+  "stand": "2026-12-30T20:57:59Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM6 Teil 21 Verschicken: Reste",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -217,7 +217,8 @@
     "IM6 Teil 18 Wachsende Werte",
     "IM6 Teil 19 Kreaturen: übrige Reste",
     "IM6 Teil 20 Wunsch: Zahlen der Figur",
-    "KT8 Teil 7 Rechnen: Zauber, Rest"
+    "KT8 Teil 7 Rechnen: Zauber, Rest",
+    "IM6 Teil 21 Verschicken: Reste"
   ],
   "kommend": [
     "IM6 Teil 22 Waffen, eigene Zauber",
