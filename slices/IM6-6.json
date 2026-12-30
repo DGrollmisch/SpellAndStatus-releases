@@ -1,9 +1,20 @@
 {
-  "titel": "Wunsch: Kreaturen, Reste",
+  "titel": "Wunsch: Kreaturen",
   "geplant": [
     "Ein Wunsch kann ändern, was eine Kreatur kann, etwa Regeneration oder Bewegung.",
     "Viele Hausregeln aus einer Datei gelten mit einem Tipp für alle."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Ein Wunsch in eigenen Worten ändert jetzt auch, was eine Kreatur kann: Regeneration, Immunitäten, Resistenzen, Sinne, Bewegung, Talente und Fertigkeiten.",
+    "Das gilt für jede Kreatur dieser Art oder nur für eine eigene Fassung. Von Hand geht dasselbe beim Ändern einer Kreatur.",
+    "Bei vielen Hausregeln auf einmal genügt ein Tipp auf „Alle für alle am Tisch“.",
+    "Fehlen mehrere Zahlen, fragt die App jede einzeln und nennt, wofür sie ist.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Der Rest des Pakets ist ein eigenes Fenster: Kräfte ohne Zahl, Kreaturen, die schon kämpfen, Vertraute und Zähler bei Begleitern.",
+    "Als Nächstes kommen Wesenszüge mit Anwendungen am Tag und Sonderregeln.",
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel.",
+    "Keine neue Frage an euch."
+  ]
 }

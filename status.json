@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T04:03:10Z",
+  "stand": "2026-12-30T04:31:21Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM6 Teil 6 Wunsch: Kreaturen, Reste",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -170,6 +170,7 @@
     "WZ1 Teil 2 Wesenszüge: Kampf, Rettung",
     "IM7 Teil 4 Eigener Zauber aus Bild",
     "IM7 Teil 3 Fehlendes auf die Liste",
+    "IM6 Teil 6 Wunsch: Kreaturen",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
@@ -195,6 +196,7 @@
   ],
   "kommend": [
     "WZ1 Teil 3 Wesenszüge: Sonderregeln",
+    "IM6 Teil 7 Wunsch: Reste",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "KR3 Teil 2 Schablonen: Untote",
     "KR3 Teil 3 Schablonen: Lebende",
@@ -310,6 +312,7 @@
     "IM6-4",
     "IM6-5",
     "IM6-6",
+    "IM6-7",
     "IM7-1",
     "IM7-2",
     "IM7-3",
