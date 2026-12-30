@@ -1,9 +1,18 @@
 {
-  "titel": "Eigener Zauber, Reste",
+  "titel": "Eigener Zauber, Wirkungen und legendär",
   "geplant": [
     "Eigene Zauber mit Zuständen je Wirkung, Kosten je Einheit und legendärer Fassung.",
     "Größere Mutagene und die übrigen Lieder als Effekt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Jede Wirkung eines eigenen Zaubers kann eigene Zustände, Boni und Strahlen haben. Was du nach dem Wirken wählst, gilt sofort am Ziel.",
+    "Ein eigener Zauber kann eine legendäre Fassung haben, mit eigenen Würfeln, eigener Dauer, Zuständen und Boni. Du wirkst sie mit Legendenkraft wie jede gedruckte.",
+    "Materialkosten gehen auch je TW, je Zauberstufe oder je Kreatur.",
+    "Das alles geht von Hand und beim Einlesen aus einem Bild."
+  ],
+  "rueckschluesse": [
+    "Das Paket war zu groß für ein Fenster. Die größeren Mutagene und die übrigen Lieder kommen in Teil 25.",
+    "Zahlen, die von der Legendenstufe abhängen, stehen noch nur im Text.",
+    "Gespielt wurde mit nachgebauten Antworten, ein echter Lauf mit Schlüssel fehlt noch."
+  ]
 }

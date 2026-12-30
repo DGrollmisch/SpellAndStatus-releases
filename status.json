@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T22:49:45Z",
+  "stand": "2026-12-30T23:05:37Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM6 Teil 24 Eigener Zauber: Reste",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -221,11 +221,13 @@
     "IM6 Teil 21 Verschicken: Reste",
     "IM6 Teil 22 Waffen, eigene Zauber",
     "IM6 Teil 23 Lieder, Mutagen, Blutwut",
-    "WZ1 Teil 6 Wesenszüge: kleinere Mali"
+    "WZ1 Teil 6 Wesenszüge: kleinere Mali",
+    "IM6 Teil 24 Eigener Zauber: Reste"
   ],
   "kommend": [
     "KT8 Teil 9 Rechnen: Hausregeln, Rest",
     "WZ1 Teil 7 Wesenszüge: zweite Wahl",
+    "IM6 Teil 25 Kräfte als Effekt",
     "KT8 Teil 11 Rechnen: Kreaturen, Rest",
     "WZ1 Teil 8 Wesenszüge: Zauber",
     "KT8 Teil 12 Rechnen: Zauber, Lagen",
@@ -355,6 +357,7 @@
     "IM6-22",
     "IM6-23",
     "IM6-24",
+    "IM6-25",
     "IM6-3",
     "IM6-4",
     "IM6-5",
