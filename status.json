@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T13:24:27Z",
+  "stand": "2026-12-30T13:30:57Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT8 Teil 6 Rechnen: Kreaturen, Rest",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -210,6 +210,7 @@
   "kommend": [
     "IM6 Teil 11 Begleiter: Reste",
     "IM6 Teil 12 Einlesen: übrige Reste",
+    "KT8 Teil 10 Rechenprüfung am Handybild,…",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
     "KT8 Teil 7 Rechnen: Zauber, Rest",
     "KT8 Teil 9 Rechnen: Hausregeln, Rest",

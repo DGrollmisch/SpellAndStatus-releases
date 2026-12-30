@@ -1,8 +1,18 @@
 {
-  "titel": "Rechenprüfung am Handybild: Kreaturen, Rest",
+  "titel": "Rechenprüfung am Handybild: Rüstung der Kreaturen, untote Figur",
   "geplant": [
     "Auren, Verschlingen, Immunitäten, untote Figuren und die Karten der Schablonen werden am Handybild nachgespielt, soweit das noch fehlt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Mehr Geschicklichkeit hebt die Rüstungsklasse einer Kreatur nur noch so weit, wie ihre Rüstung es zulässt. Das betrifft rund 980 Kreaturen, etwa unter Katzenhafter Anmut.",
+    "Wird einer Kreatur die Rüstung abgenommen, zählt ihre volle Geschicklichkeit wieder.",
+    "Entfesselungskunst und andere nicht gedruckte Fertigkeiten einer gerüsteten Kreatur haben jetzt den Rüstungsmalus.",
+    "Die vier Zauber „Wunden verursachen“ haben für Untote jetzt einen Knopf, der die Heilung würfelt.",
+    "Alle Kreaturen des Katalogs wurden mit einer zweiten Rechnung verglichen, dazu 7 000 zufällig veränderte."
+  ],
+  "rueckschluesse": [
+    "Die Karte einer Kreatur und die Zeilen unter ihrem Effekt können sich widersprechen, deshalb werden immer beide angesehen.",
+    "Die übrigen Lagen sind als KT8 Teil 10 herausgelöst.",
+    "Als Nächstes kommt IM6 Teil 11."
+  ]
 }
