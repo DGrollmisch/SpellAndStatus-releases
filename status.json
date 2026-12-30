@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T05:08:44Z",
+  "stand": "2026-12-30T05:33:27Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "KT8 Rechenprüfung",
+  "aktuell": "KT8 Teil 1 Rechnen: Wesenszüge",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -197,6 +197,7 @@
   ],
   "kommend": [
     "IM6 Teil 7 Wunsch: Reste",
+    "KT8 Teil 2 Rechnen: am Handybild",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "WZ1 Teil 5 Wesenszüge: Sonderregeln und…",
     "KR3 Teil 2 Schablonen: Untote",
@@ -370,6 +371,8 @@
     "KT7-2",
     "KT7-3",
     "KT8",
+    "KT8-1",
+    "KT8-2",
     "LD1",
     "LD1-1",
     "LD1-2",
