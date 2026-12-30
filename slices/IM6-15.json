@@ -1,9 +1,16 @@
 {
-  "titel": "Einlesen: übrige Reste",
+  "titel": "Einlesen: Zähler, Zusatzwürfel, eigene Waffen",
   "geplant": [
-    "Eigene Einträge lassen sich einzeln verschicken.",
     "Eine eingelesene Figur bekommt Zusatzwürfel und Zähler."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Erfundene Talente, Wesenszüge und Gegenstände mit „2/Tag“ haben nach dem Einlesen einen Zähler.",
+    "Waffen bekommen die Zusatzwürfel, die der Bogen nennt, auch „nur gegen Untote“.",
+    "Eine erfundene Waffe rechnet mit den Würfeln und dem kritischen Treffer aus ihrer Angriffszeile.",
+    "Steigen am Tisch zwei Attribute auf einmal, trägt „Figur aktualisieren“ beide ein."
+  ],
+  "rueckschluesse": [
+    "Was eine gedruckte Eigenschaft der Waffe schon würfelt, zählt nicht doppelt.",
+    "Eigene Einträge einzeln verschicken und die übrigen Reste sind jetzt IM6 Teil 16."
+  ]
 }
