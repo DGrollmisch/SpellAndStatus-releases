@@ -3,6 +3,16 @@
   "geplant": [
     "Talente, Immunitäten und Zauberresistenz eines Begleiters aus einem Werteblock zählen auf seinem Bogen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die Talente eines Vertrauten aus einem Werteblock zählen jetzt. Ein Quasit hat mit Verbesserter Initiative +6.",
+    "Schadensreduzierung und Immunitäten eines Begleiters stehen bei der Abwehr und wirken bei Treffern, Gift und Zuständen.",
+    "Schnelle Heilung und Regeneration eines Begleiters haben im Kampf einen Knopf.",
+    "Volksboni auf Fertigkeiten kommen beim Tiergefährten an. Gelten sie nur manchmal, steht das als Hinweis dabei, auf Deutsch.",
+    "Über 3 300 gedruckte Fertigkeitswerte und mehr als 1 000 Schadensreduzierungen wurden nachgerechnet."
+  ],
+  "rueckschluesse": [
+    "Begleiter, die es schon gibt, bekommen das über „Anderes Tier“ mit derselben Kreatur.",
+    "Startwerte und Aufstieg aus einem Bild sind als IM6 Teil 13 herausgelöst.",
+    "Als Nächstes kommt IM6 Teil 12."
+  ]
 }
