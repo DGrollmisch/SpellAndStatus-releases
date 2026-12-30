@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T18:19:50Z",
+  "stand": "2026-12-30T18:29:09Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM6 Teil 17 Einlesen: übrige Reste",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -212,9 +212,12 @@
     "IM6 Teil 15 Einlesen: Zähler, Waffen",
     "IM6 Teil 16 Einträge verschicken",
     "KT8 Teil 10 Rechnen: Auren, Unsichtbares",
-    "IM6 Teil 13 Tiergefährte aus einem Bild"
+    "IM6 Teil 13 Tiergefährte aus einem Bild",
+    "IM6 Teil 17 Zauber: mehrere Wirkungen"
   ],
   "kommend": [
+    "IM6 Teil 18 Wachsende Werte",
+    "IM6 Teil 19 Einlesen: übrige Reste",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
     "KT8 Teil 7 Rechnen: Zauber, Rest",
     "KT8 Teil 9 Rechnen: Hausregeln, Rest",
@@ -336,6 +339,8 @@
     "IM6-15",
     "IM6-16",
     "IM6-17",
+    "IM6-18",
+    "IM6-19",
     "IM6-2",
     "IM6-3",
     "IM6-4",

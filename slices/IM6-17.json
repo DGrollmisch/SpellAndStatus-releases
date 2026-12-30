@@ -1,9 +1,19 @@
 {
-  "titel": "Einlesen und Wunsch: übrige Reste",
+  "titel": "Eigener Zauber mit mehreren Wirkungen",
   "geplant": [
     "Eigene Zauber können mehrere Wirkungen haben.",
-    "Anwendungen am Tag können mit der Stufe wachsen."
+    "Ein Bild wird auch mit einer Hausregel verglichen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Ein eigener Zauber kann mehrere Wirkungen haben, etwa Lebende heilen oder Untote schädigen. Beim Wirken wählst du.",
+    "Jede Wirkung hat eigene Würfel, einen eigenen Angriff und auf Wunsch einen eigenen Rettungswurf.",
+    "Materialkosten in Gold und ein Zuschlag auf den SG sind eigene Felder und rechnen mit.",
+    "Spielt ihr einen Zauber mit Hausregel, sagt die App, ob das Bild der Hausregel, dem Katalog oder keinem von beiden entspricht."
+  ],
+  "rueckschluesse": [
+    "Bisher bot die App einen Zauber mit Hausregel als neuen eigenen Zauber an. Das ist behoben.",
+    "Zustände und Boni gelten weiter für den ganzen Zauber, nicht je Wirkung.",
+    "Gespielt wurde mit nachgebauten Antworten, ein echter Lauf mit Schlüssel fehlt noch.",
+    "Der Rest beim Einlesen ist geteilt: Als Nächstes kommen Werte, die mit der Stufe wachsen."
+  ]
 }

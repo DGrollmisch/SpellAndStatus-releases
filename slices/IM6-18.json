@@ -1,0 +1,9 @@
+{
+  "titel": "Wachsende Werte beim Einlesen",
+  "geplant": [
+    "Anwendungen am Tag können mit der Stufe wachsen.",
+    "Unregelmäßige Reihen werden erkannt, etwa +1 auf Stufe 3 und +2 auf Stufe 7."
+  ],
+  "ergebnis": [],
+  "rueckschluesse": []
+}
