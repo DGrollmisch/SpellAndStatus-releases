@@ -4,6 +4,16 @@
     "Begleiter aus einem Bild bekommen Zähler, auch Vertraute werden möglich.",
     "Die App vergleicht mehr von dem, was auf einem Bild steht, mit ihrem Katalog."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Jede Kreatur kann jetzt Vertrauter werden, aus dem Katalog oder aus einem Bild. Ihre gedruckten Fertigkeiten und Resistenzen gelten, Trefferpunkte und Rettungswürfe kommen vom Meister.",
+    "Was ein Begleiter nur so oft am Tag kann, hat auf „Bereit“ einen Zähler. Das gilt auch für seine zauberähnlichen Fähigkeiten.",
+    "Für ein eigenes Tier trägst du den Aufstieg selbst ein: Stufe, Größe, natürliche Rüstung und Attribute.",
+    "Kennt der Katalog eine Kreatur schon, vergleicht die App jetzt auch Immunitäten, Fertigkeiten, Talente und Kräfte mit dem Bild.",
+    "Geprüft mit neuen Tests und im Browser, Bilder nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Neue Angriffe und Kräfte per Wunsch und die übrigen Reste bekommen ein eigenes Paket (IM6 Teil 9).",
+    "Als Nächstes kommt die Rechenprüfung der Kreaturen (KT8 Teil 3).",
+    "Keine neue Frage an euch."
+  ]
 }
