@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T18:29:09Z",
+  "stand": "2026-12-30T18:40:53Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "IM6 Teil 18 Wachsende Werte",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -216,7 +216,6 @@
     "IM6 Teil 17 Zauber: mehrere Wirkungen"
   ],
   "kommend": [
-    "IM6 Teil 18 Wachsende Werte",
     "IM6 Teil 19 Einlesen: übrige Reste",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
     "KT8 Teil 7 Rechnen: Zauber, Rest",
