@@ -4,6 +4,16 @@
     "Was bei Kreaturen bisher nur im Test geprüft ist, wird am Handybild nachgespielt: Auren, Verschlingen, Immunitäten, Schablonen.",
     "Die zweite Rechnung lernt zweite und dritte Angriffe und den Schaden nach Größe."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "10 000 zufällig umgebaute Kreaturen: Zahl der Angriffe, Schadenswürfel, Schadensreduzierung, Zauber und Bewegung stimmen jetzt überall mit der Rechnung aus den Regeln überein.",
+    "Bekommt eine Kreatur Klassenstufen, greift nur noch die erste Waffe öfter an. Bisher bekam auch die Waffe der anderen Hand zusätzliche Angriffe.",
+    "Das Niederstrecken einer infernalischen oder himmlischen Kreatur folgt ihrem Charisma, auch wenn du es von Hand änderst.",
+    "Klauen einer Schablone zählen, wenn sie besser sind als die eigenen, und legendäre Vampire und Leichname behalten die richtige Schadensreduzierung.",
+    "Ein Heilzauber gegen Untote wird jetzt als Schaden mit Rettungswurf angesagt, nicht mehr als Heilung. Das andere Gerät übernimmt ihn richtig."
+  ],
+  "rueckschluesse": [
+    "Fehler steckten wieder dort, wo zwei Änderungen an einer Kreatur aufeinandertreffen.",
+    "Ein großer Teil der alten Punkte ist noch nicht am Handybild gespielt. Er ist als KT8 Teil 6 herausgelöst.",
+    "Als Nächstes kommen die Reste der Hausregeln (HR2 Teil 11). Keine neue Frage."
+  ]
 }
