@@ -3,6 +3,16 @@
   "geplant": [
     "Ein Bild mit gedruckten Startwerten und Aufstieg wird zum Tiergefährten, der mit der Stufe wächst."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Ein Bild mit den gedruckten Startwerten und dem Aufstieg eines Tiergefährten wird ein Begleiter, der mit der Stufe wächst.",
+    "Das geht neben einem Werteblock und auch, wenn nur diese beiden Absätze im Bild stehen.",
+    "Alle 58 gedruckten Tiergefährten kommen beim Einlesen genauso heraus wie in der Liste der App.",
+    "Kennt die App das Tier schon, zeigt sie nur, was im Bild anders ist, mit altem und neuem Wert."
+  ],
+  "rueckschluesse": [
+    "„Biss oder Schwanzschlag“ wäre beim Krokodil zu zwei Angriffen zugleich geworden. Das ist behoben.",
+    "Beim Begleiter zählen nur die Werte für Tiergefährten, die Kräfte des wilden Tiers bleiben zurück.",
+    "Gespielt wurde mit nachgebauten Antworten, ein echter Lauf mit Schlüssel fehlt noch.",
+    "Als Nächstes kommen die übrigen Reste beim Einlesen, zuerst der eigene Zauber."
+  ]
 }
