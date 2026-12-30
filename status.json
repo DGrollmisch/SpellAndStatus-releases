@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T04:32:11Z",
+  "stand": "2026-12-30T04:32:25Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "WZ1c",
+  "aktuell": "WZ1 Teil 3 Wesenszüge: Sonderregeln",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -195,7 +195,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "WZ1 Teil 3 Wesenszüge: Sonderregeln",
     "IM6 Teil 7 Wunsch: Reste",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "KR3 Teil 2 Schablonen: Untote",
