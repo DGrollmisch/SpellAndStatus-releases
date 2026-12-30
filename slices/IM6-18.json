@@ -4,6 +4,16 @@
     "Anwendungen am Tag können mit der Stufe wachsen.",
     "Unregelmäßige Reihen werden erkannt, etwa +1 auf Stufe 3 und +2 auf Stufe 7."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Anwendungen am Tag wachsen jetzt mit der Stufe. Beim Aufstieg stellt sich der Zähler von selbst um.",
+    "Unregelmäßige Reihen rechnen mit, etwa +1 auf Stufe 3, +2 auf Stufe 7 und +4 auf Stufe 15.",
+    "Es zählt auf Wunsch auch die Stufe einer Prestigeklasse oder die Summe zweier Klassen.",
+    "Das geht aus einem Bild, aus einer Figurdatei, im Wunsch in eigenen Worten und von Hand im Formular."
+  ],
+  "rueckschluesse": [
+    "Wer die Zahl am Zähler von Hand ändert, beendet das Wachsen. Der Hinweis steht dabei.",
+    "Eine unbekannte Klasse wird nicht geraten, die Zeile bleibt dann Text.",
+    "Zahlen, die erst an der Figur entstehen, etwa die Würfel der Bombe, sind ein eigener Teil geworden.",
+    "Gespielt wurde mit nachgebauten Antworten, ein echter Lauf mit Schlüssel fehlt noch."
+  ]
 }

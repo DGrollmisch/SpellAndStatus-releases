@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30T18:55:36Z",
+  "stand": "2026-12-30T19:04:59Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
@@ -217,6 +217,7 @@
   ],
   "kommend": [
     "IM6 Teil 19 Einlesen: übrige Reste",
+    "IM6 Teil 20 Wunsch: Zahlen der Figur",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
     "KT8 Teil 7 Rechnen: Zauber, Rest",
     "KT8 Teil 9 Rechnen: Hausregeln, Rest",
@@ -341,6 +342,7 @@
     "IM6-18",
     "IM6-19",
     "IM6-2",
+    "IM6-20",
     "IM6-3",
     "IM6-4",
     "IM6-5",
