@@ -1,10 +1,20 @@
 {
-  "titel": "Rechenprüfung am Handybild",
+  "titel": "Rechenprüfung am Handybild: Kampf",
   "geplant": [
-    "Was bisher nur im Test geprüft ist, wird am Handybild nachgespielt, nach Themen: Kampf, Kreaturen, Zauber, Hausregeln, Einlesen.",
-    "Die zweite Rechnung lernt dazu, was sie noch nicht kennt, zum Beispiel zweite und dritte Angriffe.",
-    "Fertig, wenn die gesammelte Liste abgearbeitet ist."
+    "Was im Kampf bisher nur im Test geprüft ist, wird am Handybild nachgespielt.",
+    "Zauber, Gegenstände und Wesenszüge auf derselben Zahl werden ein zweites Mal gerechnet.",
+    "Die übrigen Themen (Kreaturen, Zauber, Hausregeln) werden eigene Pakete."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "10 000 Zufallsfiguren mit bis zu sieben Zaubern, sieben Gegenständen und vier Wesenszügen zugleich: Der Bogen stimmt überall mit der Rechnung aus den Texten überein.",
+    "„Entkräftung“ auf einen Untoten gibt ihm jetzt temporäre TP, wie der Zaubertext es sagt. Bisher bekam er negative Stufen. Konstrukte und andere Immune sind geschützt, „Trotzdem“ hilft weiter.",
+    "Zu-Fall-bringen und andere Kampfmanöver gegen ein unsichtbares Ziel fragen jetzt nach der Fehlschlagchance, wie ein normaler Angriff.",
+    "Auf der Karte einer Kreatur mit negativen Stufen steht kein Programmwort mehr.",
+    "Gespielt und richtig: kritischer Treffer mit Hinterhältigem Angriff, zwei Waffen, Sturmangriff, unsichtbarer Angreifer, Schaden an Körperlosen, alles mit eigenen Würfeln."
+  ],
+  "rueckschluesse": [
+    "Das Zusammenzählen der Boni ist zuverlässig. Fehler stecken eher dort, wo eine Wirkung auf ein besonderes Ziel trifft.",
+    "Die übrigen Punkte sind in drei Pakete geteilt: Kreaturen, Zauber und Legende, Hausregeln und Einlesen.",
+    "Als Nächstes kommt der Rest des Einlesens und der Begleiter (IM6 Teil 8). Keine neue Frage."
+  ]
 }
