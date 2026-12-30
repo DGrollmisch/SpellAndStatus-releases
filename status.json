@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T08:58:40Z",
+  "stand": "2026-12-30T08:59:19Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "HR2 Teil 11 Hausregeln, letzte Reste",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -201,7 +201,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "HR2 Teil 11 Hausregeln, letzte Reste",
     "KT8 Teil 4 Rechnen: Zauber und Legende",
     "IM6 Teil 9 Wunsch, Einlesen: Reste",
     "WZ1 Teil 5 Wesenszüge: letzte Reste",
