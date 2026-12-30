@@ -3,6 +3,14 @@
   "geplant": [
     "Boni auf Rettungswürfe, Initiative, Angriff und Zauber rechnen, jeder mit seiner Bedingung."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "422 weitere Wesenszüge sind einzeln am vollen Text gelesen. Rettungswürfe, Initiative, Angriff, Schaden, RK und Kampfmanöver rechnen, jede Zahl mit ihrer Lage.",
+    "Boni auf Bestätigungswürfe zählen jetzt dort und nicht mehr beim Angriff. Der Schalter steht am Angriff und nennt, was er bringt.",
+    "31 Wesenszüge wirken beim Zaubern: Zauberstufe, SG oder Schaden, manche nur bei einem Zauber deiner Wahl. „Magisches Geschick“ hebt die Zauberstufe, nie über die Trefferwürfel.",
+    "437 maschinell gelesene Wesenszüge sind mit ihrem Text verglichen, fünf davon berichtigt."
+  ],
+  "rueckschluesse": [
+    "„Einmal am Tag“ ist ein Schalter, einen Zähler bekommen diese Wesenszüge in Teil 3.",
+    "Bei mehreren zaubernden Klassen fragt „Magisches Geschick“ noch nicht nach der Klasse und zählt dann nicht von selbst."
+  ]
 }
