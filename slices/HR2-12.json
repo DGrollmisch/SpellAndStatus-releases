@@ -4,6 +4,15 @@
     "Der Spielleiter kann für alle ändern, wie oft am Tag eine Kraft geht.",
     "Kleine Reste bei weggelassenen und doppelten Klassenmerkmalen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Wie oft am Tag eine Kraft geht, ändert ihr jetzt für alle auf einmal, zum Beispiel zwei Runden Kampfrausch mehr. Eine eigene Rechnung geht auch.",
+    "Bringen zwei Klassen dasselbe Merkmal, bleibt es stehen, wenn eine Hausregel es nur der einen nimmt.",
+    "Lasst ihr die Zaubertricks einer Klasse weg, verschwinden auch die Plätze dafür. Baut ein anderes Merkmal auf dem weggelassenen auf, sagt die App es.",
+    "Geprüft mit neuen Tests, vielen zufälligen Figuren und im Browser mit einem Barbaren und einem Inquisitor."
+  ],
+  "rueckschluesse": [
+    "Die zufälligen Figuren haben alte kleine Fehler beim Zurücknehmen von Hausregeln gezeigt, sie sind behoben.",
+    "Die Hausregeln sind damit fertig, als Nächstes kommen Reste beim Wunsch in eigenen Worten.",
+    "Keine neue Frage an euch."
+  ]
 }
