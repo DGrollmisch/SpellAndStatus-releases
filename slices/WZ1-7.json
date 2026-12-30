@@ -4,6 +4,16 @@
     "Wesenszüge mit zwei Wahlen fragen nach beiden.",
     "Magisches Geschick fragt, für welche Klasse es gilt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Wesenszüge mit zwei Fragen stellen jetzt beide, zum Beispiel: Welche der Fertigkeiten wird Klassenfertigkeit?",
+    "Magisches Geschick fragt bei mehreren zaubernden Klassen nach der Klasse. Die höhere Zauberstufe gilt auf „Bereit“, beim Wirken und bei Schriftrollen.",
+    "Der Läufer des Serpent's Run rechnet seine Rüstungsart und den kleineren Malus bei zwei Waffen.",
+    "Schwarzes Schaf und Liebling von Sandpoint fragen nach dem Verbündeten.",
+    "Zauber der gewählten bösen Domäne wirken mit Zauberstufe +1."
+  ],
+  "rueckschluesse": [
+    "Wer einen dieser Wesenszüge schon hat, sieht jetzt „Wahl offen“ und tippt die Antwort nach.",
+    "Offen sind bei den Wesenszügen noch Zauber von fremden Listen (Teil 8) und die Tabellen (Teil 9).",
+    "Als Nächstes kommt IM6 Teil 25: Kräfte als Effekt."
+  ]
 }
