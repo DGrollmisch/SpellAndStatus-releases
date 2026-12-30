@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T00:27:16Z",
+  "stand": "2026-12-30T00:28:07Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "GW1 Waffe der Gottheit ändern",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -188,7 +188,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "GW1 Waffe der Gottheit ändern",
     "IM7 Teil 2 Zauber, Talente aus Bild",
     "WZ1 Teil 4 Wesenszüge: übrige Bände",
     "WZ1 Teil 2 Wesenszüge: Kampf, Rettung",
