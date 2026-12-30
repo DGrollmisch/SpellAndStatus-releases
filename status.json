@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T19:40:18Z",
+  "stand": "2026-12-30T19:41:46Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "IM6 Teil 20 Wunsch: Zahlen der Figur",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -218,7 +218,6 @@
     "IM6 Teil 19 Kreaturen: übrige Reste"
   ],
   "kommend": [
-    "IM6 Teil 20 Wunsch: Zahlen der Figur",
     "IM6 Teil 21 Verschicken: Reste",
     "IM6 Teil 22 Waffen, eigene Zauber",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
