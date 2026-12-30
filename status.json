@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T05:33:27Z",
+  "stand": "2026-12-30T05:51:02Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT8 Teil 1 Rechnen: Wesenszüge",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -172,6 +172,7 @@
     "IM7 Teil 3 Fehlendes auf die Liste",
     "IM6 Teil 6 Wunsch: Kreaturen",
     "WZ1 Teil 3 Wesenszüge: Sonderregeln",
+    "KT8 Teil 1 Rechnen: Wesenszüge",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
