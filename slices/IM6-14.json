@@ -1,9 +1,17 @@
 {
-  "titel": "Einlesen: übrige Reste",
+  "titel": "Was Kreaturen fehlt",
   "geplant": [
-    "Der Wunsch kann einer Kreatur auch etwas wegnehmen.",
-    "Eigene Einträge lassen sich einzeln verschicken."
+    "Der Wunsch kann einer Kreatur auch etwas wegnehmen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Der Wunsch nimmt einer Kreatur Angriffe, Kräfte, Auren und Zauber weg, für alle ihrer Art oder nur für die eigene.",
+    "Dasselbe geht von Hand für die ganze Art.",
+    "Zauberfokus hebt bei Kreaturen den SG der Zauber seiner Schule.",
+    "Der legendäre Verbesserte Kritische Treffer erhöht den Multiplikator.",
+    "Die Schwäche, die Kälte- und Feuerwesen von ihrer Unterart haben, lässt sich abschalten."
+  ],
+  "rueckschluesse": [
+    "Zauberähnliche Fähigkeiten bekommen Zauberfokus nicht, so ist es meist gedruckt.",
+    "Die übrigen Reste beim Einlesen und am Wunsch sind jetzt IM6 Teil 15."
+  ]
 }

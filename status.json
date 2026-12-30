@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30T15:41:24Z",
+  "stand": "2026-12-30T15:54:50Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
@@ -207,9 +207,11 @@
     "KT8 Teil 5 Rechnen: Hausregeln, Pakete",
     "IM6 Teil 10 Einlesen: Vorlagen ändern",
     "IM6 Teil 11 Begleiter: Reste",
-    "IM6 Teil 12 Kritischer Treffer"
+    "IM6 Teil 12 Kritischer Treffer",
+    "IM6 Teil 14 Was Kreaturen fehlt"
   ],
   "kommend": [
+    "IM6 Teil 15 Einlesen: übrige Reste",
     "IM6 Teil 13 Tiergefährte aus einem Bild",
     "KT8 Teil 10 Rechnen: Kreaturen, Rest",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
@@ -329,6 +331,7 @@
     "IM6-12",
     "IM6-13",
     "IM6-14",
+    "IM6-15",
     "IM6-2",
     "IM6-3",
     "IM6-4",
