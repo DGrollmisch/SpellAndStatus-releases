@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T12:11:48Z",
+  "stand": "2026-12-30T12:21:23Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT8 Teil 5 Rechnen: Hausregeln, Einlesen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -203,10 +203,12 @@
     "KT8 Teil 4 Rechnen: Zauber und Legende",
     "HR2 Teil 12 Anwendungen für alle",
     "IM6 Teil 9 Wunsch: neue Kräfte",
-    "WZ1 Teil 5 Wesenszüge: Sonderregeln"
+    "WZ1 Teil 5 Wesenszüge: Sonderregeln",
+    "KT8 Teil 5 Rechnen: Hausregeln, Pakete"
   ],
   "kommend": [
     "IM6 Teil 10 Einlesen: Vorlagen ändern",
+    "KT8 Teil 8 Rechnen: Einlesen, Wunsch",
     "KT8 Teil 6 Rechnen: Kreaturen, Rest",
     "IM6 Teil 11 Begleiter: Reste",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
@@ -394,6 +396,7 @@
     "KT8-5",
     "KT8-6",
     "KT8-7",
+    "KT8-8",
     "LD1",
     "LD1-1",
     "LD1-2",

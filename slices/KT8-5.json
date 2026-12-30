@@ -1,8 +1,19 @@
 {
-  "titel": "Rechenprüfung am Handybild: Hausregeln und Einlesen",
+  "titel": "Rechenprüfung am Handybild: Hausregeln und Pakete",
   "geplant": [
-    "Hausregeln, Pakete, eingelesene Bilder und der Wunsch in eigenen Worten werden am Handybild nachgespielt, soweit das noch fehlt."
+    "Hausregeln und Pakete werden am Handybild nachgespielt, soweit das noch fehlt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Kommt eine Figur von einem anderen Handy, an dem andere Hausregeln galten, passt sie sich jetzt richtig an. Bisher standen Merkmale danach doppelt da oder fehlten.",
+    "Dasselbe gilt, wenn du eine Sicherung nur in Teilen einspielst.",
+    "Gibt die Runde einer Klasse ein Merkmal dazu und nimmt es später zurück, behält eine Figur, was sie davon schon selbst hatte.",
+    "Geprüft mit mehreren hundert zufälligen Figuren, die mit ihren Regeln verschickt, angenommen, abgelehnt und zurückgenommen wurden.",
+    "Gespielt: Arisaya als Datei mit neun Hausregeln, dazu geänderte Zahlen für Finte, Helfen, Defensiv kämpfen, Volle Verteidigung und Zustände, ein Paladin mit den Zauberplätzen eines Klerikers."
+  ],
+  "rueckschluesse": [
+    "Die Zahlen der Hausregeln stimmten überall. Fehler gab es dort, wo zwei Geräte verschiedene Regeln haben.",
+    "Einlesen und Wunsch sind als KT8 Teil 8 herausgelöst.",
+    "Neue Frage 14: Zauberstufe einer Klasse, die nach der Tabelle einer anderen zaubert.",
+    "Als Nächstes kommt IM6 Teil 10."
+  ]
 }
