@@ -1,8 +1,18 @@
 {
-  "titel": "Wesenszüge: Sonderregeln",
+  "titel": "Wesenszüge: einmal am Tag",
   "geplant": [
-    "Wesenszüge mit Anwendungen am Tag, Wahlen und Sonderregeln werden geprüft und nutzbar."
+    "Wesenszüge mit Anwendungen am Tag und zauberähnlichen Fähigkeiten werden geprüft und nutzbar."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "286 weitere Wesenszüge sind am Text gelesen. 250 davon haben jetzt einen Zähler auf „Bereit“, der sagt, was eine Anwendung tut.",
+    "Wer einen Wurf wiederholen darf, hat dafür einen Knopf direkt am Wurf. Ein Bonus auf einen einzelnen Wurf kostet dort die Anwendung.",
+    "Boni für eine Runde oder Minute schalten sich mit der Anwendung ein.",
+    "33 Wesenszüge geben Zauber, die sich mit einem Tipp eintragen lassen, zum Teil nach Wahl.",
+    "Figuren, die einen dieser Wesenszüge schon haben, bekommen alles sofort."
+  ],
+  "rueckschluesse": [
+    "Boni auf Zauberstufe oder temporäre Trefferpunkte stehen erst als Satz am Zähler und rechnen noch nicht.",
+    "Sonderregeln ohne Anwendungen am Tag sind ein eigener Teil 5 geworden.",
+    "Als Nächstes kommt eine Rechenprüfung, weil seit der letzten acht Pakete fertig wurden."
+  ]
 }

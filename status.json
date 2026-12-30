@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T04:32:25Z",
+  "stand": "2026-12-30T05:07:55Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "WZ1 Teil 3 Wesenszüge: Sonderregeln",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -171,6 +171,7 @@
     "IM7 Teil 4 Eigener Zauber aus Bild",
     "IM7 Teil 3 Fehlendes auf die Liste",
     "IM6 Teil 6 Wunsch: Kreaturen",
+    "WZ1 Teil 3 Wesenszüge: Sonderregeln",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
@@ -195,8 +196,10 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
+    "KT8 Rechenprüfung",
     "IM6 Teil 7 Wunsch: Reste",
     "HR2 Teil 11 Hausregeln, letzte Reste",
+    "WZ1 Teil 5 Wesenszüge: Sonderregeln und…",
     "KR3 Teil 2 Schablonen: Untote",
     "KR3 Teil 3 Schablonen: Lebende",
     "KR3 Teil 4 Schablonen: Rest",
@@ -225,7 +228,6 @@
     "KL2 Klassen komplett",
     "KL3 Klassen komplett",
     "KL4 Okkulte Klassen",
-    "KT8 Rechenprüfung",
     "AT2 Übrige Archetypen",
     "PK1 Prestigeklassen",
     "NP3 Prüfung: Archetypen",
