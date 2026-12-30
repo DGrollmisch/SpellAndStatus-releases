@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T03:36:11Z",
+  "stand": "2026-12-30T04:02:15Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM7 Teil 3 Fehlendes auf die Liste",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -169,6 +169,7 @@
     "WZ1 Teil 4 Wesenszüge: übrige Bände",
     "WZ1 Teil 2 Wesenszüge: Kampf, Rettung",
     "IM7 Teil 4 Eigener Zauber aus Bild",
+    "IM7 Teil 3 Fehlendes auf die Liste",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",

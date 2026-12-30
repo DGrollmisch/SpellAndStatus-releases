@@ -3,6 +3,17 @@
   "geplant": [
     "Was im Katalog fehlt oder abweicht, kommt von selbst auf eure Liste der Notizen und Vorschläge."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Was ihr aus einem Bild übernehmt und der Katalog nicht kennt oder anders druckt, steht danach von selbst in „Notizen vom Tisch“.",
+    "Jede Notiz nennt Name, Art, Unterschiede, die gelesenen Angaben und die Quelle, zum Abhaken und Kopieren.",
+    "Je Eintrag gibt es nur eine Notiz, Rückgängig nimmt sie wieder weg.",
+    "Bei Kreaturen vergleicht die App jetzt auch Bewegung, Sinne und Schutz mit dem Bild.",
+    "Die Suche findet eigene Talente, Wesenszüge, Merkmale und Gegenstände.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Die kopierte Liste sagt, was im Katalog nachzutragen ist.",
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel.",
+    "Keine neue Frage an euch."
+  ]
 }
