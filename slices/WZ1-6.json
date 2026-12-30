@@ -1,9 +1,19 @@
 {
-  "titel": "Wesenszüge: letzte Reste",
+  "titel": "Wesenszüge: kleinere Mali",
   "geplant": [
-    "Wesenszüge, die Zauber von fremden Listen geben oder eine zweite Wahl verlangen, rechnen mit.",
-    "Die Gestalt des Hautwandlers und die Tabellen der Aasimar und Tieflinge werden nutzbar."
+    "Wesenszüge, die einen Malus der App kleiner machen, rechnen mit, statt nur als Satz dazustehen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "18 Wesenszüge, die bisher nur ein Satz waren, rechnen jetzt mit. Jeder hat seine eigene Zeile im Rechenweg.",
+    "Der Rüstungsmalus wird kleiner, etwa mit „Athletisch“. Waffen, die man nicht geübt führt, die zu groß oder beschädigt sind, kosten weniger.",
+    "Wer besser oder schlechter mit Furcht umgeht, sieht das sofort an den Werten, wenn er erschüttert ist.",
+    "Vier Wesenszüge lassen dich später sterben. Die App zeigt „tot“ jetzt erst bei der richtigen Zahl.",
+    "Manche Wissensfertigkeiten gehen mit dem passenden Wesenszug auch ungeübt.",
+    "Figuren, die einen dieser Wesenszüge schon haben, bekommen fast alles sofort."
+  ],
+  "rueckschluesse": [
+    "Die Reste der Wesenszüge sind in drei weitere Teile geschnitten: zweite Wahl, Zauber, Tabellen.",
+    "„Magisches Geschick“ braucht eine Zauberstufe je Klasse. Das ist ein größerer Umbau und kommt in Teil 7.",
+    "Als Nächstes folgen die Reste des eigenen Zaubers, danach eine Rechenprüfung."
+  ]
 }

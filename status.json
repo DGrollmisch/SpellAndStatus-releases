@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30T22:22:53Z",
+  "stand": "2026-12-30T22:28:15Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
@@ -220,13 +220,17 @@
     "KT8 Teil 7 Rechnen: Zauber, Rest",
     "IM6 Teil 21 Verschicken: Reste",
     "IM6 Teil 22 Waffen, eigene Zauber",
-    "IM6 Teil 23 Lieder, Mutagen, Blutwut"
+    "IM6 Teil 23 Lieder, Mutagen, Blutwut",
+    "WZ1 Teil 6 Wesenszüge: kleinere Mali"
   ],
   "kommend": [
     "IM6 Teil 24 Eigener Zauber: Reste",
     "KT8 Teil 9 Rechnen: Hausregeln, Rest",
+    "WZ1 Teil 7 Wesenszüge: zweite Wahl",
     "KT8 Teil 11 Rechnen: Kreaturen, Rest",
+    "WZ1 Teil 8 Wesenszüge: Zauber",
     "KT8 Teil 12 Rechnen: Zauber, Lagen",
+    "WZ1 Teil 9 Wesenszüge: Tabellen",
     "KR3 Teil 2 Schablonen: Untote",
     "KR3 Teil 3 Schablonen: Lebende",
     "KR3 Teil 4 Schablonen: Rest",
@@ -553,6 +557,9 @@
     "WZ1-4",
     "WZ1-5",
     "WZ1-6",
+    "WZ1-7",
+    "WZ1-8",
+    "WZ1-9",
     "ZG1",
     "ZG2",
     "ZG3",
