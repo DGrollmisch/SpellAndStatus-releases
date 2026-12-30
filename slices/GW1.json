@@ -4,6 +4,16 @@
     "Die bevorzugte Waffe einer Gottheit lässt sich je Figur und für alle ändern.",
     "Die Waffen aller Gottheiten und ihre Folgen sind geprüft."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die bevorzugte Waffe steht jetzt direkt bei der Gottheit, in der Historie und in der geführten Erstellung. Dort änderst du sie für deine Figur oder für alle am Tisch, mit Weg zurück.",
+    "Umgang, Heilige Waffe, Symbolwaffe, Waffe des Glaubens und Geführte Hand folgen sofort, auch bei schon gebauten Figuren.",
+    "Wer eine Waffe für ein Talent wählt, etwa Waffenfokus, bekommt die bevorzugte Waffe zuerst angeboten.",
+    "Fehler behoben: Bevorzugt die Gottheit den waffenlosen Schlag, macht ein Kriegspriester jetzt den Schaden seiner Heiligen Waffe und hat das Bonustalent dazu.",
+    "Die Waffen von über 200 der 463 Gottheiten sind mit deutschen Büchern verglichen. Nur eine weicht ab (Cernunnos), dort zeigt die App beide."
+  ],
+  "rueckschluesse": [
+    "Für die übrigen Gottheiten gibt es nur eine Quelle; Archives of Nethys war heute nicht erreichbar.",
+    "Eine eigene Gottheit, die nicht in der Liste steht, hat eine Waffe nur je Figur, noch nicht für alle.",
+    "Als Nächstes kommen Zauber, Talente und Gegenstände aus einem Bild (IM7 Teil 2). Keine neue Frage."
+  ]
 }

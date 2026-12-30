@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T00:28:07Z",
+  "stand": "2026-12-30T01:02:17Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "GW1 Waffe der Gottheit ändern",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -161,6 +161,7 @@
     "RB13 Teil 2 Mini-Bereit für Verbündete",
     "WZ1 Teil 1 Wesenszüge: Fertigkeiten",
     "KT7 Teil 2 Rechenprüfung",
+    "GW1 Waffe der Gottheit ändern",
     "KT7 Teil 3 Rechnen: Hausregeln",
     "IM6 Teil 5 Wunsch: Dateien, Einlesen",
     "IM7 Teil 1 Kreatur aus einem Bild",
