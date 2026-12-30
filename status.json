@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T02:15:01Z",
+  "stand": "2026-12-30T02:16:08Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "WZ1 Teil 2 Wesenszüge: Kampf, Rettung",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -191,7 +191,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "WZ1 Teil 2 Wesenszüge: Kampf, Rettung",
     "IM7 Teil 4 Eigener Zauber aus Bild",
     "IM7 Teil 3 Fehlendes auf die Liste",
     "IM6 Teil 6 Wunsch: Kreaturen, Reste",
