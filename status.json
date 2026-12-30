@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T05:07:55Z",
+  "stand": "2026-12-30T05:08:44Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "KT8 Rechenprüfung",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -196,7 +196,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "KT8 Rechenprüfung",
     "IM6 Teil 7 Wunsch: Reste",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "WZ1 Teil 5 Wesenszüge: Sonderregeln und…",
