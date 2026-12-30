@@ -3,6 +3,14 @@
   "geplant": [
     "Die übrigen 483 Wesenszüge mit Fertigkeiten werden am vollen Text gelesen und rechnen am Bogen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "473 weitere Wesenszüge sind einzeln am vollen Text gelesen. Damit sind alle Wesenszüge mit Fertigkeiten durch.",
+    "Neu möglich: Ein Bonus auf die gewählte Fertigkeit, der nur in einer Lage gilt, zum Beispiel „mit deiner Sammlung in der Nähe“.",
+    "Wesenszüge, die ein anderes Attribut nehmen, rechnen jetzt selbst: „Listiger Lügner“ nimmt das bessere von Intelligenz und Weisheit.",
+    "Vier ältere Einträge zählten einen Fertigkeitsbonus nur in einer Lage, obwohl er immer gilt. Das ist behoben."
+  ],
+  "rueckschluesse": [
+    "Anwendungen am Tag und Sonderregeln stehen als Satz an der Fertigkeit, einen Zähler bekommen sie in Teil 3.",
+    "Eine Stichprobe von 24 Einträgen gegen die zweite Quelle zeigte keine falsche Zahl. Zwei davon waren dort ein anderer Eintrag gleichen Namens."
+  ]
 }
