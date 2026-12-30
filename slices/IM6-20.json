@@ -4,6 +4,15 @@
     "Der Wunsch ändert auch Zahlen, die erst an der Figur entstehen, etwa die Würfel der Bombe.",
     "Dazu Zahlen einer gewählten Schule, Domäne oder Blutlinie und des Kampfrauschs."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Der Wunsch ändert jetzt auch die Würfel der Bombe und der Strahlen aus Schule, Domäne und Blutlinie.",
+    "Was der Kampfrausch gibt, lässt sich ändern, im Wunsch und von Hand auf „Bereit“.",
+    "Anwendungen am Tag können obendrauf wachsen, etwa zwei Runden mehr je 4 Stufen, für alle oder für eine Figur.",
+    "Gibt es zwei Kräfte mit gleichem Namen, nimmt die App die, welche die Figur hat."
+  ],
+  "rueckschluesse": [
+    "Lieder des Barden, Mutagen und Blutwut haben noch keine eigenen Zahlen zum Ändern, das kommt mit Teil 22.",
+    "Als Nächstes ist eine Rechenprüfung fällig (KT8 Teil 7), danach das Verschicken (Teil 21).",
+    "Der Wunsch ist nur mit nachgebauten Antworten geprüft, ein echter Lauf mit Schlüssel fehlt noch."
+  ]
 }
