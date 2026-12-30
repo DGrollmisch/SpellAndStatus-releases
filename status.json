@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T11:09:48Z",
+  "stand": "2026-12-30T11:10:37Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "WZ1 Teil 5 Wesenszüge: letzte Reste",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -205,7 +205,6 @@
     "IM6 Teil 9 Wunsch: neue Kräfte"
   ],
   "kommend": [
-    "WZ1 Teil 5 Wesenszüge: letzte Reste",
     "KT8 Teil 5 Rechnen: Hausregeln, Einlesen",
     "IM6 Teil 10 Einlesen: Vorlagen ändern",
     "KT8 Teil 6 Rechnen: Kreaturen, Rest",
