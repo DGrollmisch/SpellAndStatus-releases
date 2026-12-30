@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T23:32:19Z",
+  "stand": "2026-12-30T23:41:06Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "WZ1 Teil 7 Wesenszüge: zweite Wahl",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -226,14 +226,13 @@
     "KT8 Teil 9 Rechnen: Zauberwirkungen"
   ],
   "kommend": [
-    "WZ1 Teil 7 Wesenszüge: zweite Wahl",
     "IM6 Teil 25 Kräfte als Effekt",
     "KT8 Teil 11 Rechnen: Kreaturen, Rest",
     "WZ1 Teil 8 Wesenszüge: Zauber",
     "KT8 Teil 12 Rechnen: Zauber, Lagen",
     "WZ1 Teil 9 Wesenszüge: Tabellen",
     "KT8 Teil 13 Rechnen: Hausregeln, Klassen",
-    "KT8 Teil 14 Rechnen: Kreaturen, Begleit…",
+    "KT8 Teil 14 Rechnen: Begleiter",
     "KT8 Teil 15 Rechnen: Einlesen, Pakete",
     "KT8 Teil 16 Rechnen: Wesenszüge, Aufbau",
     "KR3 Teil 2 Schablonen: Untote",
@@ -431,6 +430,7 @@
     "KT8-11",
     "KT8-12",
     "KT8-13",
+    "KT8-14",
     "KT8-15",
     "KT8-16",
     "KT8-2",
