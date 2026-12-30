@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T16:28:55Z",
+  "stand": "2026-12-30T16:31:00Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM6 Teil 15 Einlesen: übrige Reste",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
