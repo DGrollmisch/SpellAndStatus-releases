@@ -1,0 +1,16 @@
+{
+  "titel": "Kräfte: Lieder, Mutagen, Blutwut",
+  "geplant": [
+    "Bardenlieder, Mutagen und Blutwut lassen sich direkt an der Kraft ändern."
+  ],
+  "ergebnis": [
+    "Lied des Mutes, Lied des Erfolgs, Mutagen und Tieraspekte haben jetzt Zahlen, die die Runde an der Kraft ändern kann, von Hand oder mit einem Wunsch.",
+    "Blutwut ist ein eigener Effekt und rechnet mit den Stufen des Blutwüters: +6 ab Stufe 11, +8 ab Stufe 20. Bisher blieb es bei +4.",
+    "Ein Wunsch kennt auch Kräfte einer Schule oder Domäne, die gerade keine Figur gewählt hat.",
+    "Wer eine Figur aus einem Bogen aktualisiert, bekommt Zusatzwürfel an Faust und Biss jetzt mit."
+  ],
+  "rueckschluesse": [
+    "Das Paket war zu groß für ein Fenster. Die Reste beim eigenen Zauber kommen in Teil 24.",
+    "Größere Mutagene, das Lied der Größe und das Berserkerlied haben im Katalog noch keinen Effekt, das steht auch in Teil 24."
+  ]
+}

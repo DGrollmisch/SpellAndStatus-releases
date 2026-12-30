@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T21:59:17Z",
+  "stand": "2026-12-30T22:10:16Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM6 Teil 23 Eigener Zauber und Kräfte,…",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -219,10 +219,12 @@
     "IM6 Teil 20 Wunsch: Zahlen der Figur",
     "KT8 Teil 7 Rechnen: Zauber, Rest",
     "IM6 Teil 21 Verschicken: Reste",
-    "IM6 Teil 22 Waffen, eigene Zauber"
+    "IM6 Teil 22 Waffen, eigene Zauber",
+    "IM6 Teil 23 Lieder, Mutagen, Blutwut"
   ],
   "kommend": [
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
+    "IM6 Teil 24 Eigener Zauber: Reste",
     "KT8 Teil 9 Rechnen: Hausregeln, Rest",
     "KT8 Teil 11 Rechnen: Kreaturen, Rest",
     "KT8 Teil 12 Rechnen: Zauber, Lagen",
@@ -349,6 +351,8 @@
     "IM6-20",
     "IM6-21",
     "IM6-22",
+    "IM6-23",
+    "IM6-24",
     "IM6-3",
     "IM6-4",
     "IM6-5",
