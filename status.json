@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T17:46:36Z",
+  "stand": "2026-12-30T17:48:22Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "IM6 Teil 13 Tiergefährte aus einem Bild",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -214,7 +214,6 @@
     "KT8 Teil 10 Rechnen: Auren, Unsichtbares"
   ],
   "kommend": [
-    "IM6 Teil 13 Tiergefährte aus einem Bild",
     "IM6 Teil 17 Einlesen: übrige Reste",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
     "KT8 Teil 7 Rechnen: Zauber, Rest",
