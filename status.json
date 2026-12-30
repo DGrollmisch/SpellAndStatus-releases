@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T04:02:15Z",
+  "stand": "2026-12-30T04:03:10Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "IM6 Teil 6 Wunsch: Kreaturen, Reste",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -194,7 +194,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "IM6 Teil 6 Wunsch: Kreaturen, Reste",
     "WZ1 Teil 3 Wesenszüge: Sonderregeln",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "KR3 Teil 2 Schablonen: Untote",
