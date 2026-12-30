@@ -4,6 +4,16 @@
     "Eine eingelesene Vorlage lässt sich nachträglich ändern.",
     "Boni, die mit der Stufe wachsen, rechnen nach dem Einlesen mit."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Ein Bonus darf mit der Stufe wachsen, etwa „+1, ab Stufe 5 alle 4 Stufen +1, höchstens +4“. Die App liest das aus dem Bild und rechnet es auf jeder Stufe richtig.",
+    "Von Hand geht dasselbe mit einfachen Feldern statt einer Formel. Darunter steht gleich, was auf welcher Stufe herauskommt.",
+    "Eigene Einträge kannst du jetzt ändern oder ganz ohne Bild anlegen: Talente, Wesenszüge, Merkmale und Gegenstände.",
+    "Wer den Eintrag unverändert hat, bekommt die Änderung mit einem Haken gleich mit. Selbst Angepasstes bleibt, wie es ist.",
+    "Geprüft mit neuen Tests und im Browser, die Antworten von Claude waren nachgebaut."
+  ],
+  "rueckschluesse": [
+    "Was der Wunsch und das Einlesen noch nicht können, etwa einer Kreatur etwas wegnehmen, ist jetzt ein eigenes Paket (IM6 Teil 12).",
+    "Als Nächstes kommt die Rechenprüfung zu Einlesen, Wunsch und Hausregeln (KT8 Teil 8).",
+    "Keine neue Frage an euch."
+  ]
 }
