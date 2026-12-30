@@ -1,8 +1,18 @@
 {
-  "titel": "Rechenprüfung am Handybild: Kreaturen, letzte Lagen",
+  "titel": "Rechenprüfung am Handybild: Auren und Unsichtbares",
   "geplant": [
-    "Auren, Verschlingen, Immunitäten und die Karten der Schablonen werden am Handybild nachgespielt, soweit das noch fehlt."
+    "Auren und unsichtbare Angreifer werden mit den Texten der Kreaturen verglichen und am Handybild nachgespielt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle 943 Auren der Kreaturen sind mit ihrem Text verglichen. Bei rund 25 Kreaturen stimmte etwas nicht, das ist behoben.",
+    "Manche Auren schaden jedem, der Rettungswurf schützt nur vor der Übelkeit. Dafür gibt es jetzt zwei Knöpfe.",
+    "Auren, die verlangsamen, setzen jetzt den Malus und den Zustand. Ein Konzentrationswurf erscheint nicht mehr als Rettungswurf.",
+    "Wird eine Kreatur stärker oder schwächer, ändert sich der Schwierigkeitsgrad jetzt auch in ihren Texten mit.",
+    "Glitzerstaub macht Unsichtbare sichtbar. Beim vollen Angriff sagt die App, dass gewöhnliche Unsichtbarkeit nur beim ersten Angriff zählt."
+  ],
+  "rueckschluesse": [
+    "Den Schwierigkeitsgrad in Klammern hat die App bisher in vielen Texten übersehen. Ein Test prüft das jetzt für alle Kreaturen.",
+    "Die übrigen Lagen der Kreaturen sind als KT8 Teil 11 herausgelöst.",
+    "Als Nächstes kommt IM6 Teil 13: ein Tiergefährte aus einem Bild."
+  ]
 }
