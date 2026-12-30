@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T12:44:44Z",
+  "stand": "2026-12-30T12:45:20Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "KT8 Teil 8 Rechnen: Einlesen, Wunsch",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -208,7 +208,6 @@
     "IM6 Teil 10 Einlesen: Vorlagen ändern"
   ],
   "kommend": [
-    "KT8 Teil 8 Rechnen: Einlesen, Wunsch",
     "KT8 Teil 6 Rechnen: Kreaturen, Rest",
     "IM6 Teil 11 Begleiter: Reste",
     "IM6 Teil 12 Einlesen: übrige Reste",
