@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30T11:36:13Z",
+  "stand": "2026-12-30T11:38:55Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
@@ -193,7 +193,7 @@
     "IM7 Teil 4 Eigener Zauber aus Bild",
     "IM7 Teil 3 Fehlendes auf die Liste",
     "IM6 Teil 6 Wunsch: Kreaturen",
-    "WZ1 Teil 3 Wesenszüge: Sonderregeln",
+    "WZ1 Teil 3 Wesenszüge: einmal am Tag",
     "KT8 Teil 1 Rechnen: Wesenszüge",
     "IM6 Teil 7 Wunsch: Kampf, Gottheit",
     "KT8 Teil 2 Rechnen: Kampf",
@@ -202,13 +202,15 @@
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "KT8 Teil 4 Rechnen: Zauber und Legende",
     "HR2 Teil 12 Anwendungen für alle",
-    "IM6 Teil 9 Wunsch: neue Kräfte"
+    "IM6 Teil 9 Wunsch: neue Kräfte",
+    "WZ1 Teil 5 Wesenszüge: Sonderregeln"
   ],
   "kommend": [
     "KT8 Teil 5 Rechnen: Hausregeln, Einlesen",
     "IM6 Teil 10 Einlesen: Vorlagen ändern",
     "KT8 Teil 6 Rechnen: Kreaturen, Rest",
     "IM6 Teil 11 Begleiter: Reste",
+    "WZ1 Teil 6 Wesenszüge: letzte Reste",
     "KT8 Teil 7 Rechnen: Zauber, Rest",
     "KR3 Teil 2 Schablonen: Untote",
     "KR3 Teil 3 Schablonen: Lebende",
@@ -517,6 +519,7 @@
     "WZ1-3",
     "WZ1-4",
     "WZ1-5",
+    "WZ1-6",
     "ZG1",
     "ZG2",
     "ZG3",

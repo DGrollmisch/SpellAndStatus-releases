@@ -3,6 +3,17 @@
   "geplant": [
     "Wesenszüge mit Sonderregeln und Wahlen, die nicht am Tag gezählt werden, werden geprüft und nutzbar."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Die letzten 242 Wesenszüge sind am Text gelesen. Damit ist jeder der fast 2 000 Wesenszüge geprüft.",
+    "Mehr Schaden beim kritischen Treffer, Glücksboni um 1 höher und billigere Metamagie für einen gewählten Zauber rechnen jetzt mit.",
+    "39 Wesenszüge bringen Sprachen mit: Sie stehen zum Antippen bei den Sprachen der Figur.",
+    "Wer besser hilft, gibt beim Helfen gleich +3 oder +4. Was keine Zahl ist, steht als Satz dort, wo man es braucht.",
+    "Das Blatt eines Wesenszugs sagt jetzt, was die App damit tut. Vorher stand dort oft „nur Text“.",
+    "Beim Spielen fiel auf, dass der Knopf für den Krit-Schaden die neuen Punkte nicht mitzählte. Das ist behoben und hat einen Test."
+  ],
+  "rueckschluesse": [
+    "Was übrig ist, etwa Zauber von fremden Listen, ist Teil 6.",
+    "Als Nächstes kommt die Rechenprüfung für Hausregeln, Einlesen und Wunsch (KT8 Teil 5).",
+    "Neue Frage im Fragenkatalog (Nr. 13): Zählen zwei Wesenszüge zusammen, die denselben Zauber mit Metamagie billiger machen?"
+  ]
 }
