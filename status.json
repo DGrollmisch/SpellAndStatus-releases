@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T07:05:18Z",
+  "stand": "2026-12-30T07:06:19Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "IM6 Teil 8 Einlesen: Reste",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -199,7 +199,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "IM6 Teil 8 Einlesen: Reste",
     "KT8 Teil 3 Rechnen: Kreaturen",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "KT8 Teil 4 Rechnen: Zauber und Legende",
