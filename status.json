@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T23:34:09Z",
+  "stand": "2026-12-30T00:27:16Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT7 Teil 2 Rechenprüfung",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -160,6 +160,7 @@
     "RB13 Teil 1 Figur als Gast",
     "RB13 Teil 2 Mini-Bereit für Verbündete",
     "WZ1 Teil 1 Wesenszüge: Fertigkeiten",
+    "KT7 Teil 2 Rechenprüfung",
     "KT7 Teil 3 Rechnen: Hausregeln",
     "IM6 Teil 5 Wunsch: Dateien, Einlesen",
     "IM7 Teil 1 Kreatur aus einem Bild",
