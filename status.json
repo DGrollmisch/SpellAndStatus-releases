@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T22:39:04Z",
+  "stand": "2026-12-30T22:40:54Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "IM6 Teil 24 Eigener Zauber: Reste",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -224,7 +224,6 @@
     "WZ1 Teil 6 Wesenszüge: kleinere Mali"
   ],
   "kommend": [
-    "IM6 Teil 24 Eigener Zauber: Reste",
     "KT8 Teil 9 Rechnen: Hausregeln, Rest",
     "WZ1 Teil 7 Wesenszüge: zweite Wahl",
     "KT8 Teil 11 Rechnen: Kreaturen, Rest",
