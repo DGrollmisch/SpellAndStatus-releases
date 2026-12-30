@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T01:03:08Z",
+  "stand": "2026-12-30T01:34:16Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM7 Teil 2 Zauber, Talente aus Bild",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -165,6 +165,7 @@
     "KT7 Teil 3 Rechnen: Hausregeln",
     "IM6 Teil 5 Wunsch: Dateien, Einlesen",
     "IM7 Teil 1 Kreatur aus einem Bild",
+    "IM7 Teil 2 Talente, Dinge aus Bild",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
@@ -191,6 +192,7 @@
   "kommend": [
     "WZ1 Teil 4 Wesenszüge: übrige Bände",
     "WZ1 Teil 2 Wesenszüge: Kampf, Rettung",
+    "IM7 Teil 4 Eigener Zauber aus Bild",
     "IM7 Teil 3 Fehlendes auf die Liste",
     "IM6 Teil 6 Wunsch: Kreaturen, Reste",
     "WZ1 Teil 3 Wesenszüge: Sonderregeln",
@@ -312,6 +314,7 @@
     "IM7-1",
     "IM7-2",
     "IM7-3",
+    "IM7-4",
     "KL1",
     "KL2",
     "KL3",

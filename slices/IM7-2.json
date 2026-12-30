@@ -1,9 +1,19 @@
 {
-  "titel": "Zauber und Talente aus Bild",
+  "titel": "Talente und Gegenstände aus Bild",
   "geplant": [
-    "Dasselbe für Zauber, Merkmale, Talente und Gegenstände.",
+    "Dasselbe für Merkmale, Talente, Wesenszüge und Gegenstände.",
     "Einmal gelesen, für alle Figuren wieder nutzbar."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Ein Bild, Screenshot oder eine Datei wird zum Talent, Wesenszug, Merkmal oder Gegenstand, gleich dort, wo ihr es braucht: in der Historie und im Inventar.",
+    "Boni rechnen sofort mit, Anwendungen am Tag bekommen einen Zähler, Waffen und Rüstungen ihre Werte.",
+    "Einmal gelesen, steht es unter „Eigene Einträge“ für jede Figur bereit.",
+    "Kennt der Katalog den Eintrag schon, zeigt die App, wo das Bild abweicht, und ihr wählt.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Eigene Zauber aus einem Bild kommen in einem eigenen Schritt (IM7 Teil 4), sie brauchen mehr Umbau.",
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel.",
+    "Keine neue Frage an euch."
+  ]
 }
