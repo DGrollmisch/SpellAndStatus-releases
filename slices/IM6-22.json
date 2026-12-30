@@ -1,8 +1,16 @@
 {
-  "titel": "Waffen, Würfel, eigene Zauber",
+  "titel": "Waffen, Würfel und Zähler",
   "geplant": [
-    "Übrige Lücken bei erfundenen Waffen, Zählern und eigenen Zaubern."
+    "Übrige Lücken bei erfundenen Waffen, Zusatzwürfeln und Zählern."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Ein Wunsch wie „meine Pfeile machen 1W6 Feuer mehr“ geht jetzt auch für Pfeile, Faust und Klauen, nicht nur für Waffen.",
+    "Beim Einlesen einer Figur kommen Zusatzwürfel an Faust und Biss mit, und eine erfundene Waffe wird zweihändig geführt, wenn es dabeisteht.",
+    "Ein Zähler, der schon an der Figur steht, kann jetzt mit der Stufe wachsen.",
+    "Zeigt ein Bild eine Kreatur mit Feuer statt Kälte, fällt das jetzt auf."
+  ],
+  "rueckschluesse": [
+    "Das Paket war zu groß für ein Fenster. Eigene Zauber, Bardenlieder, Mutagen und Blutwut kommen in Teil 23.",
+    "Eine vorhandene Figur zu aktualisieren bringt die Würfel an Faust und Biss noch nicht mit, das steht in Teil 23."
+  ]
 }
