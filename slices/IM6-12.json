@@ -1,9 +1,15 @@
 {
-  "titel": "Einlesen: übrige Reste",
+  "titel": "Kritischer Treffer",
   "geplant": [
-    "Der Wunsch kann einer Kreatur auch etwas wegnehmen.",
-    "Eigene Einträge lassen sich einzeln verschicken."
+    "Verbesserter Kritischer Treffer ändert bei Kreaturen den Bedrohungsbereich."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Bekommt eine Kreatur Verbesserter Kritischer Treffer, verdoppelt sich der Bedrohungsbereich des gewählten Angriffs.",
+    "Nimmt man ihr das Talent, geht der Bereich zurück.",
+    "Geprüft an allen gedruckten Kreaturen mit diesem Talent, 632 davon ändern sich."
+  ],
+  "rueckschluesse": [
+    "Bei fünf Kreaturen kennt der Katalog die Waffe nicht, dort bleibt der Bereich beim Zurückgeben, wie er ist.",
+    "Etwas wegnehmen und die übrigen Reste sind jetzt IM6 Teil 14."
+  ]
 }
