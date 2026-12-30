@@ -1,9 +1,19 @@
 {
-  "titel": "Wunsch, Einlesen: Reste",
+  "titel": "Wunsch: neue Kräfte",
   "geplant": [
     "Der Wunsch gibt einer Kreatur neue Angriffe und Kräfte.",
-    "Eine eingelesene Vorlage lässt sich nachträglich ändern, und die Talente eines Vertrauten rechnen mit."
+    "Talente mit einer Wahl rechnen auch bei Kreaturen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Schreib „Trolle speien bei uns dreimal am Tag Feuer“, und jeder Troll kann es: mit Wurf, Rettungswurf und Zähler auf seiner Karte.",
+    "Genauso gehen neue Angriffe, Zauber, Schwächen und zusätzliche Schadenswürfel, für eine einzelne Kreatur oder für jede ihrer Art. Fehlt eine Zahl, fragt die App.",
+    "Waffenfokus und Fertigkeitsfokus einer Kreatur fragen jetzt, wofür, und rechnen mit. Das geht auch von Hand.",
+    "Betreffen mehrere Wünsche dieselbe Kreatur, zeigt jede Zeile ihre eigene Vorschau. Vorher stand überall die letzte.",
+    "Geprüft mit neuen Tests und im Browser, die Antworten von Claude waren nachgebaut."
+  ],
+  "rueckschluesse": [
+    "Die übrigen Reste sind zwei eigene Pakete: Einlesen (Teil 10) und Begleiter (Teil 11).",
+    "Als Nächstes kommen die Wesenszüge mit Sonderregeln (WZ1 Teil 5).",
+    "Keine neue Frage an euch."
+  ]
 }
