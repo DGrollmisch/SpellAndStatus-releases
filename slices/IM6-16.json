@@ -1,9 +1,18 @@
 {
-  "titel": "Einlesen und Wunsch: übrige Reste",
+  "titel": "Eigene Einträge einzeln verschicken",
   "geplant": [
-    "Eigene Einträge lassen sich einzeln verschicken.",
-    "Eigene Zauber können mehrere Wirkungen haben."
+    "Eigene Einträge lassen sich einzeln verschicken."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Eigene Talente, Merkmale, Gegenstände, Zauber und Hausregeln lassen sich einzeln verschicken, als Nachricht oder als Datei.",
+    "Wer sie bekommt, sieht vorher, was neu ist und was etwas Eigenes ersetzen würde, und wählt selbst.",
+    "Auf Wunsch bekommt die eigene Figur den Eintrag gleich dazu. Alles lässt sich rückgängig machen.",
+    "„Figur aktualisieren“ trägt Zähler und Zusatzwürfel auch an Gegenständen nach, die die Figur schon hat."
+  ],
+  "rueckschluesse": [
+    "Eine Waffe mit neuen Zusatzwürfeln wäre beim Aktualisieren doppelt eingetragen worden. Das ist behoben.",
+    "Lange Texte eigener Zauber wurden beim Teilen abgeschnitten. Auch das ist behoben.",
+    "Zauber mit mehreren Wirkungen und die übrigen Reste sind jetzt IM6 Teil 17.",
+    "Als Nächstes kommt eine Rechenprüfung der Kreaturen."
+  ]
 }
