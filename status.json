@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T06:20:36Z",
+  "stand": "2026-12-30T06:21:07Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "KT8 Teil 2 Rechnen: am Handybild",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -198,7 +198,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "KT8 Teil 2 Rechnen: am Handybild",
     "IM6 Teil 8 Einlesen: Reste",
     "HR2 Teil 11 Hausregeln, letzte Reste",
     "WZ1 Teil 5 Wesenszüge: letzte Reste",
