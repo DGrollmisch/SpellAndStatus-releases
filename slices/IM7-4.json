@@ -4,6 +4,16 @@
     "Ein erfundener Zauber aus einem Bild oder von Hand.",
     "Lernen, vorbereiten und wirken wie jeden anderen, für alle Figuren."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "„＋ Eigener Zauber“ in der Bibliothek: aus einem Bild oder von Hand.",
+    "Er steht danach für jede Figur bereit: ins Buch, vorbereiten, wirken, auch in der allgemeinen Suche.",
+    "Schaden, Rettungswurf, Zustände, Strahlen, Boni und Dauer rechnen wie bei gedruckten Zaubern.",
+    "Kennt der Katalog den Zauber schon, zeigt die App die Unterschiede und ihr wählt.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel.",
+    "Zauber mit mehreren Wirkweisen oder einer legendären Fassung bleiben vorerst im Text.",
+    "Keine neue Frage an euch."
+  ]
 }
