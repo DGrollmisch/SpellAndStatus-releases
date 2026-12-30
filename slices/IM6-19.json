@@ -1,8 +1,19 @@
 {
-  "titel": "Einlesen und Wunsch: übrige Reste",
+  "titel": "Kreaturen: übrige Reste",
   "geplant": [
-    "Übrige Lücken bei Kreaturen, beim Verschicken, bei Waffen und eigenen Zaubern."
+    "Zusatzwürfel für einen einzelnen Angriff oder mit Bedingung.",
+    "Startwerte als Tiergefährte von Hand ändern.",
+    "Kleine Lücken bei Talenten der Kreaturen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Zusatzwürfel einer Kreatur gelten auf Wunsch nur für einen Angriff, etwa den Biss, oder nur unter einer Bedingung, etwa gegen Gute.",
+    "Am Wurfblatt stehen Würfel mit Bedingung für sich. Man würfelt sie nur, wenn sie zutrifft.",
+    "Startwerte und Aufstieg als Tiergefährte lassen sich an jeder Kreatur von Hand eintragen.",
+    "Eine Hausregel am Zauberfokus ändert jetzt auch die Zauber der Kreaturen."
+  ],
+  "rueckschluesse": [
+    "Das Paket war zu groß und ist geteilt: Verschicken sowie Waffen und eigene Zauber sind eigene Teile.",
+    "Was eine Schablone mitbringt, nimmt der Wunsch nicht weg, er sagt aber, wo es geht.",
+    "Der Wunsch ist nur mit nachgebauten Antworten geprüft, ein echter Lauf mit Schlüssel fehlt noch."
+  ]
 }
