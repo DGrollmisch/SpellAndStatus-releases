@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T12:37:28Z",
+  "stand": "2026-12-30T12:44:44Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM6 Teil 10 Einlesen: Vorlagen ändern",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -204,7 +204,8 @@
     "HR2 Teil 12 Anwendungen für alle",
     "IM6 Teil 9 Wunsch: neue Kräfte",
     "WZ1 Teil 5 Wesenszüge: Sonderregeln",
-    "KT8 Teil 5 Rechnen: Hausregeln, Pakete"
+    "KT8 Teil 5 Rechnen: Hausregeln, Pakete",
+    "IM6 Teil 10 Einlesen: Vorlagen ändern"
   ],
   "kommend": [
     "KT8 Teil 8 Rechnen: Einlesen, Wunsch",
