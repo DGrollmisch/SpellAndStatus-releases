@@ -4,6 +4,14 @@
     "Auch eine Klasse, die von einer ohne Zauber abgeleitet ist, kann Zauberplätze bekommen.",
     "Kreaturen bekommen eigene Zusatzwürfel."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Eine eigene Klasse, die vom Schurken oder Kämpfer abstammt, kann jetzt zaubern wie eine Klasse eurer Wahl.",
+    "Kreaturen bekommen eigene Zusatzwürfel, zum Beispiel 1W6 Feuer auf jeden Angriff. Das geht für eine Kreatur oder für alle ihrer Art.",
+    "Schickt ihr eine Figur mit eigener Klasse weiter, steht deren Name schon in der Vorschau. Fehlt die Regel dazu, warnt die App.",
+    "Geprüft mit neuen Tests und im Browser mit einem zaubernden Schurken und einem Troll."
+  ],
+  "rueckschluesse": [
+    "Einige kleine Reste sind jetzt Teil 12, zum Beispiel mehr Runden Kampfrausch für alle.",
+    "Keine neue Frage an euch."
+  ]
 }

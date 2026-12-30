@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30T09:14:54Z",
+  "stand": "2026-12-30T09:16:14Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
@@ -202,6 +202,7 @@
   ],
   "kommend": [
     "KT8 Teil 4 Rechnen: Zauber und Legende",
+    "HR2 Teil 12 Anwendungen für alle",
     "IM6 Teil 9 Wunsch, Einlesen: Reste",
     "WZ1 Teil 5 Wesenszüge: letzte Reste",
     "KT8 Teil 5 Rechnen: Hausregeln, Einlesen",
@@ -291,6 +292,7 @@
     "HR2-1",
     "HR2-10",
     "HR2-11",
+    "HR2-12",
     "HR2-2",
     "HR2-3",
     "HR2-4",
