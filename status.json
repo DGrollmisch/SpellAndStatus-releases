@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T08:51:33Z",
+  "stand": "2026-12-30T08:58:40Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT8 Teil 3 Rechnen: Kreaturen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -176,6 +176,7 @@
     "IM6 Teil 7 Wunsch: Kampf, Gottheit",
     "KT8 Teil 2 Rechnen: Kampf",
     "IM6 Teil 8 Einlesen: Reste",
+    "KT8 Teil 3 Rechnen: Kreaturen",
     "ES2 Ansage am Tisch",
     "ES3 Prüfung: eigenes Handy",
     "DE6 Teil 1 Deutsch: Namen der Kreaturen",
