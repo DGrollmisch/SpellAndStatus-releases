@@ -1,9 +1,19 @@
 {
-  "titel": "Wunsch: Reste",
+  "titel": "Wunsch: Kampf, Gottheit",
   "geplant": [
-    "Der Wunsch versteht auch Kräfte ohne Zahl, Gottheiten und Kreaturen, die schon kämpfen.",
-    "Begleiter aus einem Bild bekommen Zähler, auch Vertraute werden möglich."
+    "Der Wunsch versteht auch Gottheiten, Sprachen eines Volks und Kreaturen, die schon kämpfen.",
+    "Fehlt eine Angabe, fragt die App nach."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Ein Wunsch in eigenen Worten ändert jetzt auch eine Kreatur, die schon im Kampf steht. Verlorene Trefferpunkte bleiben dabei verloren.",
+    "Neu versteht er die bevorzugte Waffe einer Gottheit, Art und Sprachen eines Volks und wie viel ein Attribut beim Aufstieg steigt.",
+    "„Zwei Runden Kampfrausch mehr“ rechnet vom heutigen Stand aus weiter, auch bei Talenten.",
+    "Sagt ein Wunsch nur „hält einige Minuten“ oder „reicht weiter“, fragt die App nach der Zahl.",
+    "Geprüft mit neuen Tests und im Browser, aber nur mit nachgebauten Antworten."
+  ],
+  "rueckschluesse": [
+    "Das Einlesen aus Bildern und die Begleiter bekommen ein eigenes Paket (IM6 Teil 8).",
+    "Als Nächstes kommt die Rechenprüfung am Handybild (KT8 Teil 2).",
+    "Ein echter Lauf mit Claude steht weiter aus, dafür braucht es den Schlüssel. Keine neue Frage an euch."
+  ]
 }
