@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T16:31:00Z",
+  "stand": "2026-12-30T16:41:23Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "IM6 Teil 16 Einlesen: übrige Reste",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -212,7 +212,6 @@
     "IM6 Teil 15 Einlesen: Zähler, Waffen"
   ],
   "kommend": [
-    "IM6 Teil 16 Einlesen: übrige Reste",
     "IM6 Teil 13 Tiergefährte aus einem Bild",
     "KT8 Teil 10 Rechnen: Kreaturen, Rest",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
