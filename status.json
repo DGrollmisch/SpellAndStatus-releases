@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T23:18:32Z",
+  "stand": "2026-12-30T23:32:19Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT8 Teil 9 Rechnen: Hausregeln, Rest",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -222,7 +222,8 @@
     "IM6 Teil 22 Waffen, eigene Zauber",
     "IM6 Teil 23 Lieder, Mutagen, Blutwut",
     "WZ1 Teil 6 Wesenszüge: kleinere Mali",
-    "IM6 Teil 24 Eigener Zauber: Reste"
+    "IM6 Teil 24 Eigener Zauber: Reste",
+    "KT8 Teil 9 Rechnen: Zauberwirkungen"
   ],
   "kommend": [
     "WZ1 Teil 7 Wesenszüge: zweite Wahl",
@@ -231,6 +232,10 @@
     "WZ1 Teil 8 Wesenszüge: Zauber",
     "KT8 Teil 12 Rechnen: Zauber, Lagen",
     "WZ1 Teil 9 Wesenszüge: Tabellen",
+    "KT8 Teil 13 Rechnen: Hausregeln, Klassen",
+    "KT8 Teil 14 Rechnen: Kreaturen, Begleit…",
+    "KT8 Teil 15 Rechnen: Einlesen, Pakete",
+    "KT8 Teil 16 Rechnen: Wesenszüge, Aufbau",
     "KR3 Teil 2 Schablonen: Untote",
     "KR3 Teil 3 Schablonen: Lebende",
     "KR3 Teil 4 Schablonen: Rest",
@@ -425,6 +430,9 @@
     "KT8-10",
     "KT8-11",
     "KT8-12",
+    "KT8-13",
+    "KT8-15",
+    "KT8-16",
     "KT8-2",
     "KT8-3",
     "KT8-4",

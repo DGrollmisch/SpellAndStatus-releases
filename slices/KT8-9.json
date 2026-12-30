@@ -1,8 +1,17 @@
 {
-  "titel": "Rechenprüfung am Handybild: Hausregeln, Rest",
+  "titel": "Rechenprüfung am Handybild: Zauber mit mehreren Wirkungen",
   "geplant": [
-    "Die übrigen Lagen der Hausregeln und des Einlesens, die bisher nur im Test geprüft sind, werden am Handybild nachgespielt."
+    "Zauber, die wahlweise etwas anderes tun, werden vom Zauberblatt bis zum Wurf am Handybild nachgespielt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Wer „Leichte Wunden heilen“ gegen einen Untoten wirkt, bekommt jetzt den Angriffswurf. Vorher vergaß die App beim Wirken, welche Wirkung gewählt war.",
+    "Schaden, der schon am Zauberblatt gewürfelt ist, bleibt bei seiner Wirkung und muss nicht noch einmal gewürfelt werden.",
+    "„Pfeil der Ordnung“ und drei ähnliche Zauber behalten ihren Angriff auch mit den höheren Würfeln gegen Externare.",
+    "Folgeschaden wie beim „Säurepfeil“ fragt nicht mehr nach einem zweiten Angriff.",
+    "Eine Wirkung, die Untote stärkt, entkräftet sie in der legendären Fassung nicht mehr."
+  ],
+  "rueckschluesse": [
+    "Von den offenen Lagen sind die eigenen Zauber zum großen Teil gespielt. Der Rest ist nach Themen in Teil 13 bis 16 geteilt.",
+    "Als Nächstes kommt WZ1 Teil 7: Wesenszüge mit einer zweiten Wahl."
+  ]
 }
