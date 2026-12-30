@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30T20:37:20Z",
+  "stand": "2026-12-30T20:37:51Z",
   "rechner": "Rechner 1",
   "zustand": "pausiert",
   "eingriff": "",
@@ -216,15 +216,16 @@
     "IM6 Teil 17 Zauber: mehrere Wirkungen",
     "IM6 Teil 18 Wachsende Werte",
     "IM6 Teil 19 Kreaturen: übrige Reste",
-    "IM6 Teil 20 Wunsch: Zahlen der Figur"
+    "IM6 Teil 20 Wunsch: Zahlen der Figur",
+    "KT8 Teil 7 Rechnen: Zauber, Rest"
   ],
   "kommend": [
     "IM6 Teil 21 Verschicken: Reste",
     "IM6 Teil 22 Waffen, eigene Zauber",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
-    "KT8 Teil 7 Rechnen: Zauber, Rest",
     "KT8 Teil 9 Rechnen: Hausregeln, Rest",
     "KT8 Teil 11 Rechnen: Kreaturen, Rest",
+    "KT8 Teil 12 Rechenprüfung am Handybild,…",
     "KR3 Teil 2 Schablonen: Untote",
     "KR3 Teil 3 Schablonen: Lebende",
     "KR3 Teil 4 Schablonen: Rest",

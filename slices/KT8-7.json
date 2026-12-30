@@ -4,6 +4,16 @@
     "Legendäre Kampftalente, Wände und Hände und Merkmale auf angehobener Stufe werden am Handybild nachgespielt.",
     "Die zweite Rechnung lernt Kräfte mit Tagesvorrat, Blutlinien und Prestigeklassen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Alle 329 Kräfte, die man bei Domäne, Schule oder Blutlinie wählt, sind noch einmal mit ihrem Text verglichen.",
+    "Zwölf Kräfte des Hexenmeisters zeigten nur den Schwierigkeitsgrad, darunter Odemwaffe und Höllenfeuer. Sie würfeln jetzt ihren Schaden.",
+    "Setzt ein Zauber in Brand, sagt die Ansage das, und das Feuer läuft Runde für Runde weiter, bis es gelöscht ist.",
+    "Treffen zwei Strahlen der Auflösung dasselbe Ziel, zählt der Konstitutionsschaden zweimal.",
+    "Fällt eine Figur unter 0 Trefferpunkte, setzt ein Tipp den Zustand Bewusstlos, und die Rüstungsklasse sinkt mit."
+  ],
+  "rueckschluesse": [
+    "Beim Spielen fiel auf: Wer die Ziele erst am Zauberblatt wählte, konnte Attributsschaden nicht buchen. Das ist behoben.",
+    "Legendäre Kampftalente, Wände und Hände sind noch nicht am Handybild gespielt. Sie sind als KT8 Teil 12 herausgelöst.",
+    "Als Nächstes kommt IM6 Teil 21: Vorlagen verschicken, der Rest."
+  ]
 }
