@@ -1,8 +1,17 @@
 {
   "titel": "Verschicken: übrige Reste",
   "geplant": [
-    "Gemerkte Effekte, Gegenstandsvorlagen und Kreaturen einzeln verschicken."
+    "Gemerkte Effekte, eigene Schablonen und Kreaturen einzeln verschicken."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Gespeicherte Effekte, eigene Schablonen und geänderte Kreaturen lassen sich einzeln an die Runde schicken.",
+    "Gibt es schon einen eigenen Zauber, eine Klasse oder ein Volk mit dem Namen, sagt man „Es ist dasselbe wie meins“ und ersetzt oder behält die eigene Fassung.",
+    "Das gilt auch, wenn eine ganze Figur ankommt: Sie spielt dann nach der eigenen Fassung der Runde.",
+    "Mit einer eigenen Klasse gehen die Hausregeln an ihren Kräften von selbst mit."
+  ],
+  "rueckschluesse": [
+    "Wer die neuen Pakete liest, braucht die neue Fassung. Eine ältere App sagt, dass sie aktualisiert werden muss.",
+    "Mehrere Begegnungen auf einmal und die Sicherung nach Teilen vergleichen gleiche Namen noch nicht, das prüft KT8 Teil 9.",
+    "Als Nächstes kommen die Reste bei Waffen, Würfeln und eigenen Zaubern (IM6 Teil 22)."
+  ]
 }
