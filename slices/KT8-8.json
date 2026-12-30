@@ -1,9 +1,18 @@
 {
   "titel": "Rechenprüfung am Handybild: Einlesen und Wunsch",
   "geplant": [
-    "Eingelesene Bilder und Dateien und der Wunsch in eigenen Worten werden am Handybild nachgespielt, soweit das noch fehlt.",
-    "Dazu die übrigen Lagen der Hausregeln, die bisher nur im Test geprüft sind."
+    "Eingelesene Bilder und Dateien und der Wunsch in eigenen Worten werden am Handybild nachgespielt, soweit das noch fehlt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Hausregeln, die als Wunsch in eigenen Worten kommen, führen zu denselben Zahlen wie von Hand eingetragene. Geprüft mit mehr als tausend zufälligen Figuren, samt Rückgängig.",
+    "Sagt jemand „Hinterhältiger Angriff“ oder „Kampfrausch“ und spielt die entfesselte Klasse, findet der Wunsch jetzt das richtige Merkmal. Bisher bot er nur das der gewöhnlichen Klasse an.",
+    "Ändert sich der Angriff mit einer Waffe, steht in der Vorschau jetzt ihr Name statt einer internen Kennung. Das gilt auch beim Auffrischen und beim Aktualisieren einer Figur.",
+    "Ein Wunsch, der schon gilt, wird nicht mehr als Änderung angeboten.",
+    "Gespielt: zwei große Wünsche mit 24 Zeilen, ein falscher Schlüssel, Talente und Gegenstände aus einem Bild, ein Langschwert als Hausregel aus einem Bild."
+  ],
+  "rueckschluesse": [
+    "Die Rechnung der Wünsche stimmte. Fehler gab es bei Namen und in der Anzeige.",
+    "Die übrigen Lagen der Hausregeln sind als KT8 Teil 9 herausgelöst.",
+    "Als Nächstes kommt KT8 Teil 6."
+  ]
 }

@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T13:01:10Z",
+  "stand": "2026-12-30T13:07:33Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "KT8 Teil 8 Rechnen: Einlesen, Wunsch",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -213,6 +213,7 @@
     "IM6 Teil 12 Einlesen: übrige Reste",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
     "KT8 Teil 7 Rechnen: Zauber, Rest",
+    "KT8 Teil 9 Rechnen: Hausregeln, Rest",
     "KR3 Teil 2 Schablonen: Untote",
     "KR3 Teil 3 Schablonen: Lebende",
     "KR3 Teil 4 Schablonen: Rest",
@@ -398,6 +399,7 @@
     "KT8-6",
     "KT8-7",
     "KT8-8",
+    "KT8-9",
     "LD1",
     "LD1-1",
     "LD1-2",
