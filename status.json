@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T20:38:40Z",
+  "stand": "2026-12-30T20:39:51Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "IM6 Teil 21 Verschicken: Reste",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -220,7 +220,6 @@
     "KT8 Teil 7 Rechnen: Zauber, Rest"
   ],
   "kommend": [
-    "IM6 Teil 21 Verschicken: Reste",
     "IM6 Teil 22 Waffen, eigene Zauber",
     "WZ1 Teil 6 Wesenszüge: letzte Reste",
     "KT8 Teil 9 Rechnen: Hausregeln, Rest",
