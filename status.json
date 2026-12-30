@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T01:02:17Z",
+  "stand": "2026-12-30T01:03:08Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "IM7 Teil 2 Zauber, Talente aus Bild",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -189,7 +189,6 @@
     "KR3 Teil 1 Legendäre Schablonen"
   ],
   "kommend": [
-    "IM7 Teil 2 Zauber, Talente aus Bild",
     "WZ1 Teil 4 Wesenszüge: übrige Bände",
     "WZ1 Teil 2 Wesenszüge: Kampf, Rettung",
     "IM7 Teil 3 Fehlendes auf die Liste",
