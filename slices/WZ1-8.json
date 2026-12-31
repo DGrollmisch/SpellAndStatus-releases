@@ -4,6 +4,16 @@
     "Zauber, die ein Wesenszug von einer fremden Liste gibt, stehen bei den Zaubern.",
     "Was erst beim Wirken zählt, rechnet mit."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Fünf Wesenszüge ergänzen die Zauberliste. Schwur des Eidhüters und Schattenschamane tun es von selbst, bei den anderen drei wählst du den Zauber am Wesenszug.",
+    "21 Wesenszüge mit „einmal am Tag“ haben eine Schaltfläche am Zauber: höhere Zauberstufe, höherer SG, doppelte Dauer, 1W4 Schaden mehr oder temporäre Trefferpunkte.",
+    "Beim Wirken zählt der Tagesvorrat des Wesenszugs von selbst herunter.",
+    "Der Elementarschüler gab bei Elektrizität keinen Schaden dazu. Das ist behoben.",
+    "Bei Zaubern ohne Würfel zeigt das Zauberblatt jetzt die erhöhte Zauberstufe."
+  ],
+  "rueckschluesse": [
+    "Wer Magaambyan-Arkanum, Natürliche Magie, Magie zweier Welten, Wandler von Korada oder Drakonische Durchdringung schon hat, sieht jetzt „Wahl offen“.",
+    "Zahlen an Klassenkräften und einige Sonderfälle sind ein eigenes Paket geworden (Teil 10).",
+    "Als Nächstes kommt IM6 Teil 26: Mutagen und Lied direkt vom Merkmal aus auflegen."
+  ]
 }
