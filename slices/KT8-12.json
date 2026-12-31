@@ -1,9 +1,20 @@
 {
-  "titel": "Rechenprüfung am Handybild: Zauber und Legende, letzte Lagen",
+  "titel": "Rechenprüfung am Handybild: Zauber am Tisch",
   "geplant": [
     "Legendäre Kampftalente, Wände und Hände und Merkmale auf angehobener Stufe werden am Handybild nachgespielt.",
     "Volksmerkmale und Prestigeklassen kommen in die zweite Rechnung."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "15 Zauber mit Kampfmanöver, etwa Wasserstrahl und Sturzflut, würfeln jetzt mit Zauberstufe und Zauberattribut. Vorher nahm die App das Kampfmanöver der Figur oder zeigte keinen Wurf.",
+    "Bei 31 Zaubern halbiert ein gelungener Rettungswurf den Schaden, etwa bei Mächtigem Brüllen. Blatt und Ansage sagten bisher nur „teilweise“.",
+    "Bringt ein Zauber zwei Zustände zugleich, sagt die Ansage „und“ statt „oder“.",
+    "Die legendäre Sturzflut fragt, ob das Wasser kochend oder eiskalt ist.",
+    "Trinkt ein Untoter einen Heiltrank, verlangt die App keinen Angriffswurf mehr.",
+    "Acht Kräfte haben jetzt ein Bild ihrer Fläche, und der Wurf nennt die Schadensart."
+  ],
+  "rueckschluesse": [
+    "Die Fehler lagen an Zahlen, die nur im Zaubertext stehen. Ein Test liest die halbierenden Zauber jetzt aus dem Text nach.",
+    "Die übrigen Zeilen sind in drei Teile geschnitten, 21 bis 23.",
+    "Als Nächstes kommt WZ1 Teil 9: die Gestalt des Hautwandlers und weitere Reste der Wesenszüge."
+  ]
 }
