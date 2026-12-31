@@ -10,7 +10,7 @@
     "Bringt ein Zauber zwei Zustände zugleich, sagt die Ansage „und“ statt „oder“.",
     "Die legendäre Sturzflut fragt, ob das Wasser kochend oder eiskalt ist.",
     "Trinkt ein Untoter einen Heiltrank, verlangt die App keinen Angriffswurf mehr.",
-    "Acht Kräfte haben jetzt ein Bild ihrer Fläche, und der Wurf nennt die Schadensart."
+    "Elf Kräfte haben jetzt ein Bild ihrer Fläche, und der Wurf nennt die Schadensart."
   ],
   "rueckschluesse": [
     "Die Fehler lagen an Zahlen, die nur im Zaubertext stehen. Ein Test liest die halbierenden Zauber jetzt aus dem Text nach.",
