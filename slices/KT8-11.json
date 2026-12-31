@@ -1,8 +1,18 @@
 {
-  "titel": "Rechenprüfung am Handybild: Kreaturen, letzte Lagen",
+  "titel": "Rechenprüfung am Handybild: Figur als Ziel",
   "geplant": [
     "Verschlingen, Gaben, Zauberresistenz, Immunitäten und die Karten der Schablonen werden am Handybild nachgespielt, soweit das noch fehlt."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Trifft eine Kreatur eine Figur, sagt die App jetzt „immun“, wo es der Text eines Merkmals sagt: der Paladin gegen Furcht, der Druide gegen Gift, dazu rund 50 weitere Merkmale.",
+    "Auch Zauber auf dem Ziel zählen, etwa Todesschutz und Mächtiger Heldenmut, bei Figuren und Kreaturen.",
+    "Schlaf und Person festhalten wirken nicht mehr auf Drachen.",
+    "Zauberresistenz aus mehreren Quellen zählte sich zusammen. Jetzt gilt nur die höchste."
+  ],
+  "rueckschluesse": [
+    "Viele Immunitäten standen nur im Text, die App hat sie beim Treffer übersehen. Ein Test hält jede am gedruckten Text fest.",
+    "Kritische Treffer gegen immune Figuren rechnen noch voll. Das kommt in Teil 19.",
+    "Die übrigen Lagen der Kreaturen sind in vier Teile geteilt, 17 bis 20.",
+    "Als Nächstes kommt WZ1 Teil 8: Wesenszüge, die erst beim Wirken zählen."
+  ]
 }
