@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-31T05:26:44Z",
+  "stand": "2026-12-31T05:27:30Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
@@ -234,10 +234,12 @@
     "WZ1 Teil 10 Wesenszüge: Klassenkräfte",
     "WZ1 Teil 11 Wesenszüge: Gestalt, Rest",
     "WZ1 Teil 12 Wesenszüge: Sonderfälle",
-    "IM6 Teil 27 Wunsch: Reste"
+    "IM6 Teil 27 Wunsch: Reste",
+    "WZ1 Teil 13 Wesenszüge: Zauber, Rest"
   ],
   "kommend": [
-    "IM6 Teil 28 Kleine Reste des Wunsches u…",
+    "IM6 Teil 28 Wunsch, Zauber: Rest",
+    "WZ1 Teil 14 Neue Domänen, Drachen",
     "KT8 Teil 13 Rechnen: Hausregeln, Klassen",
     "KT8 Teil 14 Rechnen: Begleiter",
     "KT8 Teil 15 Rechnen: Einlesen, Pakete",
@@ -377,6 +379,7 @@
     "IM6-25",
     "IM6-26",
     "IM6-27",
+    "IM6-28",
     "IM6-3",
     "IM6-4",
     "IM6-5",
@@ -587,6 +590,8 @@
     "WZ1-10",
     "WZ1-11",
     "WZ1-12",
+    "WZ1-13",
+    "WZ1-14",
     "WZ1-2",
     "WZ1-3",
     "WZ1-4",
