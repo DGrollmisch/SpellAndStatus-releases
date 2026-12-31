@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-31T06:31:26Z",
+  "stand": "2026-12-31T06:44:53Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "WZ1 Teil 14 Neue Domänen, Drachen",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -236,7 +236,8 @@
     "WZ1 Teil 12 Wesenszüge: Sonderfälle",
     "IM6 Teil 27 Wunsch: Reste",
     "WZ1 Teil 13 Wesenszüge: Zauber, Rest",
-    "IM6 Teil 28 Wunsch, Zauber: Rest"
+    "IM6 Teil 28 Wunsch, Zauber: Rest",
+    "WZ1 Teil 14 Neue Domänen, Drachen"
   ],
   "kommend": [
     "KT8 Teil 13 Rechnen: Hausregeln, Klassen",
@@ -250,6 +251,8 @@
     "KT8 Teil 21 Rechnen: Waffen, Legende",
     "KT8 Teil 22 Rechnen: zweite Rechnung",
     "KT8 Teil 23 Rechnen: Wahlen, Prestige",
+    "UD1 Kräfte der Unterdomänen",
+    "WZ1 Teil 15 Fremde Zauber, ein Gerät",
     "KR3 Teil 2 Schablonen: Untote",
     "KR3 Teil 3 Schablonen: Lebende",
     "KR3 Teil 4 Schablonen: Rest",
@@ -572,6 +575,7 @@
     "TT9",
     "TV1",
     "UB1",
+    "UD1",
     "UW1",
     "UW2",
     "UW3",
@@ -591,6 +595,7 @@
     "WZ1-12",
     "WZ1-13",
     "WZ1-14",
+    "WZ1-15",
     "WZ1-2",
     "WZ1-3",
     "WZ1-4",

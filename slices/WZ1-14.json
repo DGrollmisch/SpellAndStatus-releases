@@ -5,6 +5,16 @@
     "Blutlinien der äußeren Drachen für Hexenmeister.",
     "Fremde Zauber auf dich, auch wenn beide Figuren auf einem Gerät sind."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "13 seltene Unterdomänen haben jetzt ihre Kräfte, mit Vorrat, deutschem Text und Wirkung auf „Bereit“.",
+    "Zwei dieser Kräfte wählst du direkt am Zauber: ein höherer SG oder eine längere Dauer.",
+    "Die fünf äußeren Drachen (Mond, Sonne, Zeit, Leere, Wirbel) stehen als Drachentyp zur Wahl.",
+    "Fehlt der passende Wesenszug, sagt es das Blatt. Gesperrt wird nichts.",
+    "Die Reisen-Domäne gibt jetzt auch dem Kleriker 3 m mehr Bewegungsrate."
+  ],
+  "rueckschluesse": [
+    "43 weitere Unterdomänen haben eine Zauberliste, aber noch keine Kräfte. Das ist ein eigenes Paket geworden (UD1).",
+    "Fremde Zauber auf demselben Gerät sind nach WZ1 Teil 15 gewandert.",
+    "Als Nächstes kommt die Rechenprüfung der Hausregeln am Handybild (KT8 Teil 13)."
+  ]
 }
