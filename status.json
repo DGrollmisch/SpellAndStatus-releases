@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-31T04:52:03Z",
+  "stand": "2026-12-31T04:56:09Z",
   "rechner": "Rechner 1",
   "zustand": "laeuft",
   "eingriff": "",
@@ -237,6 +237,7 @@
   ],
   "kommend": [
     "WZ1 Teil 13 Wesenszüge, Reste am Zauber…",
+    "IM6 Teil 28 Kleine Reste des Wunsches u…",
     "KT8 Teil 13 Rechnen: Hausregeln, Klassen",
     "KT8 Teil 14 Rechnen: Begleiter",
     "KT8 Teil 15 Rechnen: Einlesen, Pakete",

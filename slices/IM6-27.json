@@ -4,6 +4,15 @@
     "Kleine Reste beim Wunsch und beim eigenen Zauber.",
     "Ein Mutagen, das von außen kommt, bekommt eine Dauer."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Temporäre Trefferpunkte von Verbündeten und Gegnern im Kampf verschwinden, wenn der Effekt endet, der sie gab.",
+    "Ein Mutagen über „Das trifft mich“ hält jetzt 10 Minuten je Stufe.",
+    "Beim eigenen Mutagen zählt die Stufe des Alchemisten, bisher war es die der ganzen Figur.",
+    "Der Wunsch kann eine Regel ohne Zahl für alle an ein Merkmal schreiben, zum Beispiel „Entrinnen geht auch in schwerer Rüstung“.",
+    "Entfällt durch einen Wunsch die Sprache zur Wahl eines Volks, sagt es die App vorher."
+  ],
+  "rueckschluesse": [
+    "Neun Reste waren zu viel für einen Durchgang, fünf kommen in Teil 28.",
+    "Als Nächstes kommt WZ1 Teil 13: Wesenszüge, Reste am Zauber."
+  ]
 }
