@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-31T02:55:53Z",
+  "stand": "2026-12-31T02:56:50Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "WZ1 Teil 9 Wesenszüge: Tabellen",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -232,7 +232,6 @@
     "KT8 Teil 12 Rechnen: Zauber, Lagen"
   ],
   "kommend": [
-    "WZ1 Teil 9 Wesenszüge: Tabellen",
     "WZ1 Teil 10 Wesenszüge: Klassenkräfte",
     "IM6 Teil 27 Wunsch: Reste",
     "KT8 Teil 13 Rechnen: Hausregeln, Klassen",
