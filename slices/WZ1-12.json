@@ -4,6 +4,15 @@
     "Zauber aus Wesenszügen mit Sonderregeln rechnen: Zauberstufe der Klasse, Attribut zur Wahl, zwei Zaubertricks.",
     "Reichweite, Herstellungskosten, Gift und Resistenzen aus Wesenszügen zählen als Zahl."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Vier Wesenszüge geben ihre Zauber jetzt mit der richtigen Stufe, zwei Zaubertricks zur Wahl und dem Attribut deiner Wahl.",
+    "Heilen und Tageslicht eines Aasimar teilen sich mit „Celestische Gemeinschaft“ eine Anwendung am Tag.",
+    "Gewählte Gifte haben am Treffer SG +1, wer gegen ein Gift immun ist, sieht es bei der Abwehr.",
+    "Fernkampfwaffen schießen mit „Schweifende Reichweite“ 1,50 m weiter, der Heckenmagier zahlt in der Werkstatt 5 % weniger.",
+    "Sulis mit „Zweigeboren“ behalten nur die zwei gewählten Resistenzen, Zwerge und Gnome haben „Mitrollen“ zweimal am Tag."
+  ],
+  "rueckschluesse": [
+    "Reste am Zauber selbst, etwa zweimal würfeln oder kürzere Dauer fremder Zauber, sind ein eigenes kleines Paket geworden (Teil 13).",
+    "Als Nächstes kommt IM6 Teil 27: kleine Reste des Wunsches und des eigenen Zaubers."
+  ]
 }
