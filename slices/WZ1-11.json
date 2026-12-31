@@ -4,6 +4,15 @@
     "Die Gestalt des Hautwandlers wird nutzbar: Attribut, Klauen, Dunkelsicht oder Rüstung.",
     "Kleine Reste und eine Stichprobe der maschinell gelesenen Wesenszüge."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Halb-Bestien wechseln auf „Bereit“ die Gestalt: Attribut wählen, dazu Klauen, Dunkelsicht oder Rüstung. Die Zahlen gelten, solange die Gestalt läuft.",
+    "Der Halbling-Fluch zeigt seinen SG und legt den Malus auf das Ziel; ein neuer Fluch beendet den alten.",
+    "Wiedergeborene Samsaraner legen zwei gelernte Fertigkeiten für 24 Stunden auf.",
+    "Zwei Wesenszüge schalteten den Bonus eines anderen mit ein, das ist getrennt.",
+    "70 maschinell gelesene Wesenszüge am Text geprüft: 69 richtig, der falsche und sein Zwilling sind behoben."
+  ],
+  "rueckschluesse": [
+    "Halb-Bestien bestimmter Abstammung fehlen noch in den Daten, sie kommen mit der Prüfung der Völker.",
+    "Als Nächstes kommt WZ1 Teil 12: Sonderfälle der Wesenszüge."
+  ]
 }
