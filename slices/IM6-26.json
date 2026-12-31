@@ -1,9 +1,18 @@
 {
-  "titel": "Wunsch und eigener Zauber, Reste",
+  "titel": "Mutagen und Lied auf Bereit",
   "geplant": [
     "Mutagen und Lied direkt vom Merkmal aus auflegen.",
-    "Kleine Reste beim Wunsch und beim eigenen Zauber."
+    "Nur ein Mutagen zugleich, temporäre Trefferpunkte enden mit dem Lied."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Auf „Bereit“ legt ein Barde sein Lied direkt am Vorrat auf sich und seine Verbündeten, die Runden werden gleich abgezogen.",
+    "Mutagen und Kognatogen legst du ebenfalls dort auf, mit der richtigen Dauer.",
+    "Ein neues Mutagen beendet das alte, ein anderes Lied das laufende.",
+    "Temporäre Trefferpunkte vom Lied der Größe verschwinden, wenn das Lied endet.",
+    "Beim Lied des Erfolgs wählst du die Fertigkeit, bisher war es immer Akrobatik."
+  ],
+  "rueckschluesse": [
+    "Der Tieraspekt des Jägers und die übrigen Auftritte des Barden haben noch keine Schaltflächen.",
+    "Die kleinen Reste vom Wunsch und vom eigenen Zauber kommen in Teil 27."
+  ]
 }
