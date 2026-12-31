@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-30T23:59:39Z",
+  "stand": "2026-12-31T00:06:44Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "WZ1 Teil 7 Wesenszüge: zweite Wahl",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -223,7 +223,8 @@
     "IM6 Teil 23 Lieder, Mutagen, Blutwut",
     "WZ1 Teil 6 Wesenszüge: kleinere Mali",
     "IM6 Teil 24 Eigener Zauber: Reste",
-    "KT8 Teil 9 Rechnen: Zauberwirkungen"
+    "KT8 Teil 9 Rechnen: Zauberwirkungen",
+    "WZ1 Teil 7 Wesenszüge: zweite Wahl"
   ],
   "kommend": [
     "IM6 Teil 25 Kräfte als Effekt",
