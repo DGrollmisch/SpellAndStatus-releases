@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-31T04:15:00Z",
+  "stand": "2026-12-31T04:16:42Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "WZ1 Teil 12 Wesenszüge: Sonderfälle",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -235,7 +235,6 @@
     "WZ1 Teil 11 Wesenszüge: Gestalt, Rest"
   ],
   "kommend": [
-    "WZ1 Teil 12 Wesenszüge: Sonderfälle",
     "IM6 Teil 27 Wunsch: Reste",
     "KT8 Teil 13 Rechnen: Hausregeln, Klassen",
     "KT8 Teil 14 Rechnen: Begleiter",
