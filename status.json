@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-31T00:24:19Z",
+  "stand": "2026-12-31T00:40:27Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM6 Teil 25 Kräfte als Effekt",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -224,11 +224,13 @@
     "WZ1 Teil 6 Wesenszüge: kleinere Mali",
     "IM6 Teil 24 Eigener Zauber: Reste",
     "KT8 Teil 9 Rechnen: Zauberwirkungen",
-    "WZ1 Teil 7 Wesenszüge: zweite Wahl"
+    "WZ1 Teil 7 Wesenszüge: zweite Wahl",
+    "IM6 Teil 25 Kräfte als Effekt"
   ],
   "kommend": [
     "KT8 Teil 11 Rechnen: Kreaturen, Rest",
     "WZ1 Teil 8 Wesenszüge: Zauber",
+    "IM6 Teil 26 Wunsch: Reste",
     "KT8 Teil 12 Rechnen: Zauber, Lagen",
     "WZ1 Teil 9 Wesenszüge: Tabellen",
     "KT8 Teil 13 Rechnen: Hausregeln, Klassen",
@@ -361,6 +363,7 @@
     "IM6-23",
     "IM6-24",
     "IM6-25",
+    "IM6-26",
     "IM6-3",
     "IM6-4",
     "IM6-5",

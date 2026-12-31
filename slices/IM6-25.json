@@ -4,6 +4,15 @@
     "Größere Mutagene, Lied der Größe, Lied des Heldenmuts und Berserkerlied als Effekt zum Auflegen.",
     "Kleine Reste beim Wunsch und beim eigenen Zauber."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Größere Mutagene, Kognatogene, das Lied der Größe, das Lied des Heldenmuts und das Lied des Kampfrausches lassen sich als Effekt auflegen und rechnen sofort mit.",
+    "Beim Lied der Größe würfelst du die temporären Trefferpunkte gleich mit.",
+    "Eine Hausregel an diesen Kräften gilt überall, auch am Mutagen von Kämpfer und Raufbold und an Richtsprüchen als Effekt.",
+    "Die Richtsprüche tragen jetzt ihre gedruckten deutschen Namen."
+  ],
+  "rueckschluesse": [
+    "Die kleinen Reste vom Wunsch und vom eigenen Zauber kommen in Teil 26.",
+    "Vom Merkmal aus kann man ein Mutagen noch nicht direkt auflegen, der Weg geht über „Das trifft mich“.",
+    "Die übrigen Kräfte des Skalden für Verbündete fehlen noch."
+  ]
 }
