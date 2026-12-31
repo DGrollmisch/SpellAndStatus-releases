@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-31T04:00:33Z",
+  "stand": "2026-12-31T04:15:00Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "WZ1 Teil 11 Wesenszüge: Gestalt, Rest",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -231,7 +231,8 @@
     "IM6 Teil 26 Mutagen und Lied auflegen",
     "KT8 Teil 12 Rechnen: Zauber, Lagen",
     "WZ1 Teil 9 Wesenszüge: Tabellen",
-    "WZ1 Teil 10 Wesenszüge: Klassenkräfte"
+    "WZ1 Teil 10 Wesenszüge: Klassenkräfte",
+    "WZ1 Teil 11 Wesenszüge: Gestalt, Rest"
   ],
   "kommend": [
     "WZ1 Teil 12 Wesenszüge: Sonderfälle",

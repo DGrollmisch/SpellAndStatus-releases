@@ -9,9 +9,10 @@
     "Der Halbling-Fluch zeigt seinen SG und legt den Malus auf das Ziel; ein neuer Fluch beendet den alten.",
     "Wiedergeborene Samsaraner legen zwei gelernte Fertigkeiten für 24 Stunden auf.",
     "Zwei Wesenszüge schalteten den Bonus eines anderen mit ein, das ist getrennt.",
-    "70 maschinell gelesene Wesenszüge am Text geprüft: 69 richtig, der falsche und sein Zwilling sind behoben."
+    "70 maschinell gelesene Wesenszüge am Text geprüft: Alle stimmen mit dem Text überein."
   ],
   "rueckschluesse": [
+    "Neue Frage im Katalog: Zählt Log Roller gegen Zu-Fall-Bringen beim KMV, obwohl der Text KMB schreibt?",
     "Halb-Bestien bestimmter Abstammung fehlen noch in den Daten, sie kommen mit der Prüfung der Völker.",
     "Als Nächstes kommt WZ1 Teil 12: Sonderfälle der Wesenszüge."
   ]
