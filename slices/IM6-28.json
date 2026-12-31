@@ -4,6 +4,18 @@
     "Legendäre Zauber mit Zahlen je Legendenstufe.",
     "Zustände einer neuen Kraft auch aus deutschem Text."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Legendäre Fassungen eigener Zauber rechnen mit der Legendenstufe: „1W6/Legendenstufe“ sind bei Stufe 5 fünf Würfel. Das gilt auch für Strahlen und Wirkungsdauer.",
+    "Die legendäre Fassung kann eine eigene Reichweite und einen eigenen Rettungswurf haben.",
+    "Schreibst du „wer den Wurf nicht schafft, ist 1W4 Runden wankend“, bietet die neue Kraft der Kreatur den Zustand mit der Zeit an.",
+    "Wächst eine Zahl mit einer Klasse, steht eure eigene Klasse jetzt neben der gedruckten.",
+    "Verbesserter Kritischer Treffer rechnet jetzt auch bei fünf Kreaturen mit unbekannten Waffen.",
+    "Geprüft mit neuen Tests, der Zauber und die Kraft auch im Browser am Handybild."
+  ],
+  "rueckschluesse": [
+    "Boni, die mit der Legendenstufe wachsen, bleiben vorerst Text.",
+    "Der Wunsch und der eigene Zauber sind damit fertig, bis er mit echten Antworten von Claude läuft.",
+    "Als Nächstes kommen die apokryphen Unterdomänen und die Blutlinien der äußeren Drachen (WZ1 Teil 14).",
+    "Keine neue Frage an euch."
+  ]
 }

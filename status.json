@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-31T05:49:48Z",
+  "stand": "2026-12-31T06:06:11Z",
   "rechner": "Rechner 1",
-  "zustand": "laeuft",
+  "zustand": "pausiert",
   "eingriff": "",
-  "aktuell": "IM6 Teil 28 Wunsch, Zauber: Rest",
+  "aktuell": "",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -235,7 +235,8 @@
     "WZ1 Teil 11 Wesenszüge: Gestalt, Rest",
     "WZ1 Teil 12 Wesenszüge: Sonderfälle",
     "IM6 Teil 27 Wunsch: Reste",
-    "WZ1 Teil 13 Wesenszüge: Zauber, Rest"
+    "WZ1 Teil 13 Wesenszüge: Zauber, Rest",
+    "IM6 Teil 28 Wunsch, Zauber: Rest"
   ],
   "kommend": [
     "WZ1 Teil 14 Neue Domänen, Drachen",
