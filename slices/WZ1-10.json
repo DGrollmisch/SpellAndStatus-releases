@@ -4,6 +4,14 @@
     "Wesenszüge, die eine Klassenkraft verbessern, ändern deren Zahl.",
     "Zwei Wesenszüge am selben Zauber lassen sich zusammen wählen."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Wesenszüge, die eine Klassenkraft verbessern, ändern jetzt deren Zahl: Feuerbombe, Mutagen, erste Blutlinienkraft und Energie gegen Untote.",
+    "Der Zusatzschaden der Feuerbombe zählt nur beim direkten Treffer, nicht in der Fläche.",
+    "Fünf Wesenszüge wirken direkt auf „Bereit“: temporäre Trefferpunkte für dich, Boni für Verbündete.",
+    "Zwei Wesenszüge am selben Zauber lassen sich zusammen wählen, jeder zahlt seine Anwendung."
+  ],
+  "rueckschluesse": [
+    "Zauber aus Wesenszügen mit Sonderregeln, Reichweite und Herstellungskosten sind ein eigenes Paket geworden (Teil 12).",
+    "Als Nächstes kommt WZ1 Teil 11: Gestalt des Hautwandlers und Reste."
+  ]
 }
