@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-31T00:40:27Z",
+  "stand": "2026-12-31T00:41:58Z",
   "rechner": "Rechner 1",
-  "zustand": "pausiert",
+  "zustand": "laeuft",
   "eingriff": "",
-  "aktuell": "",
+  "aktuell": "KT8 Teil 11 Rechnen: Kreaturen, Rest",
   "fertig": [
     "DE1 Wächter gegen Englisch",
     "EG1 Eigener SG an Gegenständen",
@@ -228,7 +228,6 @@
     "IM6 Teil 25 Kräfte als Effekt"
   ],
   "kommend": [
-    "KT8 Teil 11 Rechnen: Kreaturen, Rest",
     "WZ1 Teil 8 Wesenszüge: Zauber",
     "IM6 Teil 26 Wunsch: Reste",
     "KT8 Teil 12 Rechnen: Zauber, Lagen",
