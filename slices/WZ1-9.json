@@ -1,9 +1,18 @@
 {
-  "titel": "Wesenszüge: Gestalt und Tabellen",
+  "titel": "Wesenszüge: Tabellen der Völker",
   "geplant": [
-    "Die Gestalt des Hautwandlers und die Tabellen der Aasimar und Tieflinge werden nutzbar.",
-    "Eine Stichprobe prüft die maschinell gelesenen Wesenszüge."
+    "Die Tabellen der Aasimar und Tieflinge mit je 100 Zeilen werden nutzbar."
   ],
-  "ergebnis": [],
-  "rueckschluesse": []
+  "ergebnis": [
+    "Wer als Aasimar oder Tiefling die abweichenden Fähigkeiten nimmt, wählt jetzt seine Zeile aus der Liste mit 100 Zeilen.",
+    "Die Zeile rechnet mit: Attribute, Fertigkeiten, Rettungswürfe, Bewegung, Schadensreduzierung, Resistenzen, Klauen und Biss.",
+    "Was einmal oder dreimal am Tag geht, steht als Zähler auf „Bereit“, mit Würfeln, wo der Text welche nennt.",
+    "Wer 100 würfelt, wählt zwei Zeilen, beide zählen.",
+    "Teuflisches Glück gibt am Wurf einen Knopf für den zweiten W20."
+  ],
+  "rueckschluesse": [
+    "Wer das Merkmal schon hat, sieht jetzt „Wahl offen“.",
+    "Die Gestalt des Hautwandlers, kleine Reste und die Stichprobe sind ein eigenes Paket geworden (Teil 11).",
+    "Als Nächstes kommt WZ1 Teil 10: Wesenszüge an Klassenkräften."
+  ]
 }
